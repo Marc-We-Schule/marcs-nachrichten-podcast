@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Sonntag, 29. November, 5:30 Uhr</title>
+   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:45 Uhr: BSW, Ukraine, Taiwan, Myanmar, Victoria-Wahl, Starlink im Iran-Krieg, Spanien wählt. Kapitel je Thema.</description>
+   <guid isPermaLink="false">marcs-nachrichten-2026-11-29-0530</guid>
+   <pubDate>Sun, 29 Nov 2026 05:47:48 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-29-0530.m4a" length="2415720" type="audio/x-m4a"/>
+   <itunes:duration>305</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-29-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Samstag, 28. November, 5:30 Uhr</title>
    <description>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Haushalt, Rente, Schwarzes Meer, Spanien, Gaza, Kanaren, Taiwan. Kapitel je Thema.</description>
    <guid isPermaLink="false">marcs-nachrichten-2026-11-28-0530</guid>
