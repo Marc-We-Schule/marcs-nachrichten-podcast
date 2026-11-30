@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
  <channel>
   <title>Marcs Nachrichten</title>
   <link>https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/</link>
@@ -13,7 +13,18 @@
   <itunes:category text="News"/>
   <item>
    <title>Nachrichten 30.11.2026, 10:48 (Zwischenstand)</title>
-   <description>Duterte plädiert auf nicht schuldig. Europas Rechte feiern den Sieg in Spanien. Myanmar: Schulbus stürzt in Schlucht. Siedler greifen deutsche Journalisten an. Südkorea: drei Jahre Haft für Ex-Regierungschef Han.</description>
+   <description>Duterte plädiert auf nicht schuldig. Europas Rechte feiern den Sieg in Spanien. Myanmar: Schulbus stürzt in Schlucht. Siedler greifen deutsche Journalisten an. Südkorea: drei Jahre Haft für Ex-Regierungschef Han.
+
+Kapitel:
+00:00 Begrüßung
+00:13 Spanien: Reaktionen
+01:03 Asien: Duterte und Myanmar
+01:56 Asien: Korea, Pakistan, Pazifik
+02:42 Nahost und Iran
+03:31 Ukraine und Europa
+04:07 Deutschland
+04:53 Welt und Ausblick</description>
+   <content:encoded><![CDATA[<p>Duterte plädiert auf nicht schuldig. Europas Rechte feiern den Sieg in Spanien. Myanmar: Schulbus stürzt in Schlucht. Siedler greifen deutsche Journalisten an. Südkorea: drei Jahre Haft für Ex-Regierungschef Han.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:13 Spanien: Reaktionen<br>01:03 Asien: Duterte und Myanmar<br>01:56 Asien: Korea, Pakistan, Pazifik<br>02:42 Nahost und Iran<br>03:31 Ukraine und Europa<br>04:07 Deutschland<br>04:53 Welt und Ausblick</p>]]></content:encoded>
    <guid isPermaLink="false">marcs-nachrichten-2026-11-30-1048</guid>
    <pubDate>Mon, 30 Nov 2026 10:52:49 +0100</pubDate>
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-30-1048.m4a" length="2707874" type="audio/x-m4a"/>
@@ -22,7 +33,22 @@
   </item>
   <item>
    <title>Nachrichten 30.11.2026, 5:30</title>
-   <description>Spanien: Endergebnis 184 Sitze für PP und Vox. Israel billigt erste internationale Truppe in Gaza. Kim Jong Un reist nach China. Erdbeben vor Alaska. Iran: Hormus-Angebot gilt weiter.</description>
+   <description>Spanien: Endergebnis 184 Sitze für PP und Vox. Israel billigt erste internationale Truppe in Gaza. Kim Jong Un reist nach China. Erdbeben vor Alaska. Iran: Hormus-Angebot gilt weiter.
+
+Kapitel:
+00:00 Begrüßung
+00:26 Mitternacht: Spanien
+01:41 Mitternacht: Schweiz und Deutschland
+02:51 Mitternacht: Ukraine-Krieg
+03:32 Mitternacht: Europa
+04:10 Mitternacht: Israel, Nahost und Iran
+04:58 Mitternacht: Asien, Afrika, Amerika
+05:43 Neu: Spanien, Endergebnis
+06:49 Neu: Gaza und Israel
+07:29 Neu: Asien und Pazifik
+08:09 Neu: Iran-Krieg und Jemen
+08:54 Neu: Europa, Deutschland und Ausblick</description>
+   <content:encoded><![CDATA[<p>Spanien: Endergebnis 184 Sitze für PP und Vox. Israel billigt erste internationale Truppe in Gaza. Kim Jong Un reist nach China. Erdbeben vor Alaska. Iran: Hormus-Angebot gilt weiter.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:26 Mitternacht: Spanien<br>01:41 Mitternacht: Schweiz und Deutschland<br>02:51 Mitternacht: Ukraine-Krieg<br>03:32 Mitternacht: Europa<br>04:10 Mitternacht: Israel, Nahost und Iran<br>04:58 Mitternacht: Asien, Afrika, Amerika<br>05:43 Neu: Spanien, Endergebnis<br>06:49 Neu: Gaza und Israel<br>07:29 Neu: Asien und Pazifik<br>08:09 Neu: Iran-Krieg und Jemen<br>08:54 Neu: Europa, Deutschland und Ausblick</p>]]></content:encoded>
    <guid isPermaLink="false">marcs-nachrichten-2026-11-30-0530</guid>
    <pubDate>Mon, 30 Nov 2026 05:51:20 +0100</pubDate>
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-30-0530.m4a" length="4921780" type="audio/x-m4a"/>
@@ -31,7 +57,21 @@
   </item>
   <item>
    <title>Sonntag, 29. November, 5:30 Uhr</title>
-   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:45 Uhr: BSW, Ukraine, Taiwan, Myanmar, Victoria-Wahl, Starlink im Iran-Krieg, Spanien wählt. Kapitel je Thema.</description>
+   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:45 Uhr: BSW, Ukraine, Taiwan, Myanmar, Victoria-Wahl, Starlink im Iran-Krieg, Spanien wählt. Kapitel je Thema.
+
+Kapitel:
+00:00 Begrüßung
+00:16 Mitternacht: BSW und Deutschland
+00:50 Mitternacht: Ukraine-Krieg
+01:19 Mitternacht: Europa
+01:46 Mitternacht: Taiwan
+02:05 Mitternacht: Asien und Nahost
+02:44 Mitternacht: Amerika
+03:04 Neu: Australien
+03:30 Neu: Iran-Krieg
+04:00 Neu: Ukraine und Israel
+04:24 Neu: Weitere Meldungen und Ausblick</description>
+   <content:encoded><![CDATA[<p>Die Ausgabe von Mitternacht und alles Neue bis 5:45 Uhr: BSW, Ukraine, Taiwan, Myanmar, Victoria-Wahl, Starlink im Iran-Krieg, Spanien wählt. Kapitel je Thema.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:16 Mitternacht: BSW und Deutschland<br>00:50 Mitternacht: Ukraine-Krieg<br>01:19 Mitternacht: Europa<br>01:46 Mitternacht: Taiwan<br>02:05 Mitternacht: Asien und Nahost<br>02:44 Mitternacht: Amerika<br>03:04 Neu: Australien<br>03:30 Neu: Iran-Krieg<br>04:00 Neu: Ukraine und Israel<br>04:24 Neu: Weitere Meldungen und Ausblick</p>]]></content:encoded>
    <guid isPermaLink="false">marcs-nachrichten-2026-11-29-0530</guid>
    <pubDate>Sun, 29 Nov 2026 05:47:48 +0100</pubDate>
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-29-0530.m4a" length="2415720" type="audio/x-m4a"/>
@@ -40,7 +80,22 @@
   </item>
   <item>
    <title>Samstag, 28. November, 5:30 Uhr</title>
-   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Haushalt, Rente, Schwarzes Meer, Spanien, Gaza, Kanaren, Taiwan. Kapitel je Thema.</description>
+   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Haushalt, Rente, Schwarzes Meer, Spanien, Gaza, Kanaren, Taiwan. Kapitel je Thema.
+
+Kapitel:
+00:00 Begrüßung
+00:15 Mitternacht: Haushalt 2027
+00:51 Mitternacht: Rente
+01:18 Mitternacht: Weitere Meldungen aus Deutschland
+01:42 Mitternacht: Ukraine und Europa
+02:12 Mitternacht: Spanien vor der Wahl
+02:31 Mitternacht: Iran-Krieg und Welt
+03:04 Neu: Gaza
+03:26 Neu: Kanarische Inseln
+03:47 Neu: Ukraine, Italien und Russland
+04:09 Neu: Asien
+04:32 Neu: Weitere Meldungen und Ausblick</description>
+   <content:encoded><![CDATA[<p>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Haushalt, Rente, Schwarzes Meer, Spanien, Gaza, Kanaren, Taiwan. Kapitel je Thema.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:15 Mitternacht: Haushalt 2027<br>00:51 Mitternacht: Rente<br>01:18 Mitternacht: Weitere Meldungen aus Deutschland<br>01:42 Mitternacht: Ukraine und Europa<br>02:12 Mitternacht: Spanien vor der Wahl<br>02:31 Mitternacht: Iran-Krieg und Welt<br>03:04 Neu: Gaza<br>03:26 Neu: Kanarische Inseln<br>03:47 Neu: Ukraine, Italien und Russland<br>04:09 Neu: Asien<br>04:32 Neu: Weitere Meldungen und Ausblick</p>]]></content:encoded>
    <guid isPermaLink="false">marcs-nachrichten-2026-11-28-0530</guid>
    <pubDate>Sat, 28 Nov 2026 05:47:57 +0100</pubDate>
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-28-0530.m4a" length="2510844" type="audio/x-m4a"/>
@@ -49,7 +104,24 @@
   </item>
   <item>
    <title>Freitag, 27. November, 5:30 Uhr</title>
-   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Metall-Tarif, Terrorverdacht Köln, EU-Gipfel, Kuwait, Ukraine, Neuseeland, Klima. Kapitel je Thema.</description>
+   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Metall-Tarif, Terrorverdacht Köln, EU-Gipfel, Kuwait, Ukraine, Neuseeland, Klima. Kapitel je Thema.
+
+Kapitel:
+00:00 Begrüßung
+00:15 Mitternacht: Tarifeinigung Metall und Elektro
+00:47 Mitternacht: Terrorverdacht in Köln
+01:12 Mitternacht: Weitere Meldungen aus Deutschland
+01:37 Mitternacht: EU-Gipfel und Europäische Zentralbank
+02:14 Mitternacht: Ukraine-Krieg
+02:56 Mitternacht: Europa
+03:25 Mitternacht: Iran-Krieg und Nahost
+03:57 Mitternacht: USA, Afrika, Südamerika
+04:29 Neu: Neuseeland
+04:49 Neu: Klima
+05:08 Neu: Ukraine-Krieg und Diplomatie
+05:49 Neu: Amerika und Afrika
+06:14 Neu: Ausblick</description>
+   <content:encoded><![CDATA[<p>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Metall-Tarif, Terrorverdacht Köln, EU-Gipfel, Kuwait, Ukraine, Neuseeland, Klima. Kapitel je Thema.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:15 Mitternacht: Tarifeinigung Metall und Elektro<br>00:47 Mitternacht: Terrorverdacht in Köln<br>01:12 Mitternacht: Weitere Meldungen aus Deutschland<br>01:37 Mitternacht: EU-Gipfel und Europäische Zentralbank<br>02:14 Mitternacht: Ukraine-Krieg<br>02:56 Mitternacht: Europa<br>03:25 Mitternacht: Iran-Krieg und Nahost<br>03:57 Mitternacht: USA, Afrika, Südamerika<br>04:29 Neu: Neuseeland<br>04:49 Neu: Klima<br>05:08 Neu: Ukraine-Krieg und Diplomatie<br>05:49 Neu: Amerika und Afrika<br>06:14 Neu: Ausblick</p>]]></content:encoded>
    <guid isPermaLink="false">marcs-nachrichten-2026-11-27-0530</guid>
    <pubDate>Fri, 27 Nov 2026 05:48:56 +0100</pubDate>
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-27-0530.m4a" length="3180914" type="audio/x-m4a"/>
@@ -58,7 +130,22 @@
   </item>
   <item>
    <title>Donnerstag, 26. November, 5:30 Uhr</title>
-   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:45 Uhr: US-Zölle, Bundestag, Terror 18, Ukraine, Netanjahu, Nordkoreas Atompläne, Jemen. Kapitel je Thema.</description>
+   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:45 Uhr: US-Zölle, Bundestag, Terror 18, Ukraine, Netanjahu, Nordkoreas Atompläne, Jemen. Kapitel je Thema.
+
+Kapitel:
+00:00 Begrüßung
+00:15 Mitternacht: Neue US-Zölle und Börsen
+01:15 Mitternacht: Bundestag und Wirtschaft
+01:53 Mitternacht: Terror 18 und Bistum Trier
+02:32 Mitternacht: Ukraine und Europa
+03:08 Mitternacht: Nahost
+03:37 Mitternacht: Amerika und Afrika
+04:11 Neu: Nordkorea
+04:37 Neu: Jemen und Saudi-Arabien
+04:55 Neu: Ukraine-Krieg
+05:27 Neu: USA
+06:01 Neu: Weitere Meldungen und Ausblick</description>
+   <content:encoded><![CDATA[<p>Die Ausgabe von Mitternacht und alles Neue bis 5:45 Uhr: US-Zölle, Bundestag, Terror 18, Ukraine, Netanjahu, Nordkoreas Atompläne, Jemen. Kapitel je Thema.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:15 Mitternacht: Neue US-Zölle und Börsen<br>01:15 Mitternacht: Bundestag und Wirtschaft<br>01:53 Mitternacht: Terror 18 und Bistum Trier<br>02:32 Mitternacht: Ukraine und Europa<br>03:08 Mitternacht: Nahost<br>03:37 Mitternacht: Amerika und Afrika<br>04:11 Neu: Nordkorea<br>04:37 Neu: Jemen und Saudi-Arabien<br>04:55 Neu: Ukraine-Krieg<br>05:27 Neu: USA<br>06:01 Neu: Weitere Meldungen und Ausblick</p>]]></content:encoded>
    <guid isPermaLink="false">marcs-nachrichten-2026-11-26-0530</guid>
    <pubDate>Thu, 26 Nov 2026 05:48:02 +0100</pubDate>
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-26-0530.m4a" length="3277771" type="audio/x-m4a"/>
@@ -67,7 +154,25 @@
   </item>
   <item>
    <title>Mittwoch, 25. November, 5:30 Uhr</title>
-   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Gewalt gegen Frauen, Haushalt, Nvidia, Börsen in Asien, Salomonen, Ukraine, Nahost. Kapitel je Thema.</description>
+   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Gewalt gegen Frauen, Haushalt, Nvidia, Börsen in Asien, Salomonen, Ukraine, Nahost. Kapitel je Thema.
+
+Kapitel:
+00:00 Begrüßung
+00:15 Mitternacht: Gewalt gegen Frauen
+01:14 Mitternacht: Haushalt, Tarife, Wirtschaft
+02:14 Mitternacht: Weitere Meldungen aus Deutschland
+02:55 Mitternacht: Russland und Ukraine
+03:52 Mitternacht: Europa
+04:26 Mitternacht: Nvidia
+05:07 Mitternacht: Nahost
+05:46 Mitternacht: Amerika, Asien, Afrika
+06:37 Neu: Börsen in Asien
+07:05 Neu: Salomonen und Australien
+07:33 Neu: Ukraine-Krieg
+08:06 Neu: Nahost
+08:31 Neu: Amerika
+09:25 Neu: Asien, Pazifik und Ausblick</description>
+   <content:encoded><![CDATA[<p>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Gewalt gegen Frauen, Haushalt, Nvidia, Börsen in Asien, Salomonen, Ukraine, Nahost. Kapitel je Thema.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:15 Mitternacht: Gewalt gegen Frauen<br>01:14 Mitternacht: Haushalt, Tarife, Wirtschaft<br>02:14 Mitternacht: Weitere Meldungen aus Deutschland<br>02:55 Mitternacht: Russland und Ukraine<br>03:52 Mitternacht: Europa<br>04:26 Mitternacht: Nvidia<br>05:07 Mitternacht: Nahost<br>05:46 Mitternacht: Amerika, Asien, Afrika<br>06:37 Neu: Börsen in Asien<br>07:05 Neu: Salomonen und Australien<br>07:33 Neu: Ukraine-Krieg<br>08:06 Neu: Nahost<br>08:31 Neu: Amerika<br>09:25 Neu: Asien, Pazifik und Ausblick</p>]]></content:encoded>
    <guid isPermaLink="false">marcs-nachrichten-2026-11-25-0530</guid>
    <pubDate>Wed, 25 Nov 2026 05:49:39 +0100</pubDate>
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-25-0530.m4a" length="4961468" type="audio/x-m4a"/>
@@ -76,7 +181,23 @@
   </item>
   <item>
    <title>Dienstag, 24. November, 5:30 Uhr</title>
-   <description>Zwischenstand 5:30: die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr. Kapitel je Thema.</description>
+   <description>Zwischenstand 5:30: die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr. Kapitel je Thema.
+
+Kapitel:
+00:00 Begrüßung
+00:15 Mitternacht: Nvidia holt Huang zurück
+01:01 Mitternacht: Russland und der Weltraum
+01:34 Mitternacht: Ukraine, NATO und EU
+02:48 Mitternacht: Iran, Nahost und die Welt
+04:20 Mitternacht: Deutschland und Europa
+05:15 Neu: Russische Flugzeuge vor Südkorea
+06:00 Neu: Polen und Ukraine
+07:10 Neu: Deutschland
+08:05 Neu: Nvidia und die Börsen
+08:37 Neu: Iran und Nahost
+09:06 Neu: Amerika
+09:47 Neu: Asien und Pazifik</description>
+   <content:encoded><![CDATA[<p>Zwischenstand 5:30: die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr. Kapitel je Thema.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:15 Mitternacht: Nvidia holt Huang zurück<br>01:01 Mitternacht: Russland und der Weltraum<br>01:34 Mitternacht: Ukraine, NATO und EU<br>02:48 Mitternacht: Iran, Nahost und die Welt<br>04:20 Mitternacht: Deutschland und Europa<br>05:15 Neu: Russische Flugzeuge vor Südkorea<br>06:00 Neu: Polen und Ukraine<br>07:10 Neu: Deutschland<br>08:05 Neu: Nvidia und die Börsen<br>08:37 Neu: Iran und Nahost<br>09:06 Neu: Amerika<br>09:47 Neu: Asien und Pazifik</p>]]></content:encoded>
    <guid isPermaLink="false">marcs-nachrichten-2026-11-24-0530</guid>
    <pubDate>Tue, 24 Nov 2026 16:09:08 +0100</pubDate>
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-24-0530.m4a" length="5045811" type="audio/x-m4a"/>

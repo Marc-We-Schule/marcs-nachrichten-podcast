@@ -22,10 +22,25 @@ L=[x for x in L if datetime.datetime.fromisoformat(x['datum'])>=grenze]
 L.sort(key=lambda x:x['datum'],reverse=True)
 json.dump(L,open(lp,'w',encoding='utf-8'),ensure_ascii=False,indent=1)
 e=html.escape
+import re
+def zm(sek):
+    sek=int(sek); return f"{sek//3600:02d}:{sek%3600//60:02d}:{sek%60:02d}" if sek>=3600 else f"{sek//60:02d}:{sek%60:02d}"
+def kapitel(x):
+    # Zeitmarken in der Beschreibung: Apple Podcasts erkennt sie als Kapitel ("Episode Notes"-Kapitel)
+    f=f"{R}/folgen/{x['id']}.chapters.json"
+    if not os.path.exists(f): return []
+    return [(zm(c['startTime']),re.sub(r'^\d+\.\s*','',c['title'])) for c in json.load(open(f,encoding='utf-8')).get('chapters',[])]
+def text(x):
+    k=kapitel(x)
+    return x['beschreibung']+('\n\nKapitel:\n'+'\n'.join(f"{t} {n}" for t,n in k) if k else '')
+def html_text(x):
+    k=kapitel(x)
+    return '<p>'+e(x['beschreibung'])+'</p>'+('<p>Kapitel:<br>'+'<br>'.join(f"{t} {e(n)}" for t,n in k)+'</p>' if k else '')
 items=''.join(f"""
   <item>
    <title>{e(x['titel'])}</title>
-   <description>{e(x['beschreibung'])}</description>
+   <description>{e(text(x))}</description>
+   <content:encoded><![CDATA[{html_text(x)}]]></content:encoded>
    <guid isPermaLink="false">marcs-nachrichten-{x['id']}</guid>
    <pubDate>{format_datetime(datetime.datetime.fromisoformat(x['datum']))}</pubDate>
    <enclosure url="{BASE}folgen/{x['id']}.m4a" length="{x['groesse']}" type="audio/x-m4a"/>
@@ -33,7 +48,7 @@ items=''.join(f"""
    <podcast:chapters url="{BASE}folgen/{x['id']}.chapters.json" type="application/json+chapters"/>
   </item>""" for x in L)
 feed=f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
  <channel>
   <title>Marcs Nachrichten</title>
   <link>{BASE}</link>
