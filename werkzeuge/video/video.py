@@ -151,6 +151,14 @@ def kapitel_lesen(chap_json, dauer):
 def quelle_zeile(d, text, y, fnt, farbe):
     if text: d.text((22, y), "Quelle: " + text, font=fnt, fill=farbe, anchor="lm")
 
+def legende(d, v, unten=None):
+    """Kleine Legende unten (ausgeschriebene Abkürzungen, Erklärungen), höchstens 3 Zeilen."""
+    t = v.get("legende")
+    if not t: return 0
+    zl = umbruch(t, F(R, 14), PW - 36, d, 3); y0 = (unten or PH - 30) - 16 * len(zl)
+    for i, ln in enumerate(zl): d.text((18, y0 + 8 + i * 16), ln, font=F(R, 14), fill=(120, 130, 150), anchor="lm")
+    return 16 * len(zl)
+
 def v_leer(p):
     im = Image.new("RGB", (PW, PH), (14, 30, 70)); d = ImageDraw.Draw(im)
     d.rectangle([0, 0, PW, 6], fill=(30, 50, 100))
@@ -159,11 +167,15 @@ def v_leer(p):
 
 def v_zahl(v, p):
     im = Image.new("RGB", (PW, PH), C["navy"]); d = ImageDraw.Draw(im); d.rectangle([0, 0, PW, 8], fill=C["accent"])
-    z = v["zahl"]; fs = 150
+    z = v["zahl"]; fs = 120 if v.get("legende") else 150
     while d.textlength(z, font=F(B, fs)) > PW - 60 and fs > 40: fs -= 6
-    k = ease(p / 0.5); yy = int(PH * 0.36 + (1 - k) * 30)
+    k = ease(p / 0.5); lg = bool(v.get("legende")); yy = int(PH * (0.26 if lg else 0.36) + (1 - k) * 30)
     d.text((PW // 2, yy), z, font=F(B, fs), fill=lerp(C["navy"], (255, 255, 255), k), anchor="mm")
-    for i, ln in enumerate(umbruch(v["text"], F(R, 28), PW - 70, d, 3)): d.text((PW // 2, int(PH * 0.62) + i * 36), ln, font=F(R, 28), fill=(215, 224, 242), anchor="mm")
+    cf = F(R, 25 if lg else 28)
+    for i, ln in enumerate(umbruch(v["text"], cf, PW - 70, d, 3)): d.text((PW // 2, int(PH * (0.49 if lg else 0.62)) + i * (31 if lg else 36)), ln, font=cf, fill=(215, 224, 242), anchor="mm")
+    if lg:
+        zl = umbruch(v["legende"], F(R, 14), PW - 36, d, 3)
+        for i, ln in enumerate(zl): d.text((18, PH - 74 + i * 16), ln, font=F(R, 14), fill=(170, 182, 210), anchor="lm")
     quelle_zeile(d, v.get("quelle"), PH - 22, F(R, 18), (150, 165, 195)); return im
 
 def v_zahlen(v, p):
@@ -183,31 +195,32 @@ def v_zitat(v, p):
     txt = v["text"]; fs = 34
     while fs > 20:
         zl = umbruch(txt, F(S_, fs), PW - 90, d)
-        if 96 + len(zl) * (fs + 8) + 14 + 36 + 30 <= PH - 36: break
+        if 96 + len(zl) * (fs + 8) + 14 + 36 + 30 <= PH - 36 - (40 if v.get("legende") else 0): break
         fs -= 2
     zl = umbruch(txt, F(S_, fs), PW - 90, d, 6)
     for i, ln in enumerate(zl): d.text((44, 96 + i * (fs + 8)), ln, font=F(S_, fs), fill=C["lt_fg"], anchor="la")
     y = 96 + len(zl) * (fs + 8) + 14; k = ease((p - 0.3) / 0.4)
     d.text((44, y), "— " + v["name"], font=F(B, 28), fill=lerp(C["lt_bg"], C["accent"], k), anchor="la")
     for i, ln in enumerate(umbruch(v.get("rolle", ""), F(R, 21), PW - 90, d, 1)): d.text((44, y + 36 + i * 26), ln, font=F(R, 21), fill=lerp(C["lt_bg"], C["grey"], k), anchor="la")
-    quelle_zeile(d, v.get("quelle"), PH - 20, F(R, 17), C["grey"]); return im
+    legende(d, v, PH - 28); quelle_zeile(d, v.get("quelle"), PH - 20, F(R, 17), C["grey"]); return im
 
 def v_balken(v, p):
     im = Image.new("RGB", (PW, PH), C["lt_bg"]); d = ImageDraw.Draw(im); d.rectangle([0, 0, PW, 8], fill=C["accent"])
-    d.text((26, 40), v.get("titel", ""), font=F(B, 28), fill=C["lt_fg"], anchor="lm")
-    mx = max(x[1] for x in v["daten"]) * 1.2; n = len(v["daten"]); zh = (PH - 150) / n
+    d.text((26, 36), v.get("titel", ""), font=F(B, 26), fill=C["lt_fg"], anchor="lm")
+    mx = max(x[1] for x in v["daten"]) * 1.2; n = len(v["daten"]); zh = (PH - 168) / n
     for i, row in enumerate(v["daten"]):
-        name, wert, lab = row[0], row[1], row[2]; farbe = PARTEI.get(row[3], C["navy"]) if len(row) > 3 else C["navy"]
-        k = ease((p - 0.2 - 0.25 * i) / 0.9); y0 = 80 + i * zh; bl = 140; bw = int((PW - bl - 130) * wert / mx * k)
-        d.text((20, y0 + zh * 0.45), name, font=F(B, 30), fill=C["lt_fg"], anchor="lm")
-        d.rounded_rectangle([bl, y0 + 8, bl + max(bw, 4), y0 + zh - 18], radius=6, fill=farbe)
-        if k > 0.7: d.text((bl + bw + 12, y0 + zh * 0.45), lab, font=F(B, 30), fill=C["lt_fg"], anchor="lm")
-    quelle_zeile(d, v.get("quelle"), PH - 22, F(R, 17), C["grey"]); return im
+        name, wert, lab = row[0], row[1], row[2]; farbe = PARTEI.get(row[3], C["navy"]) if len(row) > 3 else C["navy"]; zusatz = row[4] if len(row) > 4 else ""
+        k = ease((p - 0.2 - 0.25 * i) / 0.9); y0 = 70 + i * zh; bl = 140; bw = int((PW - bl - 130) * wert / mx * k)
+        d.text((20, y0 + zh * 0.40), name, font=F(B, 30), fill=C["lt_fg"], anchor="lm")
+        if zusatz and k > 0.6: d.text((20, y0 + zh * 0.40 + 28), zusatz, font=F(R, 17), fill=C["grey"], anchor="lm")
+        d.rounded_rectangle([bl, y0 + 6, bl + max(bw, 4), y0 + zh - 14], radius=6, fill=farbe)
+        if k > 0.7: d.text((bl + bw + 12, y0 + zh * 0.40), lab, font=F(B, 30), fill=C["lt_fg"], anchor="lm")
+    legende(d, v, PH - 30); quelle_zeile(d, v.get("quelle"), PH - 20, F(R, 17), C["grey"]); return im
 
 def v_sitze(v, p):
     im = Image.new("RGB", (PW, PH), C["lt_bg"]); d = ImageDraw.Draw(im); d.rectangle([0, 0, PW, 8], fill=C["accent"])
-    d.text((26, 34), v.get("titel", ""), font=F(B, 25), fill=C["lt_fg"], anchor="lm")
-    total = v["gesamt"]; rows = 8; cx, cy, Ro, Ri = PW // 2, 282, 228, 96; dr = (Ro - Ri) / (rows - 1)
+    d.text((26, 24), v.get("titel", ""), font=F(B, 21), fill=C["lt_fg"], anchor="lm")
+    total = v["gesamt"]; rows = 8; cx, cy, Ro, Ri = PW // 2, 236, 188, 80; dr = (Ro - Ri) / (rows - 1)
     rad = [Ri + i * dr for i in range(rows)]; sm = sum(rad); n_row = [int(round(total * r / sm)) for r in rad]; n_row[-1] += total - sum(n_row)
     pts = []
     for i, (r, n) in enumerate(zip(rad, n_row)):
@@ -222,14 +235,15 @@ def v_sitze(v, p):
         d.ellipse([x - dot, y - dot, x + dot, y + dot], fill=farben[i] if i < zeig else (225, 228, 235))
     koal = sum(a for n, a, f in v["partei"] if n in v.get("koalition", [])); 
     if v.get("koalition") and p > 1.0:
-        d.text((cx, cy - 50), str(koal), font=F(B, 64), fill=C["lt_fg"], anchor="mm")
-        d.text((cx, cy - 12), " + ".join(v["koalition"]), font=F(B, 22), fill=C["grey"], anchor="mm")
-        d.text((cx, cy + 12), f"Mehrheit: {v['mehrheit']}", font=F(R, 20), fill=C["grey"], anchor="mm")
+        d.text((cx, cy - 40), str(koal), font=F(B, 50), fill=C["lt_fg"], anchor="mm")
+        d.text((cx, cy - 8), " + ".join(v["koalition"]), font=F(B, 18), fill=C["grey"], anchor="mm")
+        d.text((cx, cy + 12), f"Mehrheit: {v['mehrheit']}", font=F(R, 16), fill=C["grey"], anchor="mm")
     x = 18
     for name, anz, f in v["partei"]:
-        d.rectangle([x, PH - 58, x + 18, PH - 40], fill=PARTEI.get(f, (120, 120, 120))); t = f"{name} {anz}"
-        d.text((x + 26, PH - 49), t, font=F(B, 21), fill=C["lt_fg"], anchor="lm"); x += 26 + int(d.textlength(t, font=F(B, 21))) + 22
-    for i, ln in enumerate(umbruch("Quelle: " + v.get("quelle", ""), F(R, 15), PW - 36, d, 2)): d.text((18, PH - 26 + i * 16 - 6), ln, font=F(R, 15), fill=C["grey"], anchor="lm")
+        d.rectangle([x, PH - 100, x + 18, PH - 82], fill=PARTEI.get(f, (120, 120, 120))); t = f"{name} {anz}"
+        d.text((x + 26, PH - 91), t, font=F(B, 21), fill=C["lt_fg"], anchor="lm"); x += 26 + int(d.textlength(t, font=F(B, 21))) + 22
+    legende(d, v, PH - 38)
+    d.text((18, PH - 18), ("Quelle: " + v.get("quelle", ""))[:110], font=F(R, 14), fill=C["grey"], anchor="lm")
     return im
 
 def v_liste(v, p):

@@ -3,6 +3,8 @@
 Marc (30.11.2026): Zu einer Folge soll es auf Wunsch ein Video geben: Studio mit gezeichnetem Sprecher, Bauchbinden mit Inhalt und Quellen, Eilmeldungen im Laufband, Zitate mit Namen, Zahlen und Grafiken, im Stil „A, Klassisches Studio“. **Nur auf Anfrage**, nicht jede Nacht.
 
 ## Ablauf
+**Ab 30.11.2026 (Marc): Zu jeder Podcast-Folge entsteht auch ein Video** (Folge um 5:30 und jeder von Marc angeforderte Zwischenstand, also jede Ausgabe mit Ton). Die Ausgabe um 0:00 hat keine Hörfassung und damit kein Video.
+
 1. **Inhalt zusammenstellen** (`inhalt.json`, Format unten) aus dem Nachrichten-Archiv (Branch `nachrichten-archiv`, Tagesdatei). **Nur eintragen, was dort steht**: Wortlaut von Zitaten, Zahlen, Namen, Quellen. Nichts erfinden, nichts schätzen. Berechnete Werte (zum Beispiel „Übrige = 350 minus drei Parteien“) in der Quellenzeile als berechnet kennzeichnen.
 2. **Video bauen:**
    ```
@@ -39,6 +41,7 @@ Marc (30.11.2026): Zu einer Folge soll es auf Wunsch ein Video geben: Studio mit
 ```
 Arten für `visual` (Beispiele in `beispiel/inhalt-2026-11-30-0530.json`):
 - `{"art": "zitat", "text": "…", "name": "…", "rolle": "…", "quelle": "…"}` (Zitat mit Namen; bei ungenanntem Urheber „Aus der Union“ und in `rolle` „ohne Namensnennung“)
+- Bei **jeder** Grafik (zahl, zitat, balken, sitze) gibt es das Feld `"legende"`: **kleine Legende unten**, die Abkürzungen ausschreibt und Begriffe erklärt (Marc, 30.11.2026), zum Beispiel `"PP = Partido Popular (Volkspartei) · PSOE = … · Vox = rechtsextreme Partei"`. Immer setzen, wenn eine Abkürzung oder ein Fachbegriff vorkommt. Bei `balken` kann jede Zeile ein 5. Element haben (Zusatz unter dem Namen, zum Beispiel `"132 Sitze"`). Ausgeschriebene Namen aus dem Archiv übernehmen, sonst nur Allgemeinwissen und nicht raten.
 - `{"art": "zahl", "zahl": "über 79 %", "text": "…", "quelle": "…"}`
 - `{"art": "zahlen", "titel": "…", "zahlen": [["1.960", "Drohnen"], ["8", "Raketen"]], "quelle": "…"}`
 - `{"art": "balken", "titel": "…", "daten": [["PP", 32.5, "32,5 %", "pp"], …], "quelle": "…"}` (Farben: `pp`, `psoe`, `vox`, sonst neutral)

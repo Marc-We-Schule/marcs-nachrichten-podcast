@@ -33,7 +33,8 @@
      "art": "zahl",
      "zahl": "187 → 184",
      "text": "Sitze von PP und Vox zusammen: Stand Mitternacht, jetzt Endergebnis",
-     "quelle": "Tagesschau, MercoPress"
+     "quelle": "Tagesschau, MercoPress",
+     "legende": "PP = Partido Popular (konservative Volkspartei) · Vox = rechtsextreme Partei. Sitze = Abgeordnete im Parlament mit 350 Plätzen."
     }
    }
   ],
@@ -80,7 +81,8 @@
      "art": "zahl",
      "zahl": "33",
      "text": "Sitze der Vox bei der letzten Wahl (2023), jetzt deutlich mehr",
-     "quelle": "SMH, RTÉ"
+     "quelle": "SMH, RTÉ",
+     "legende": "Vox = rechtsextreme Partei. Sitze = Abgeordnete im spanischen Parlament."
     }
    },
    {
@@ -110,7 +112,8 @@
      "text": "Heute ist eine traurige Nacht für unser Land.",
      "name": "Pedro Sánchez",
      "rolle": "Ministerpräsident, Sozialisten (PSOE)",
-     "quelle": "Tagesschau, RTÉ"
+     "quelle": "Tagesschau, RTÉ",
+     "legende": "PSOE = Partido Socialista Obrero Español (Sozialisten)."
     }
    },
    {
@@ -501,22 +504,26 @@
        "PP",
        32.5,
        "32,5 %",
-       "pp"
+       "pp",
+       "132 Sitze"
       ],
       [
        "PSOE",
        28.9,
        "28,9 %",
-       "psoe"
+       "psoe",
+       "116 Sitze"
       ],
       [
        "Vox",
        16.1,
        "16,1 %",
-       "vox"
+       "vox",
+       "52 Sitze (+19)"
       ]
      ],
-     "quelle": "Innenministerium, nach Tagesschau und MercoPress"
+     "quelle": "Innenministerium, nach Tagesschau und MercoPress",
+     "legende": "PP = Partido Popular (Volkspartei) · PSOE = Partido Socialista Obrero Español (Sozialisten) · Vox = rechtsextreme Partei · (+19) = 19 Sitze mehr als 2023 · Stand: 99,9 % ausgezählt"
     }
    },
    {
@@ -531,7 +538,8 @@
      "art": "zahl",
      "zahl": "33 → 52",
      "text": "Sitze der Vox: letzte Wahl (2023) und jetzt, 19 mehr",
-     "quelle": "Tagesschau, MercoPress"
+     "quelle": "Tagesschau, MercoPress",
+     "legende": "Vox = rechtsextreme Partei · 2023 = letzte Wahl."
     }
    },
    {
@@ -573,7 +581,8 @@
       "PP",
       "Vox"
      ],
-     "quelle": "Innenministerium, nach Tagesschau und MercoPress. 'Übrige' = 350 minus drei Parteien (berechnet)"
+     "quelle": "Innenministerium, nach Tagesschau und MercoPress",
+     "legende": "PP = Partido Popular (Volkspartei) · PSOE = Partido Socialista Obrero Español (Sozialisten) · Vox = rechtsextreme Partei · Übrige = 350 minus die drei (berechnet)"
     }
    },
    {
@@ -587,7 +596,8 @@
      "art": "zahl",
      "zahl": "186",
      "text": "Sitze für die Rechte, wenn die Regionalpartei UPN aus Navarra dazukommt",
-     "quelle": "MercoPress"
+     "quelle": "MercoPress",
+     "legende": "UPN = Unión del Pueblo Navarro (Regionalpartei aus Navarra) · PP = Partido Popular · Vox = rechtsextreme Partei"
     }
    },
    {
@@ -603,7 +613,8 @@
      "text": "Spanien hat heute gesprochen, und zwar deutlich.",
      "name": "Alberto Núñez Feijóo",
      "rolle": "Vorsitzender der Volkspartei (PP)",
-     "quelle": "MercoPress"
+     "quelle": "MercoPress",
+     "legende": "PP = Partido Popular (konservative Volkspartei) · PP und Vox stellen zusammen die Mehrheit."
     }
    },
    {
