@@ -20,6 +20,8 @@ Marc (30.11.2026): Zu einer Folge soll es auf Wunsch ein Video geben: Studio mit
 5. **Zusätzlich** das Video wie bisher per `SendUserFile` an Marc schicken. **Nie Videos auf main committen** (die Git-Historie würde dauerhaft wachsen).
 Im Prüfstatus ehrlich sagen, was geprüft wurde (nicht abgespielt, Ton nicht gehört, falls so).
 
+**Laufband flüssig (Marc, 30.11.2026):** Das Laufband legt ffmpeg mit 30 Bildern pro Sekunde und genau 3 Pixeln Schritt über das Studiobild (das Studio selbst läuft mit 15 Bildern, jedes Bild wird doppelt geschrieben). Deshalb `--fps` nur 10, 15 oder 30. Bei einem Overlay in yuv420 würden ungerade Schritte abwechselnd 2 und 4 Pixel springen, darum steht im Filter `format=rgb`. Nicht ändern, ohne die Bildabstände (Schritte pro Bild) zu messen.
+
 ## Was das Video zeigt
 - **Sprecher:** gezeichnete Figur, **als KI gekennzeichnet**. Der Mund folgt der Lautstärke der echten Stimme, dazu Blinzeln und leichte Kopfbewegung.
 - **Bauchbinde** je Meldung: Titel, Inhalt (zwei Zeilen) und **Quellen** (die Medien, die darüber berichten). Sie wechselt mit der Meldung im Ton.

@@ -8,7 +8,7 @@ Wo es zu einer Meldung kein passendes Bild und keine Grafik gibt, bleibt die Bil
 
 Aufruf: python3 video.py FOLGEN_ID --repo PODCAST_REPO --inhalt inhalt.json --out video.mp4 [--woerter woerter.json] [--cache ordner] [--fps 20] [--max 60]
 """
-import argparse, datetime, json, math, os, re, subprocess, sys
+import argparse, datetime, shutil, json, math, os, re, subprocess, sys
 from difflib import SequenceMatcher
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -323,9 +323,15 @@ class Studio:
         if s.get("quellen"): d.text((x + 16, 632), "Quellen: " + " · ".join(s["quellen"]), font=F(B, 17), fill=C["accent"], anchor="lm")
         # Laufband
         d.rectangle([0, 650, W, H], fill=C["accent"]); d.rectangle([0, 650, 215, H], fill=C["navy"]); d.text((107, 685), "EILMELDUNGEN", font=F(B, 19), fill=C["white"], anchor="mm")
-        off = int((t * 120) % self.tw); strip = Image.new("RGB", (W - 215, 56))
-        for q in range(int((W - 215) / self.tw) + 3): strip.paste(self.tk, (q * self.tw - off, 0))
-        im.paste(strip, (215, 653)); return im
+        return im
+
+def ticker_dateien(st, ordner):
+    """Der Ticker als sich wiederholender Streifen (PNG) und das Beschriftungsfeld, die ffmpeg flüssig darüberlegt."""
+    k = int((W - 215) / st.tw) + 3; streifen = Image.new("RGB", (st.tw * k, 56), C["accent"])
+    for q in range(k): streifen.paste(st.tk, (q * st.tw, 0))
+    sp = os.path.join(ordner, "ticker.png"); streifen.save(sp)
+    lab = Image.new("RGB", (215, H - 650), C["navy"]); ImageDraw.Draw(lab).text((107, 35), "EILMELDUNGEN", font=F(B, 19), fill=C["white"], anchor="mm")
+    lp = os.path.join(ordner, "label.png"); lab.save(lp); return sp, lp
 
 def abspann(credits, sek_pro_seite=6, pro_seite=6):
     seiten = []; zeilen = [(f["titel"], f["autor"], f["lizenz"], f["seite"]) for f in credits]
@@ -346,6 +352,7 @@ def main():
     ap = argparse.ArgumentParser(); ap.add_argument("folge"); ap.add_argument("--repo", required=True); ap.add_argument("--inhalt", required=True); ap.add_argument("--out", default="video.mp4")
     ap.add_argument("--woerter"); ap.add_argument("--cache", default="bild-cache"); ap.add_argument("--fps", type=int, default=20); ap.add_argument("--crf", type=int, default=26); ap.add_argument("--max", type=float, default=0); ap.add_argument("--von", type=float, default=0, help="Ausschnitt: Start in Sekunden (für Entwürfe)"); ap.add_argument("--bis", type=float, default=0, help="Ausschnitt: Ende in Sekunden")
     a = ap.parse_args()
+    if 30 % a.fps: a.fps = 15           # nur Teiler von 30 (10, 15, 30)
     audio = os.path.join(a.repo, "folgen", a.folge + ".m4a"); chap = os.path.join(a.repo, "folgen", a.folge + ".chapters.json"); inhalt = json.load(open(a.inhalt, encoding="utf-8"))
     dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", audio], capture_output=True, text=True).stdout)
     if a.max: dauer = min(dauer, a.max)
@@ -360,21 +367,30 @@ def main():
     n0 = int(von * a.fps); n_audio = int(math.ceil(bis * a.fps))
     meta = ";FFMETADATA1\n" + "".join(f"[CHAPTER]\nTIMEBASE=1/1000\nSTART={int(k['start'] * 1000)}\nEND={int(k['ende'] * 1000)}\ntitle={k['roh']}\n" for k in kap)
     mp = a.out + ".meta"; open(mp, "w", encoding="utf-8").write(meta)
+    import tempfile
+    tdir = tempfile.mkdtemp(prefix="ticker-"); tkp, lbp = ticker_dateien(st, tdir)
+    TEMPO = 90                                                    # Pixel pro Sekunde, die das Laufband wandert
+    haupt = bis - von                                             # Länge des Teils mit Laufband (ohne Abspann)
+    fg = (f"[0:v][1:v]overlay=x='215-round(mod((t+{von})*{TEMPO}+0.001,{st.tw}))':y=653:eval=frame:enable='between(t,0,{haupt})':format=rgb[c];"
+          f"[c][2:v]overlay=0:650:enable='between(t,0,{haupt})':format=rgb[v]")
+    basis = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "30", "-i", "-",
+             "-loop", "1", "-framerate", "30", "-i", tkp, "-loop", "1", "-framerate", "30", "-i", lbp]
+    kodek = ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", "30", "-crf", str(a.crf), "-preset", "medium", "-c:a", "aac", "-b:a", "64k"]
     if ausschnitt:
-        cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(a.fps), "-i", "-", "-ss", str(von), "-t", str(bis - von), "-i", audio,
-               "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", str(a.crf), "-preset", "medium", "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart", a.out]
+        cmd = basis + ["-ss", str(von), "-t", str(bis - von), "-i", audio, "-filter_complex", fg, "-map", "[v]", "-map", "3:a"] + kodek + ["-shortest", "-movflags", "+faststart", a.out]
     else:
-        cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(a.fps), "-i", "-", "-i", audio, "-i", mp,
-           "-map", "0:v", "-map", "1:a", "-map_metadata", "2", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", str(a.crf), "-preset", "medium", "-c:a", "aac", "-b:a", "64k",
-           "-af", f"apad=pad_dur={len(seiten) * sps}", "-t", str(dauer + len(seiten) * sps), "-movflags", "+faststart", a.out]
+        cmd = basis + ["-i", audio, "-i", mp, "-filter_complex", fg, "-map", "[v]", "-map", "3:a", "-map_metadata", "4"] + kodek + [
+               "-af", f"apad=pad_dur={len(seiten) * sps}", "-t", str(dauer + len(seiten) * sps), "-movflags", "+faststart", a.out]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    dup = 30 // a.fps          # jedes Studiobild wird so oft geschrieben, dass der Strom 30 Bilder pro Sekunde hat (das Laufband bewegt sich mit 30)
     for n in range(n0, n_audio):
-        p.stdin.write(st.frame(n).tobytes())
+        b = st.frame(n).tobytes()
+        for _ in range(dup): p.stdin.write(b)
         if n % (a.fps * 30) == 0: print(f"  {n / a.fps:6.0f} s / {bis:.0f} s", flush=True)
     for im in seiten:
         b = im.tobytes()
-        for _ in range(sps * a.fps): p.stdin.write(b)
-    p.stdin.close(); p.wait(); os.remove(mp)
+        for _ in range(sps * 30): p.stdin.write(b)
+    p.stdin.close(); p.wait(); os.remove(mp); shutil.rmtree(tdir, ignore_errors=True)
     with open(os.path.splitext(a.out)[0] + ".quellen.txt", "w", encoding="utf-8") as f:
         f.write("Bildquellen (Wikimedia Commons, frei lizenziert; Symbolbilder, nicht vom Ereignis)\n\n")
         for c in st.credits: f.write(f"- {c['titel']} | {c['autor']} | {c['lizenz']} | {c['seite']}\n")
