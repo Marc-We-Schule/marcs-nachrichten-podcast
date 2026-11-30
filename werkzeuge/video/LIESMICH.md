@@ -54,6 +54,8 @@ Arten für `visual` (Beispiele in `beispiel/inhalt-2026-11-30-0530.json`):
 - `{"art": "liste", "titel": "…", "punkte": ["…", "…"], "quelle": "…"}`
 - `{"art": "bild", "suche": ["Madrid skyline"]}` (englische Suchbegriffe; Karten als „X location map“)
 
+Optional `"rubriken"` (Ausgaben außer 5:30): Beschriftung über der Bauchbinde je Vorsilbe des Kapiteltitels, zum Beispiel `{"Neu": "NEU SEIT 10:48 UHR", "Rückblick": "RÜCKBLICK 24 STUNDEN"}`. Ohne Angabe gilt wie bisher „Neu“ = NEU SEIT MITTERNACHT, „Mitternacht“ = AUSGABE VON MITTERNACHT, sonst HEUTE.
+
 Der **Anker** sind 2 bis 4 Wörter aus dem gesprochenen Text (so wie sie in der Spracherkennung stehen, Eigennamen sind dort oft verstümmelt: lieber gewöhnliche Wörter nehmen). Das Werkzeug sucht sie unscharf im Kapitel. Das Terminal listet danach alle Meldungen mit Startzeit: **prüfen**, ob jede zur richtigen Stelle passt.
 
 ## Regeln für Bilder und Inhalt (nicht lockern)

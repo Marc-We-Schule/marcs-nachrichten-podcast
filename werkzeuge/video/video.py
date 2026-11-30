@@ -139,11 +139,13 @@ def zeitplan(kap_json, inhalt, woerter, dauer):
             segs.append(dict(m, kap=ki, von=starts[mi], bis=(starts[mi + 1] if mi + 1 < len(meld) else k["ende"]), tag=k["tag"], thema=k["thema"]))
     return segs
 
-def kapitel_lesen(chap_json, dauer):
+def kapitel_lesen(chap_json, dauer, rubriken=None):
+    # rubriken (optional, aus inhalt.json): Vorsilbe des Kapiteltitels -> Beschriftung, z. B. {"Neu": "NEU SEIT 10:48 UHR"}
+    rub = {"Mitternacht": "AUSGABE VON MITTERNACHT", "Neu": "NEU SEIT MITTERNACHT"}; rub.update(rubriken or {})
     d = json.load(open(chap_json, encoding="utf-8"))["chapters"]; kap = []
     for i, c in enumerate(d):
-        t = re.sub(r"^\d+\.\s*", "", c["title"]); m = re.match(r"^(Mitternacht|Neu)\s*:\s*(.*)$", t)
-        tag, thema = ({"Mitternacht": "AUSGABE VON MITTERNACHT", "Neu": "NEU SEIT MITTERNACHT"}[m.group(1)], m.group(2)) if m else ("HEUTE", t)
+        t = re.sub(r"^\d+\.\s*", "", c["title"]); m = re.match(r"^(" + "|".join(map(re.escape, rub)) + r")\s*:\s*(.*)$", t)
+        tag, thema = (rub[m.group(1)], m.group(2)) if m else ("HEUTE", t)
         kap.append(dict(start=float(c["startTime"]), ende=float(d[i + 1]["startTime"]) if i + 1 < len(d) else dauer, tag=tag, thema=thema, roh=c["title"]))
     return kap
 
@@ -377,7 +379,7 @@ def main():
         for m in ml:
             t = (m.get("visual") or {}).get("text", "") if (m.get("visual") or {}).get("art") == "zitat" else ""
             if "…" in t or re.search(r"(?<!\[)\.\.\.(?!\])", t): print(f"WARNUNG Kapitel {kn}, Zitat von {m['visual'].get('name')}: Auslassung bitte als [...] schreiben, nicht als … oder ...", flush=True)
-    kap = [k for k in kapitel_lesen(chap, dauer) if k["start"] < dauer]
+    kap = [k for k in kapitel_lesen(chap, dauer, inhalt.get("rubriken")) if k["start"] < dauer]
     woerter = woerter_holen(audio, a.woerter); segs = [s for s in zeitplan(kap, inhalt, woerter, dauer) if s["von"] < dauer]
     for s in segs: s["bis"] = min(s["bis"], dauer)
     print("Kapitel:", len(kap), "· Meldungen:", len(segs), "· Dauer:", round(dauer), "s", flush=True)
