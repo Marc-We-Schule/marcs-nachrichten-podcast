@@ -189,7 +189,7 @@
     ],
     "visual": {
      "art": "zitat",
-     "text": "… klugen Kompromiss",
+     "text": "[...] klugen Kompromiss",
      "name": "Lars Klingbeil",
      "rolle": "Finanzminister (SPD), über den Rentenentwurf",
      "quelle": "Tagesschau"
@@ -205,7 +205,7 @@
     ],
     "visual": {
      "art": "zitat",
-     "text": "… nicht akzeptabel",
+     "text": "[...] nicht akzeptabel",
      "name": "Aus der Union",
      "rolle": "ohne Namensnennung, über den Rentenentwurf",
      "quelle": "Spiegel, Tagesschau"
@@ -406,7 +406,7 @@
     ],
     "visual": {
      "art": "zitat",
-     "text": "… offensichtlich falsch",
+     "text": "[...] offensichtlich falsch",
      "name": "SpaceX",
      "rolle": "Unternehmen, zum Bericht der Washington Post",
      "quelle": "Al Jazeera, Spiegel"
@@ -602,8 +602,8 @@
    },
    {
     "anker": "Spanien hat heute gesprochen",
-    "titel": "Feijóo: „Spanien hat gesprochen“",
-    "inhalt": "Der Wahlsieger über das Ergebnis.",
+    "titel": "Feijóo über das Ergebnis",
+    "inhalt": "Der Wahlsieger kommentiert das Ergebnis.",
     "quellen": [
      "Tagesschau",
      "MercoPress"
@@ -626,7 +626,7 @@
     ],
     "visual": {
      "art": "zitat",
-     "text": "Das ist eine gute Sache. Er hat einen schrecklichen Job gemacht … Er hat es verdient, zu verlieren.",
+     "text": "Das ist eine gute Sache. Er hat einen schrecklichen Job gemacht [...] Er hat es verdient, zu verlieren.",
      "name": "Donald Trump",
      "rolle": "US-Präsident, über Pedro Sánchez",
      "quelle": "Tagesspiegel"

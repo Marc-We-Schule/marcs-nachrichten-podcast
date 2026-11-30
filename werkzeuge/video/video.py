@@ -356,6 +356,10 @@ def main():
     audio = os.path.join(a.repo, "folgen", a.folge + ".m4a"); chap = os.path.join(a.repo, "folgen", a.folge + ".chapters.json"); inhalt = json.load(open(a.inhalt, encoding="utf-8"))
     dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", audio], capture_output=True, text=True).stdout)
     if a.max: dauer = min(dauer, a.max)
+    for kn, ml in inhalt.get("kapitel", {}).items():          # Zitate: Auslassungen nur als [...] (Marc, 30.11.2026)
+        for m in ml:
+            t = (m.get("visual") or {}).get("text", "") if (m.get("visual") or {}).get("art") == "zitat" else ""
+            if "…" in t or re.search(r"(?<!\[)\.\.\.(?!\])", t): print(f"WARNUNG Kapitel {kn}, Zitat von {m['visual'].get('name')}: Auslassung bitte als [...] schreiben, nicht als … oder ...", flush=True)
     kap = [k for k in kapitel_lesen(chap, dauer) if k["start"] < dauer]
     woerter = woerter_holen(audio, a.woerter); segs = [s for s in zeitplan(kap, inhalt, woerter, dauer) if s["von"] < dauer]
     for s in segs: s["bis"] = min(s["bis"], dauer)
