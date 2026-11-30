@@ -12,6 +12,7 @@ Marc (30.11.2026): Zu einer Folge soll es auf Wunsch ein Video geben: Studio mit
    - **Ton und Kapitel kommen aus der Folge** (`folgen/ID.m4a`, `ID.chapters.json`).
    - Ohne `--woerter` wird der Ton mit `transkript.py` (Spracherkennung, Modell „small“) in Wörter mit Zeitstempeln umgewandelt (ca. 2 Minuten, Modell-Download beim ersten Mal). Daran wird bestimmt, **wann jede Meldung im Ton beginnt**. Fehlt `faster-whisper`, werden die Zeitpunkte nach Textlänge geschätzt (ungenauer, im Prüfstatus sagen).
    - Dauer: etwa 6 Minuten für eine 10-Minuten-Folge. Ergebnis etwa 17 bis 20 MB, dazu `…quellen.txt`.
+   **Entwurf als Ausschnitt (Wunsch von Marc, 30.11.2026):** Zum Abstimmen von Änderungen zuerst nur einen kurzen Abschnitt bauen, etwa 1 bis 2 Minuten, mit `--von 343 --bis 409` (Sekunden in der Folge, zum Beispiel ein Kapitel mit Grafik und Zitaten). Das dauert etwa eine halbe Minute, hat keinen Abspann und lässt Marc schnell Rückmeldung geben. Das ganze Video erst nach seiner Rückmeldung.
 3. **Ansehen vor dem Senden:** mindestens 8 bis 10 Einzelbilder an verschiedenen Stellen (Kapitelanfänge, Zitate, Grafiken). Prüfen, ob Bild und Text zusammenpassen, nichts abgeschnitten ist und Zahlen mit dem Archiv übereinstimmen. Dauer mit `ffprobe` gegen den Ton prüfen.
 4. **Das Video wird nicht ins Repository committet** (die Git-Historie würde dauerhaft wachsen). Es wird Marc per `SendUserFile` geschickt, ehrlich mit Prüfstatus (nicht abgespielt, Ton nicht gehört, falls so).
 

@@ -330,7 +330,7 @@ def abspann(credits, sek_pro_seite=6, pro_seite=6):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("folge"); ap.add_argument("--repo", required=True); ap.add_argument("--inhalt", required=True); ap.add_argument("--out", default="video.mp4")
-    ap.add_argument("--woerter"); ap.add_argument("--cache", default="bild-cache"); ap.add_argument("--fps", type=int, default=20); ap.add_argument("--max", type=float, default=0)
+    ap.add_argument("--woerter"); ap.add_argument("--cache", default="bild-cache"); ap.add_argument("--fps", type=int, default=20); ap.add_argument("--max", type=float, default=0); ap.add_argument("--von", type=float, default=0, help="Ausschnitt: Start in Sekunden (für Entwürfe)"); ap.add_argument("--bis", type=float, default=0, help="Ausschnitt: Ende in Sekunden")
     a = ap.parse_args()
     audio = os.path.join(a.repo, "folgen", a.folge + ".m4a"); chap = os.path.join(a.repo, "folgen", a.folge + ".chapters.json"); inhalt = json.load(open(a.inhalt, encoding="utf-8"))
     dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", audio], capture_output=True, text=True).stdout)
@@ -341,16 +341,22 @@ def main():
     print("Kapitel:", len(kap), "· Meldungen:", len(segs), "· Dauer:", round(dauer), "s", flush=True)
     for s in segs: print(f"  {s['von']:6.1f}–{s['bis']:6.1f}  K{s['kap'] + 1:<2} {s['titel'][:60]}  [{(s.get('visual') or {}).get('art', '-')}]", flush=True)
     st = Studio(kap, segs, inhalt.get("eilmeldungen", []), a.folge, dauer, a.fps, audio, a.cache)
-    seiten, sps = abspann(st.credits); n_audio = int(math.ceil(dauer * a.fps))
+    ausschnitt = bool(a.von or a.bis); von = a.von; bis = min(a.bis or dauer, dauer)
+    seiten, sps = ([], 6) if ausschnitt else abspann(st.credits)
+    n0 = int(von * a.fps); n_audio = int(math.ceil(bis * a.fps))
     meta = ";FFMETADATA1\n" + "".join(f"[CHAPTER]\nTIMEBASE=1/1000\nSTART={int(k['start'] * 1000)}\nEND={int(k['ende'] * 1000)}\ntitle={k['roh']}\n" for k in kap)
     mp = a.out + ".meta"; open(mp, "w", encoding="utf-8").write(meta)
-    cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(a.fps), "-i", "-", "-i", audio, "-i", mp,
+    if ausschnitt:
+        cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(a.fps), "-i", "-", "-ss", str(von), "-t", str(bis - von), "-i", audio,
+               "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "26", "-preset", "medium", "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart", a.out]
+    else:
+        cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(a.fps), "-i", "-", "-i", audio, "-i", mp,
            "-map", "0:v", "-map", "1:a", "-map_metadata", "2", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "26", "-preset", "medium", "-c:a", "aac", "-b:a", "64k",
            "-af", f"apad=pad_dur={len(seiten) * sps}", "-t", str(dauer + len(seiten) * sps), "-movflags", "+faststart", a.out]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    for n in range(n_audio):
+    for n in range(n0, n_audio):
         p.stdin.write(st.frame(n).tobytes())
-        if n % (a.fps * 30) == 0: print(f"  {n / a.fps:6.0f} s / {dauer:.0f} s", flush=True)
+        if n % (a.fps * 30) == 0: print(f"  {n / a.fps:6.0f} s / {bis:.0f} s", flush=True)
     for im in seiten:
         b = im.tobytes()
         for _ in range(sps * a.fps): p.stdin.write(b)
