@@ -344,7 +344,7 @@ def abspann(credits, sek_pro_seite=6, pro_seite=6):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("folge"); ap.add_argument("--repo", required=True); ap.add_argument("--inhalt", required=True); ap.add_argument("--out", default="video.mp4")
-    ap.add_argument("--woerter"); ap.add_argument("--cache", default="bild-cache"); ap.add_argument("--fps", type=int, default=20); ap.add_argument("--max", type=float, default=0); ap.add_argument("--von", type=float, default=0, help="Ausschnitt: Start in Sekunden (für Entwürfe)"); ap.add_argument("--bis", type=float, default=0, help="Ausschnitt: Ende in Sekunden")
+    ap.add_argument("--woerter"); ap.add_argument("--cache", default="bild-cache"); ap.add_argument("--fps", type=int, default=20); ap.add_argument("--crf", type=int, default=26); ap.add_argument("--max", type=float, default=0); ap.add_argument("--von", type=float, default=0, help="Ausschnitt: Start in Sekunden (für Entwürfe)"); ap.add_argument("--bis", type=float, default=0, help="Ausschnitt: Ende in Sekunden")
     a = ap.parse_args()
     audio = os.path.join(a.repo, "folgen", a.folge + ".m4a"); chap = os.path.join(a.repo, "folgen", a.folge + ".chapters.json"); inhalt = json.load(open(a.inhalt, encoding="utf-8"))
     dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", audio], capture_output=True, text=True).stdout)
@@ -362,10 +362,10 @@ def main():
     mp = a.out + ".meta"; open(mp, "w", encoding="utf-8").write(meta)
     if ausschnitt:
         cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(a.fps), "-i", "-", "-ss", str(von), "-t", str(bis - von), "-i", audio,
-               "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "26", "-preset", "medium", "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart", a.out]
+               "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", str(a.crf), "-preset", "medium", "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart", a.out]
     else:
         cmd = ["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(a.fps), "-i", "-", "-i", audio, "-i", mp,
-           "-map", "0:v", "-map", "1:a", "-map_metadata", "2", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "26", "-preset", "medium", "-c:a", "aac", "-b:a", "64k",
+           "-map", "0:v", "-map", "1:a", "-map_metadata", "2", "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", str(a.crf), "-preset", "medium", "-c:a", "aac", "-b:a", "64k",
            "-af", f"apad=pad_dur={len(seiten) * sps}", "-t", str(dauer + len(seiten) * sps), "-movflags", "+faststart", a.out]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for n in range(n0, n_audio):
