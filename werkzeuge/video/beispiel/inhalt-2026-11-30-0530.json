@@ -1,0 +1,804 @@
+{
+ "folge": "2026-11-30-0530",
+ "hinweis": "Inhalte aus dem Nachrichten-Archiv (Branch nachrichten-archiv, 2026-11-30.md). Nur was dort steht. Anker = Wörter, wo die Meldung im Ton beginnt.",
+ "eilmeldungen": [
+  "SPANIEN: PP 132, PSOE 116, Vox 52 Sitze. PP und Vox zusammen 184 von 350 (Tagesschau)",
+  "GAZA: Israel billigt erste internationale Stabilisierungstruppe (Tagesschau, Al Jazeera)",
+  "NORDKOREA: Kim Jong Un reist auf Einladung von Xi nach China (BBC)",
+  "ALASKA: Erdbeben der Stärke 7,5 bei den Aleuten, Tsunami-Warnung für Teile der Inseln (Straits Times)",
+  "IRAN: Hormus-Angebot gilt weiter, drei Tanker laut Marine auf Minen gelaufen (Al Jazeera)",
+  "UKRAINE: Selenskyj bietet Waffenruhe entlang der Front an (Kyiv Independent)",
+  "SCHWEIZ: Ja zu Waffenexporten in 36 Länder und zum Böllerverbot (BBC)",
+  "KONGO: Ebola-Epidemie fordert 6.025 Tote (Straits Times, RTÉ, Daily Maverick)",
+  "MYANMAR: mehr als 70 Tote bei Luftangriffen des Militärs (Al Jazeera)",
+  "RENTE: Klingbeil verteidigt Entwurf, aus der Union heißt es „nicht akzeptabel“ (Tagesschau)",
+  "ESTLAND: Grenze zu Russland geschlossen, nur Kurztext gelesen (France 24)",
+  "HEUTE: Sarkozy-Urteil um 13:30 Uhr, Duterte-Prozess beginnt, Merz in Rom"
+ ],
+ "kapitel": {
+  "1": [
+   {
+    "titel": "Guten Morgen: Nachrichten vom Montag, 30. November",
+    "inhalt": "Erst die vollständige Ausgabe von Mitternacht, danach alles, was seitdem neu ist."
+   },
+   {
+    "anker": "Berichtigung vorweg",
+    "titel": "Berichtigung zu Spanien",
+    "inhalt": "PP und Vox haben zusammen 184 Sitze, nicht 187. Das Endergebnis ist ausgezählt.",
+    "quellen": [
+     "Tagesschau",
+     "MercoPress"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "187 → 184",
+     "text": "Sitze von PP und Vox zusammen: Stand Mitternacht, jetzt Endergebnis",
+     "quelle": "Tagesschau, MercoPress"
+    }
+   }
+  ],
+  "2": [
+   {
+    "titel": "Spanien: Machtwechsel nach rechts",
+    "inhalt": "Die konservative PP von Alberto Núñez Feijóo wird stärkste Kraft. Mit der rechtsextremen Vox hat sie die Mehrheit im Parlament.",
+    "quellen": [
+     "ORF",
+     "SMH",
+     "RTÉ",
+     "Tagesschau"
+    ],
+    "visual": {
+     "art": "bild",
+     "suche": [
+      "Madrid skyline"
+     ]
+    }
+   },
+   {
+    "anker": "Für eine Mehrheit braucht",
+    "titel": "Spanien: Mehrheit liegt bei 176 Sitzen",
+    "inhalt": "Im Parlament mit 350 Sitzen reichen 176 für eine Mehrheit.",
+    "quellen": [
+     "ORF"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "176 von 350",
+     "text": "Sitze für die Mehrheit im spanischen Parlament",
+     "quelle": "ORF"
+    }
+   },
+   {
+    "anker": "Vox hat sich gegenüber",
+    "titel": "Vox legt deutlich zu",
+    "inhalt": "Bei der letzten Wahl hatte die rechtsextreme Partei 33 Sitze.",
+    "quellen": [
+     "SMH",
+     "RTÉ"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "33",
+     "text": "Sitze der Vox bei der letzten Wahl (2023), jetzt deutlich mehr",
+     "quelle": "SMH, RTÉ"
+    }
+   },
+   {
+    "anker": "Die Wahlbeteiligung lag",
+    "titel": "Hohe Wahlbeteiligung",
+    "inhalt": "Die Beteiligung lag bei über 79 Prozent, so hoch wie seit 1982 nicht mehr.",
+    "quellen": [
+     "RTÉ"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "über 79 %",
+     "text": "Wahlbeteiligung, höchster Wert seit 1982",
+     "quelle": "RTÉ"
+    }
+   },
+   {
+    "anker": "Ministerpräsident Pedro",
+    "titel": "Sánchez räumt Niederlage ein",
+    "inhalt": "Der Ministerpräsident gratuliert Feijóo.",
+    "quellen": [
+     "Tagesschau",
+     "RTÉ"
+    ],
+    "visual": {
+     "art": "zitat",
+     "text": "Heute ist eine traurige Nacht für unser Land.",
+     "name": "Pedro Sánchez",
+     "rolle": "Ministerpräsident, Sozialisten (PSOE)",
+     "quelle": "Tagesschau, RTÉ"
+    }
+   },
+   {
+    "anker": "gemeinsam in vier Regionen",
+    "titel": "PP und Vox regieren schon in vier Regionen",
+    "inhalt": "Eine Koalition im ganzen Land wäre die erste Regierungsbeteiligung einer Rechtsaußenpartei seit der Franco-Diktatur.",
+    "quellen": [
+     "ORF",
+     "RTÉ"
+    ]
+   },
+   {
+    "anker": "Die wichtigsten Themen",
+    "titel": "Wahlkampfthemen",
+    "inhalt": "Was die Wahl bestimmte.",
+    "quellen": [
+     "SMH"
+    ],
+    "visual": {
+     "art": "liste",
+     "titel": "Bestimmende Themen",
+     "punkte": [
+      "Wohnungsnot",
+      "Migration",
+      "Hohe Lebenshaltungskosten"
+     ],
+     "quelle": "SMH"
+    }
+   },
+   {
+    "anker": "Zum Hintergrund",
+    "titel": "Was bisher geschah",
+    "inhalt": "Pedro Sánchez regierte seit 2018, zuletzt mit Hilfe mehrerer kleiner Regional- und Linksparteien."
+   }
+  ],
+  "3": [
+   {
+    "titel": "Schweiz: Ja zu Waffenexporten",
+    "inhalt": "Waffen dürfen in 36 Länder, darunter alle EU-Staaten, USA, Großbritannien, Japan und Australien, auch wenn diese Krieg führen. Die Ukraine ist ausgenommen.",
+    "quellen": [
+     "BBC"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "36 Länder",
+     "text": "Waffenexporte künftig erlaubt, die Ukraine ist ausgenommen (Neutralität)",
+     "quelle": "BBC"
+    }
+   },
+   {
+    "anker": "Menschenrechtsorganisation",
+    "titel": "Kritik an der Entscheidung",
+    "inhalt": "Amnesty International kritisiert den Beschluss.",
+    "quellen": [
+     "BBC"
+    ]
+   },
+   {
+    "anker": "Außerdem stimmten die Schweizer",
+    "titel": "Schweiz: Böllerverbot für Privatleute",
+    "inhalt": "Die Schweizer stimmten auch für ein Verbot von Böllern für Privatleute.",
+    "quellen": [
+     "Tagesschau",
+     "Deutschlandfunk"
+    ]
+   },
+   {
+    "anker": "Finanzminister",
+    "titel": "Rente: Klingbeil verteidigt den Entwurf",
+    "inhalt": "Der Finanzminister verteidigt den Rentenentwurf von Arbeitsminister Schweitzer.",
+    "quellen": [
+     "Tagesschau"
+    ],
+    "visual": {
+     "art": "zitat",
+     "text": "… klugen Kompromiss",
+     "name": "Lars Klingbeil",
+     "rolle": "Finanzminister (SPD), über den Rentenentwurf",
+     "quelle": "Tagesschau"
+    }
+   },
+   {
+    "anker": "Unionsfraktion Chef",
+    "titel": "Rente: Kritik aus der Union und von Arbeitgebern",
+    "inhalt": "Unionsfraktionschef Frei und die Arbeitgeberverbände kritisieren den Entwurf.",
+    "quellen": [
+     "Spiegel",
+     "Tagesschau"
+    ],
+    "visual": {
+     "art": "zitat",
+     "text": "… nicht akzeptabel",
+     "name": "Aus der Union",
+     "rolle": "ohne Namensnennung, über den Rentenentwurf",
+     "quelle": "Spiegel, Tagesschau"
+    }
+   },
+   {
+    "anker": "Die FDP lockert",
+    "titel": "FDP lockert Abgrenzung zur AfD",
+    "inhalt": "Sie will künftig „an der Sache“ abstimmen, auch wenn die AfD zustimmt.",
+    "quellen": [
+     "Spiegel"
+    ]
+   },
+   {
+    "anker": "Josef Schuster bleibt",
+    "titel": "Zentralrat der Juden",
+    "inhalt": "Josef Schuster bleibt Präsident des Zentralrats der Juden in Deutschland.",
+    "quellen": [
+     "Tagesschau",
+     "Spiegel"
+    ]
+   }
+  ],
+  "4": [
+   {
+    "titel": "Ukraine-Krieg, Tag 1.740",
+    "inhalt": "Selenskyj: Die Ukraine ist zu einer Waffenruhe entlang der jetzigen Front bereit, damit verhandelt werden kann.",
+    "quellen": [
+     "Kyiv Independent"
+    ],
+    "visual": {
+     "art": "bild",
+     "suche": [
+      "Ukraine location map"
+     ]
+    }
+   },
+   {
+    "anker": "Russland habe die Ukraine",
+    "titel": "Russische Angriffe in einer Woche",
+    "inhalt": "Nach Angaben von Selenskyj. Die Zahlen sind nicht unabhängig geprüft.",
+    "quellen": [
+     "Kyiv Independent"
+    ],
+    "visual": {
+     "art": "zahlen",
+     "titel": "Angriffe auf die Ukraine in einer Woche (Angaben Selenskyjs)",
+     "zahlen": [
+      [
+       "1.960",
+       "Drohnen"
+      ],
+      [
+       "1.600",
+       "Gleitbomben"
+      ],
+      [
+       "8",
+       "Raketen"
+      ]
+     ],
+     "quelle": "Kyiv Independent"
+    }
+   },
+   {
+    "anker": "wurden bei stundenlangen Angriffen",
+    "titel": "Charkiw: Angriffe über Stunden",
+    "inhalt": "Mindestens 14 Menschen wurden verletzt, darunter ein einjähriges Kind.",
+    "quellen": [
+     "Kyiv Independent"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "mind. 14",
+     "text": "Verletzte in Charkiw, darunter ein einjähriges Kind",
+     "quelle": "Kyiv Independent"
+    }
+   },
+   {
+    "anker": "Russland meldet seinerseits",
+    "titel": "Russland: über 1.000 ukrainische Drohnen abgeschossen",
+    "inhalt": "In einer Nacht, laut russischen Angaben. Das lässt sich nicht unabhängig prüfen.",
+    "quellen": [
+     "Kyiv Independent"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "über 1.000",
+     "text": "ukrainische Drohnen in einer Nacht abgeschossen, nur russische Angabe",
+     "quelle": "Kyiv Independent"
+    }
+   }
+  ],
+  "5": [
+   {
+    "titel": "Kreta: Rund 2.000 Geflüchtete seit Freitag",
+    "inhalt": "In kleinen Booten aus Nordafrika. Der Migrationsminister spricht vom schwierigsten Wochenende des Jahres.",
+    "quellen": [
+     "BBC",
+     "Al Jazeera",
+     "Tagesschau"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "rund 2.000",
+     "text": "Geflüchtete seit Freitag auf Kreta angekommen",
+     "quelle": "BBC, Al Jazeera, Tagesschau"
+    }
+   },
+   {
+    "anker": "In Albanien gab es",
+    "titel": "Albanien: erneut gewaltsame Proteste",
+    "inhalt": "Die Proteste richten sich gegen die Regierung.",
+    "quellen": [
+     "Deutschlandfunk",
+     "Spiegel"
+    ]
+   },
+   {
+    "anker": "In Georgien",
+    "titel": "Georgien: Proteste gegen Annäherung an Russland",
+    "inhalt": "Zehntausende demonstrierten dagegen.",
+    "quellen": [
+     "Tagesschau"
+    ]
+   },
+   {
+    "anker": "In Istanbul protestierten",
+    "titel": "Istanbul: Proteste gegen hohe Preise",
+    "inhalt": "Menschen demonstrierten gegen hohe Lebenshaltungskosten.",
+    "quellen": [
+     "Deutschlandfunk"
+    ]
+   },
+   {
+    "anker": "laut einer Umfrage",
+    "titel": "Polen: Umfrage zu Russland",
+    "inhalt": "Fast die Hälfte der Polen möchte die diplomatischen Beziehungen zu Russland abbrechen.",
+    "quellen": [
+     "Kyiv Independent"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "fast 1 von 2",
+     "text": "Polen wollen laut Umfrage die diplomatischen Beziehungen zu Russland abbrechen",
+     "quelle": "Kyiv Independent"
+    }
+   }
+  ],
+  "6": [
+   {
+    "titel": "Israel: Netanjahu trifft Eisenkot",
+    "inhalt": "Zwei Stunden in Tel Aviv. Danach spielt Eisenkot eine Einheitsregierung herunter, israelische Medien berichten vom Abbruch der Gespräche.",
+    "quellen": [
+     "Al Jazeera",
+     "Spiegel"
+    ],
+    "visual": {
+     "art": "bild",
+     "suche": [
+      "Israel location map"
+     ]
+    }
+   },
+   {
+    "anker": "Angriffe auf den saudischen Hafen",
+    "titel": "Huthi melden Angriffe auf Saudi-Arabien",
+    "inhalt": "Auf den Hafen Dschidda und Gasanlagen. Saudi-Arabien bestätigt das nicht.",
+    "quellen": [
+     "BBC"
+    ]
+   },
+   {
+    "anker": "Pakistan schickt Soldaten",
+    "titel": "Pakistan schickt Truppen nach Saudi-Arabien",
+    "inhalt": "Das berichten France 24 und Al Jazeera (nur Kurztext).",
+    "quellen": [
+     "France 24",
+     "Al Jazeera"
+    ]
+   },
+   {
+    "anker": "Washington Post",
+    "titel": "Iran-Krieg: SpaceX widerspricht",
+    "inhalt": "Die Washington Post berichtete, Iran habe das Satelliten-Internet Starlink für Angriffe auf US-Soldaten genutzt.",
+    "quellen": [
+     "Al Jazeera",
+     "Spiegel"
+    ]
+   },
+   {
+    "anker": "offensichtlich falsch",
+    "titel": "SpaceX bestreitet den Bericht",
+    "inhalt": "Das Unternehmen verlangt Richtigstellung und Entschuldigung. Aussage gegen Aussage.",
+    "quellen": [
+     "Al Jazeera",
+     "Spiegel"
+    ],
+    "visual": {
+     "art": "zitat",
+     "text": "… offensichtlich falsch",
+     "name": "SpaceX",
+     "rolle": "Unternehmen, zum Bericht der Washington Post",
+     "quelle": "Al Jazeera, Spiegel"
+    }
+   }
+  ],
+  "7": [
+   {
+    "titel": "Myanmar: Mehr als 70 Tote nach Luftangriffen",
+    "inhalt": "Des Militärs auf eine Hochzeit, Schulen und Wohngebiete zwischen Donnerstag und Samstag.",
+    "quellen": [
+     "Al Jazeera",
+     "Deutschlandfunk"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "über 70",
+     "text": "Tote nach Luftangriffen des Militärs, laut Berichten",
+     "quelle": "Al Jazeera, Deutschlandfunk"
+    }
+   },
+   {
+    "anker": "erschossen bewaffnete",
+    "titel": "Pakistan: Elf Bergleute erschossen",
+    "inhalt": "Bewaffnete töteten sie in der Provinz Belutschistan.",
+    "quellen": [
+     "Al Jazeera"
+    ]
+   },
+   {
+    "anker": "Demokratischen Republik",
+    "titel": "Kongo: Schwerste Ebola-Epidemie der Landesgeschichte",
+    "inhalt": "Gegen den Bundibugyo-Erreger gibt es keinen zugelassenen Impfstoff.",
+    "quellen": [
+     "Straits Times (nach Reuters)",
+     "RTÉ",
+     "Daily Maverick"
+    ],
+    "visual": {
+     "art": "zahlen",
+     "titel": "Ebola im Kongo",
+     "zahlen": [
+      [
+       "6.025",
+       "Tote"
+      ],
+      [
+       "12.254",
+       "Infizierte"
+      ]
+     ],
+     "quelle": "Straits Times, RTÉ, Daily Maverick"
+    }
+   },
+   {
+    "anker": "In Guatemala wurde",
+    "titel": "Guatemala: früherer Oberst festgenommen",
+    "inhalt": "Ihm werden Gräueltaten im Bürgerkrieg vorgeworfen (nur Kurztext).",
+    "quellen": [
+     "Al Jazeera"
+    ]
+   },
+   {
+    "anker": "Mitgründer der Band",
+    "titel": "Mike Love ist gestorben",
+    "inhalt": "Der Mitgründer der Beach Boys wurde 85 Jahre alt.",
+    "quellen": [
+     "BBC",
+     "Tagesschau"
+    ]
+   }
+  ],
+  "8": [
+   {
+    "titel": "Neu seit Mitternacht: Spanien",
+    "inhalt": "Nach Auszählung fast aller Stimmen steht das Endergebnis fest.",
+    "quellen": [
+     "Tagesschau",
+     "MercoPress"
+    ]
+   },
+   {
+    "anker": "Die Volkspartei kommt auf",
+    "titel": "Spanien: Das Endergebnis (99,9 % ausgezählt)",
+    "inhalt": "Stimmenanteile laut Innenministerium. Vox liegt bei 52 Sitzen, 19 mehr als 2023.",
+    "quellen": [
+     "Tagesschau",
+     "MercoPress"
+    ],
+    "visual": {
+     "art": "balken",
+     "titel": "Stimmenanteil in Prozent",
+     "daten": [
+      [
+       "PP",
+       32.5,
+       "32,5 %",
+       "pp"
+      ],
+      [
+       "PSOE",
+       28.9,
+       "28,9 %",
+       "psoe"
+      ],
+      [
+       "Vox",
+       16.1,
+       "16,1 %",
+       "vox"
+      ]
+     ],
+     "quelle": "Innenministerium, nach Tagesschau und MercoPress"
+    }
+   },
+   {
+    "anker": "Vox kommt auf",
+    "titel": "Vox gewinnt 19 Sitze dazu",
+    "inhalt": "Die rechtsextreme Partei erreicht 16,1 Prozent und 52 Sitze.",
+    "quellen": [
+     "Tagesschau",
+     "MercoPress"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "33 → 52",
+     "text": "Sitze der Vox: letzte Wahl (2023) und jetzt, 19 mehr",
+     "quelle": "Tagesschau, MercoPress"
+    }
+   },
+   {
+    "anker": "Zusammen haben Volkspartei",
+    "titel": "Spanien: PP und Vox haben die Mehrheit",
+    "inhalt": "Zusammen 184 von 350 Sitzen, nötig sind 176.",
+    "quellen": [
+     "Tagesschau",
+     "MercoPress"
+    ],
+    "visual": {
+     "art": "sitze",
+     "titel": "Sitzverteilung (350 Sitze)",
+     "gesamt": 350,
+     "mehrheit": 176,
+     "partei": [
+      [
+       "PSOE",
+       116,
+       "psoe"
+      ],
+      [
+       "Übrige",
+       50,
+       "grau"
+      ],
+      [
+       "PP",
+       132,
+       "pp"
+      ],
+      [
+       "Vox",
+       52,
+       "vox"
+      ]
+     ],
+     "koalition": [
+      "PP",
+      "Vox"
+     ],
+     "quelle": "Innenministerium, nach Tagesschau und MercoPress. 'Übrige' = 350 minus drei Parteien (berechnet)"
+    }
+   },
+   {
+    "anker": "Mit einer kleinen Regionalpartei",
+    "titel": "Mit UPN aus Navarra wären es 186",
+    "inhalt": "Das berichtet MercoPress.",
+    "quellen": [
+     "MercoPress"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "186",
+     "text": "Sitze für die Rechte, wenn die Regionalpartei UPN aus Navarra dazukommt",
+     "quelle": "MercoPress"
+    }
+   },
+   {
+    "anker": "Spanien hat heute gesprochen",
+    "titel": "Feijóo: „Spanien hat gesprochen“",
+    "inhalt": "Der Wahlsieger über das Ergebnis.",
+    "quellen": [
+     "Tagesschau",
+     "MercoPress"
+    ],
+    "visual": {
+     "art": "zitat",
+     "text": "Spanien hat heute gesprochen, und zwar deutlich.",
+     "name": "Alberto Núñez Feijóo",
+     "rolle": "Vorsitzender der Volkspartei (PP)",
+     "quelle": "MercoPress"
+    }
+   },
+   {
+    "anker": "Präsident Donald Trump",
+    "titel": "Trump freut sich über Sánchez' Niederlage",
+    "inhalt": "Der US-Präsident kommentierte das Ergebnis.",
+    "quellen": [
+     "Tagesspiegel"
+    ],
+    "visual": {
+     "art": "zitat",
+     "text": "Das ist eine gute Sache. Er hat einen schrecklichen Job gemacht … Er hat es verdient, zu verlieren.",
+     "name": "Donald Trump",
+     "rolle": "US-Präsident, über Pedro Sánchez",
+     "quelle": "Tagesspiegel"
+    }
+   },
+   {
+    "anker": "Auch Argentiniens Präsident",
+    "titel": "Auch Milei und Macron gratulieren",
+    "inhalt": "Argentiniens Präsident Javier Milei und Frankreichs Präsident Emmanuel Macron gratulierten Feijóo.",
+    "quellen": [
+     "MercoPress",
+     "Folha"
+    ]
+   }
+  ],
+  "9": [
+   {
+    "titel": "Gaza: Erste internationale Truppe genehmigt",
+    "inhalt": "Das israelische Kabinett billigt einen ersten Versuchseinsatz der von den USA unterstützten Stabilisierungstruppe. Ihre einzige Aufgabe: die Hamas entwaffnen.",
+    "quellen": [
+     "Tagesschau",
+     "Al Jazeera",
+     "Japan Times",
+     "SMH"
+    ]
+   },
+   {
+    "anker": "Friedensrat",
+    "titel": "Die Truppe geht auf Trumps „Friedensrat“ zurück",
+    "inhalt": "Er soll die Waffenruhe in Gaza absichern.",
+    "quellen": [
+     "Tagesschau",
+     "Al Jazeera"
+    ]
+   },
+   {
+    "anker": "Militärstaatsanwaltschaft",
+    "titel": "Israel: Todesstrafe soll beantragt werden",
+    "inhalt": "Erstmals nach einem neuen Gesetz, für einen Palästinenser, dem die Tötung eines Siedlers vorgeworfen wird.",
+    "quellen": [
+     "Al Jazeera"
+    ]
+   }
+  ],
+  "10": [
+   {
+    "titel": "Kim Jong Un reist nach China",
+    "inhalt": "Auf Einladung von Xi Jinping, sein zweiter Besuch in diesem Jahr. Termine sind offen. Xi trifft später beim G20-Gipfel in Florida Trump.",
+    "quellen": [
+     "BBC",
+     "The Hindu",
+     "FAZ",
+     "New York Times"
+    ],
+    "visual": {
+     "art": "bild",
+     "suche": [
+      "North Korea location map"
+     ]
+    }
+   },
+   {
+    "anker": "In Alaska",
+    "titel": "Alaska: Erdbeben der Stärke 7,5",
+    "inhalt": "Vor den Aleuten. Tsunami-Warnung für Teile der Inseln, nicht für die übrige Pazifikküste der USA und Kanadas. Schäden sind noch unbekannt.",
+    "quellen": [
+     "Straits Times"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "7,5",
+     "text": "Stärke des Erdbebens vor den Aleuten (Alaska)",
+     "quelle": "Straits Times"
+    }
+   }
+  ],
+  "11": [
+   {
+    "titel": "Iran: Hormus-Angebot gilt weiter",
+    "inhalt": "Außenminister Araghchi: Iran könnte die Straße von Hormus binnen zwei Tagen öffnen, wenn die USA Irans Forderungen erfüllen.",
+    "quellen": [
+     "Al Jazeera"
+    ],
+    "visual": {
+     "art": "bild",
+     "suche": [
+      "Iran location map"
+     ]
+    }
+   },
+   {
+    "anker": "Marine behauptet",
+    "titel": "Drei Tanker auf Minen gelaufen? Nur Angaben der Kriegsparteien",
+    "inhalt": "So die iranische Marine. Das US-Militär meldet eine zerstörte Minenleger-Drohne.",
+    "quellen": [
+     "Al Jazeera"
+    ],
+    "visual": {
+     "art": "zahl",
+     "zahl": "3",
+     "text": "Öltanker laut iranischer Marine auf Minen gelaufen, nicht unabhängig bestätigt",
+     "quelle": "Al Jazeera"
+    }
+   },
+   {
+    "anker": "Houthi im Jemen behaupten",
+    "titel": "Huthi: Angriffe auf Flughafen Riad und Energieanlagen",
+    "inhalt": "Saudi-Arabien fing laut eigenen Angaben Raketen ab und gab Sicherheitswarnungen aus.",
+    "quellen": [
+     "The Hindu"
+    ],
+    "visual": {
+     "art": "bild",
+     "suche": [
+      "Yemen location map"
+     ]
+    }
+   }
+  ],
+  "12": [
+   {
+    "titel": "Estland schließt die Grenze zu Russland",
+    "inhalt": "Wegen eines mutmaßlichen Sabotageplans. Die Quellen waren nur im Kurztext lesbar.",
+    "quellen": [
+     "France 24",
+     "Le Monde"
+    ],
+    "visual": {
+     "art": "bild",
+     "suche": [
+      "Estonia location map"
+     ]
+    }
+   },
+   {
+    "anker": "In Moldau hat",
+    "titel": "Moldau: Stoianoglo gewinnt in Gagausien",
+    "inhalt": "Alexandr Stoianoglo ist offen für einen EU-Beitritt Moldaus.",
+    "quellen": [
+     "Kyiv Independent"
+    ],
+    "visual": {
+     "art": "bild",
+     "suche": [
+      "Moldova location map"
+     ]
+    }
+   },
+   {
+    "anker": "wächst die Kritik am Rentenplan",
+    "titel": "Rente: DIW-Präsident Fratzscher kritisiert den Entwurf",
+    "inhalt": "Er sei nicht vollständig finanziert und belaste die junge Generation zu sehr.",
+    "quellen": [
+     "Tagesspiegel"
+    ]
+   },
+   {
+    "anker": "spielt das Weiße Haus",
+    "titel": "Nvidia: Weißes Haus spielt Risiko herunter",
+    "inhalt": "Vor der Aussage von Konzernchef Huang im Kongress.",
+    "quellen": [
+     "The Hindu"
+    ]
+   },
+   {
+    "anker": "Und das steht heute an",
+    "titel": "Heute erwartet",
+    "inhalt": "Drei Termine für den Tag.",
+    "quellen": [
+     "Tagesspiegel",
+     "Tagesschau"
+    ],
+    "visual": {
+     "art": "liste",
+     "titel": "Heute",
+     "punkte": [
+      "13:30 Uhr: Berufungsurteil gegen Sarkozy in Paris",
+      "Den Haag: Prozess gegen Duterte beginnt",
+      "Rom: Merz bei Papst Leo und Meloni"
+     ],
+     "quelle": "Tagesspiegel, Tagesschau"
+    }
+   }
+  ]
+ }
+}

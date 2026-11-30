@@ -34,9 +34,15 @@ def _curl(url, out=None, params=None):
         cmd += ["-G", url]
     else:
         cmd += [url]
-    if out: cmd += ["-o", out]
+    if out: cmd += ["-f", "-o", out]       # -f: bei HTTP-Fehler (z. B. 429) fehlschlagen statt eine Fehlerseite zu speichern
     r = subprocess.run(cmd, capture_output=True, timeout=90)
     return r.stdout if not out else r.returncode == 0
+
+def _download(url, datei):
+    for versuch in range(4):
+        if _curl(url, out=datei) and os.path.getsize(datei) >= 5000: return True
+        time.sleep(3 + 4 * versuch)
+    return False
 
 def _clean(s, n=60):
     s = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
@@ -47,8 +53,10 @@ def suche(begriff, cache_dir, limit=15):
     if "location map" in begriff.lower():
         ort = re.sub(r"\s*location map\s*$", "", begriff, flags=re.I).strip()
         for v in (begriff, ort + " map", ort + " locator map", ort + " political map"):
-            r = _suche(v, cache_dir, limit, begriff)
-            if r: return r
+            for versuch in range(2):
+                r = _suche(v, cache_dir, limit, begriff)
+                if r: return r
+                time.sleep(4)
         return []
     return _suche(begriff, cache_dir, limit, begriff)
 
@@ -81,6 +89,7 @@ def _suche(begriff, cache_dir, limit, schluessel):
         if "map" in begriff.lower():     # Kartensuche: nur echte, moderne Karten (keine Fotos, keine historischen Karten)
             ort = re.sub(r"\s*location map\s*$", "", begriff.lower()).strip()
             if not re.search(r"map|karte|locator", titel, re.I) or re.search(r"\b1[0-8]\d\d\b|histor|ancient|antique|old\b|wall map|serio|comic|cartoon|caricature|satir|propaganda|vintage|puzzle", titel, re.I): continue
+            if re.search(r"[-_ ](ar|he|fa|ru|zh|ja|ko)\.(svg|png|jpg)$", titel, re.I): continue   # keine Karten mit nichtlateinischer Beschriftung
             if not re.match(re.escape(ort) + r"\b", titel.replace("File:", "").lower()): continue   # Titel muss mit dem Ort beginnen ('Africa', nicht 'South Africa')
         w, h = ii.get("thumbwidth") or ii.get("width") or 0, ii.get("thumbheight") or ii.get("height") or 0
         mime = ii.get("mime", "")
@@ -90,12 +99,12 @@ def _suche(begriff, cache_dir, limit, schluessel):
         if SPERRE.search(_clean(m.get("ImageDescription", {}).get("value"), 200)): continue
         ext = ".png" if ii["thumburl"].lower().endswith(".png") else ".jpg"
         datei = os.path.join(cache_dir, f"{key}_{len(treffer)}{ext}")
-        if not _curl(ii["thumburl"], out=datei) or os.path.getsize(datei) < 5000: continue
+        if not _download(ii["thumburl"], datei): continue
         treffer.append({"datei": datei, "titel": _clean(titel.replace("File:", ""), 70),
                         "autor": re.sub(r"\s*(derivative work|Derivative work).*$", "", _clean(m.get("Artist", {}).get("value"), 60)) or "Unbekannt",
                         "lizenz": lic, "seite": ii.get("descriptionurl", ""), "begriff": begriff})
         if len(treffer) >= 3: break
-        time.sleep(0.4)
+        time.sleep(1.0)
     if treffer: json.dump(treffer, open(meta_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     return treffer
 

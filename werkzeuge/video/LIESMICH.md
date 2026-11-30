@@ -1,31 +1,55 @@
 # Video-Version einer Podcast-Folge (auf Anfrage)
 
-Marc (30.11.2026): Zu einer Folge soll es auf Wunsch ein Video geben: Studio mit gezeichnetem Sprecher, Bauchbinden, Laufband und Symbolbildern, im Stil „A, Klassisches Studio“ (dunkelblau, rote Akzente). **Nur auf Anfrage**, nicht jede Nacht.
+Marc (30.11.2026): Zu einer Folge soll es auf Wunsch ein Video geben: Studio mit gezeichnetem Sprecher, Bauchbinden mit Inhalt und Quellen, Eilmeldungen im Laufband, Zitate mit Namen, Zahlen und Grafiken, im Stil „A, Klassisches Studio“. **Nur auf Anfrage**, nicht jede Nacht.
 
-## Aufruf
-```
-python3 werkzeuge/video/video.py 2026-11-30-0530 --repo . --out folge-2026-11-30.mp4 --cache /tmp/bild-cache
-```
-- Braucht `ffmpeg`, `python3` mit `numpy` und `pillow`, Schrift DejaVu. Kein TTS nötig: **Ton und Kapitel kommen aus der Folge** (`folgen/ID.m4a`, `ID.chapters.json`).
-- Dauer: etwa 5 bis 6 Minuten für eine 10-Minuten-Folge (20 Bilder pro Sekunde). Ergebnis etwa 20 MB. Dazu entsteht `…quellen.txt` mit allen Bildquellen.
-- Das Video wird **nicht ins Repository committet** (die Git-Historie würde dauerhaft wachsen). Es wird Marc per `SendUserFile` geschickt (oder auf seinen Wunsch an einen anderen Ort gelegt).
+## Ablauf
+1. **Inhalt zusammenstellen** (`inhalt.json`, Format unten) aus dem Nachrichten-Archiv (Branch `nachrichten-archiv`, Tagesdatei). **Nur eintragen, was dort steht**: Wortlaut von Zitaten, Zahlen, Namen, Quellen. Nichts erfinden, nichts schätzen. Berechnete Werte (zum Beispiel „Übrige = 350 minus drei Parteien“) in der Quellenzeile als berechnet kennzeichnen.
+2. **Video bauen:**
+   ```
+   python3 werkzeuge/video/video.py 2026-11-30-0530 --repo . --inhalt inhalt.json --woerter /tmp/woerter.json --cache /tmp/bild-cache --out folge-2026-11-30.mp4
+   ```
+   - Braucht `ffmpeg`, `python3` mit `numpy`, `pillow` und `faster-whisper`, Schrift DejaVu.
+   - **Ton und Kapitel kommen aus der Folge** (`folgen/ID.m4a`, `ID.chapters.json`).
+   - Ohne `--woerter` wird der Ton mit `transkript.py` (Spracherkennung, Modell „small“) in Wörter mit Zeitstempeln umgewandelt (ca. 2 Minuten, Modell-Download beim ersten Mal). Daran wird bestimmt, **wann jede Meldung im Ton beginnt**. Fehlt `faster-whisper`, werden die Zeitpunkte nach Textlänge geschätzt (ungenauer, im Prüfstatus sagen).
+   - Dauer: etwa 6 Minuten für eine 10-Minuten-Folge. Ergebnis etwa 17 bis 20 MB, dazu `…quellen.txt`.
+3. **Ansehen vor dem Senden:** mindestens 8 bis 10 Einzelbilder an verschiedenen Stellen (Kapitelanfänge, Zitate, Grafiken). Prüfen, ob Bild und Text zusammenpassen, nichts abgeschnitten ist und Zahlen mit dem Archiv übereinstimmen. Dauer mit `ffprobe` gegen den Ton prüfen.
+4. **Das Video wird nicht ins Repository committet** (die Git-Historie würde dauerhaft wachsen). Es wird Marc per `SendUserFile` geschickt, ehrlich mit Prüfstatus (nicht abgespielt, Ton nicht gehört, falls so).
 
 ## Was das Video zeigt
-- Sprecher: gezeichnete Figur, **als KI gekennzeichnet**. Der Mund folgt der Lautstärke der echten Stimme, dazu Blinzeln und leichte Kopfbewegung.
-- Je Kapitel eine **Bauchbinde** mit dem Kapiteltitel, dazu ein **Laufband** mit allen Themen und die Uhrzeit der Folge.
-- Bildfläche: **Symbolbilder**, aus dem Ortsnamen im Kapiteltitel abgeleitet (`bilder.py`, Wörterbuch `ORTE`). Bei Konflikten und Kriegen **nur Karten**, bei ruhigen Themen ein Wahrzeichen. Ohne Treffer eine Textkarte mit dem Thema.
-- Abspann mit **Bildquellen, Autor und Lizenz**. Zusätzlich steht an jedem Bild „Symbolbild, nicht vom Ereignis“ mit Lizenz und Autor.
+- **Sprecher:** gezeichnete Figur, **als KI gekennzeichnet**. Der Mund folgt der Lautstärke der echten Stimme, dazu Blinzeln und leichte Kopfbewegung.
+- **Bauchbinde** je Meldung: Titel, Inhalt (zwei Zeilen) und **Quellen** (die Medien, die darüber berichten). Sie wechselt mit der Meldung im Ton.
+- **Laufband „Eilmeldungen“:** kurze Meldungen mit Inhalt und Quelle (Liste `eilmeldungen`).
+- **Bildfläche** je Meldung genau **eine** Sache, passend zum gesprochenen Text: Zitat mit **Namen und Rolle**, Zahl, mehrere Zahlen, Balkendiagramm, Sitzverteilung, Liste, oder ein **Symbolbild**. **Gibt es nichts Passendes, bleibt die Fläche leer** (nie das Bild eines anderen Themas).
+- **Abspann** mit Bildquellen, Autor und Lizenz.
 
-## Regeln für Bilder (nicht lockern)
-- Nur **frei lizenzierte** Bilder von Wikimedia Commons: CC0, gemeinfrei, CC BY, CC BY-SA. Keine Agenturfotos (dpa, Reuters, AP, AFP).
-- **Keine Kriegs-, Gewalt-, Zerstörungs- oder Opferfotos**, keine historischen oder satirischen Karten, keine KI-Bilder von echten Ereignissen. Dafür sorgt der Filter `SPERRE` in `bilder.py`. Wer ihn ändert, muss Marc fragen.
-- Jedes Bild muss als Symbolbild gekennzeichnet sein. Der Sprecher muss als KI gekennzeichnet sein.
+## Format `inhalt.json`
+```
+{
+ "folge": "2026-11-30-0530",
+ "eilmeldungen": ["SPANIEN: PP 132, PSOE 116, Vox 52 Sitze (Tagesschau)", "…"],
+ "kapitel": {
+  "2": [                                   // Nummer des Kapitels in chapters.json, Meldungen in gesprochener Reihenfolge
+   {"titel": "…", "inhalt": "…", "quellen": ["ORF", "RTÉ"],
+    "anker": "Wörter, bei denen die Meldung im Ton beginnt",   // bei der ersten Meldung eines Kapitels weglassen
+    "visual": { … }}                       // optional
+  ]
+ }
+}
+```
+Arten für `visual` (Beispiele in `beispiel/inhalt-2026-11-30-0530.json`):
+- `{"art": "zitat", "text": "…", "name": "…", "rolle": "…", "quelle": "…"}` (Zitat mit Namen; bei ungenanntem Urheber „Aus der Union“ und in `rolle` „ohne Namensnennung“)
+- `{"art": "zahl", "zahl": "über 79 %", "text": "…", "quelle": "…"}`
+- `{"art": "zahlen", "titel": "…", "zahlen": [["1.960", "Drohnen"], ["8", "Raketen"]], "quelle": "…"}`
+- `{"art": "balken", "titel": "…", "daten": [["PP", 32.5, "32,5 %", "pp"], …], "quelle": "…"}` (Farben: `pp`, `psoe`, `vox`, sonst neutral)
+- `{"art": "sitze", "titel": "…", "gesamt": 350, "mehrheit": 176, "partei": [["PSOE", 116, "psoe"], …], "koalition": ["PP", "Vox"], "quelle": "…"}`
+- `{"art": "liste", "titel": "…", "punkte": ["…", "…"], "quelle": "…"}`
+- `{"art": "bild", "suche": ["Madrid skyline"]}` (englische Suchbegriffe; Karten als „X location map“)
+
+Der **Anker** sind 2 bis 4 Wörter aus dem gesprochenen Text (so wie sie in der Spracherkennung stehen, Eigennamen sind dort oft verstümmelt: lieber gewöhnliche Wörter nehmen). Das Werkzeug sucht sie unscharf im Kapitel. Das Terminal listet danach alle Meldungen mit Startzeit: **prüfen**, ob jede zur richtigen Stelle passt.
+
+## Regeln für Bilder und Inhalt (nicht lockern)
+- Bilder nur **frei lizenziert** von Wikimedia Commons (CC0, gemeinfrei, CC BY, CC BY-SA). Keine Agenturfotos (dpa, Reuters, AP, AFP).
+- **Keine Kriegs-, Gewalt-, Zerstörungs- oder Opferfotos**, keine historischen oder satirischen Karten, keine Karten mit nichtlateinischer Beschriftung, keine KI-Bilder von echten Ereignissen. Dafür sorgt der Filter `SPERRE` in `bilder.py`. Wer ihn ändert, muss Marc fragen. Bei Konflikten nur Karten.
+- Jedes Bild ist als „Symbolbild, nicht vom Ereignis“ gekennzeichnet. Der Sprecher ist als KI gekennzeichnet.
+- Zitate, Zahlen und Quellen **nur aus dem Archiv**. Zitate wörtlich und mit Namen. Bei Meldungen mit ⚠️ im Archiv (nur Kurztext, nur Angaben einer Kriegspartei) das im Text sagen („nur Angaben der Kriegsparteien“).
 - Anfragen an Wikimedia mit allgemeinem User-Agent, ohne persönliche Daten.
-- Immer die Bilder im fertigen Video ansehen (mindestens einige Einzelbilder nach Kapitelanfängen), bevor es an Marc geht.
-
-## Eigene Suchbegriffe je Kapitel (optional)
-`--bilder bilder.json` mit Kapitelnummer als Schlüssel und einer Liste englischer Suchbegriffe:
-```
-{"3": ["Ukraine location map"], "8": ["Frankfurt skyline"]}
-```
-Begriffe mit „location map“ werden streng auf moderne Karten geprüft.
