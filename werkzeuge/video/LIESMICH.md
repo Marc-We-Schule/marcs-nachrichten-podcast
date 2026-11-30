@@ -50,6 +50,7 @@ Arten für `visual` (Beispiele in `beispiel/inhalt-2026-11-30-0530.json`):
 - `{"art": "zahlen", "titel": "…", "zahlen": [["1.960", "Drohnen"], ["8", "Raketen"]], "quelle": "…"}`
 - `{"art": "balken", "titel": "…", "daten": [["PP", 32.5, "32,5 %", "pp"], …], "quelle": "…"}` (Farben: `pp`, `psoe`, `vox`, sonst neutral)
 - `{"art": "sitze", "titel": "…", "gesamt": 350, "mehrheit": 176, "partei": [["PSOE", 116, "psoe"], …], "koalition": ["PP", "Vox"], "quelle": "…"}`
+- `{"art": "zeitleiste", "titel": "…", "ereignisse": [["2018", "…"], ["29.11.2026", "…"]], "legende": "…", "quelle": "…"}` (bis zu 6 Ereignisse, besonders für **Brennpunkt-Folgen**)
 - `{"art": "liste", "titel": "…", "punkte": ["…", "…"], "quelle": "…"}`
 - `{"art": "bild", "suche": ["Madrid skyline"]}` (englische Suchbegriffe; Karten als „X location map“)
 

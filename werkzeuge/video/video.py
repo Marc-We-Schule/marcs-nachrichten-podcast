@@ -257,6 +257,23 @@ def v_liste(v, p):
         y += 34 * len(zl) + 28
     quelle_zeile(d, v.get("quelle"), PH - 22, F(R, 18), (150, 165, 195)); return im
 
+def v_zeitleiste(v, p):
+    """Senkrechte Zeitleiste mit bis zu 6 Ereignissen: [["Datum/Zeit", "Ereignis"], ...]. Die Ereignisse erscheinen nacheinander."""
+    im = Image.new("RGB", (PW, PH), C["lt_bg"]); d = ImageDraw.Draw(im); d.rectangle([0, 0, PW, 8], fill=C["accent"])
+    d.text((26, 36), v.get("titel", "Zeitleiste"), font=F(B, 26), fill=C["lt_fg"], anchor="lm")
+    ev = v["ereignisse"][:6]; n = len(ev); top, bot = 78, PH - (50 if v.get("legende") else 34)
+    zh = (bot - top) / max(n, 1); x0 = 190
+    d.line([(x0, top + 6), (x0, top + zh * (n - 1) + 6 if n > 1 else top + 6)], fill=(190, 198, 215), width=4)
+    for i, (dat, txt) in enumerate(ev):
+        k = ease((p - 0.35 * i) / 0.5); y = int(top + zh * i + 6)
+        if k <= 0: continue
+        col = lerp(C["lt_bg"], C["accent"], k)
+        d.ellipse([x0 - 9, y - 9, x0 + 9, y + 9], fill=col)
+        d.text((x0 - 24, y), dat, font=F(B, 20), fill=lerp(C["lt_bg"], C["lt_fg"], k), anchor="rm")
+        for j, ln in enumerate(umbruch(txt, F(R, 22), PW - x0 - 40, d, 2)): d.text((x0 + 22, y - 10 + j * 26), ln, font=F(R, 22), fill=lerp(C["lt_bg"], (40, 50, 75), k), anchor="lm" if j == 0 else "lm")
+    if v.get("legende"): legende(d, v, PH - 22)
+    quelle_zeile(d, v.get("quelle"), PH - 12, F(R, 15), C["grey"]); return im
+
 def fit_crop(img, zoom, richtung):
     iw, ih = img.size; sc = max(PW / iw, PH / ih) * zoom; cw, ch = PW / sc, PH / sc; mx, my = iw - cw, ih - ch
     x0 = mx * (0.5 + 0.5 * richtung * 0.6); y0 = my * 0.5
@@ -269,7 +286,7 @@ def v_bild(v, p, f=None, img=None, rich=1):
     d.text((10, PH - 40), "Symbolbild, nicht vom Ereignis · " + f["lizenz"], font=F(R, 17), fill=(255, 255, 255), anchor="lm")
     d.text((10, PH - 16), ("Foto/Grafik: " + f["autor"] + " · Wikimedia Commons")[:70], font=F(R, 17), fill=(220, 225, 235), anchor="lm"); return im
 
-KOPF = {"zahl": "ZAHL", "zahlen": "ZAHLEN", "zitat": "ZITAT", "balken": "GRAFIK", "sitze": "GRAFIK", "liste": "ÜBERBLICK", "bild": "SYMBOLBILD · FREI LIZENZIERT"}
+KOPF = {"zahl": "ZAHL", "zahlen": "ZAHLEN", "zitat": "ZITAT", "balken": "GRAFIK", "sitze": "GRAFIK", "liste": "ÜBERBLICK", "zeitleiste": "ZEITLEISTE", "bild": "SYMBOLBILD · FREI LIZENZIERT"}
 
 class Studio:
     def __init__(self, kap, segs, ticker, folge_id, dauer, fps, audio, cache):
@@ -298,7 +315,7 @@ class Studio:
         if not v: return None, v_leer(p)
         art = v["art"]
         if art == "bild": return art, v_bild(v, p, s["_f"], s["_img"], 1 if s["kap"] % 2 == 0 else -1)
-        return art, {"zahl": v_zahl, "zahlen": v_zahlen, "zitat": v_zitat, "balken": v_balken, "sitze": v_sitze, "liste": v_liste}[art](v, p)
+        return art, {"zahl": v_zahl, "zahlen": v_zahlen, "zitat": v_zitat, "balken": v_balken, "sitze": v_sitze, "liste": v_liste, "zeitleiste": v_zeitleiste}[art](v, p)
 
     def frame(self, n):
         t = n / self.fps; im = self.bg.copy(); d = ImageDraw.Draw(im)
