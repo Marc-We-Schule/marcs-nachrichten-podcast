@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 01.12.2026, 20:00 (Abendausgabe) (Video)</title>
+   <description>Rentenkompromiss bei der Frührente. Fünf Tote in Kiew. Eisenkot vor Regierungsbildung in Israel. Bootsunglück vor Mauretanien. Michael Caine gestorben. Dazu der Rückblick auf 24 Stunden.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-01-2000</guid>
+   <pubDate>Tue, 01 Dec 2026 20:05:45 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-01-2000.mp4" length="7922894" type="video/mp4"/>
+   <itunes:duration>324</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-01-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 01.12.2026, 11:00 (Zwischenstand) (Video)</title>
    <description>Großangriff auf Kiew. Ford beendet Autoproduktion in Köln. Kim Jong Un in Peking. UN-Bericht zu Israel im Libanon. Sieben Länder wollen Kinder aus Gaza holen.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-01-1100</guid>
