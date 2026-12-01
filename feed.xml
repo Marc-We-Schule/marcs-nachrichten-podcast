@@ -12,6 +12,26 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 01.12.2026, 5:30</title>
+   <description>Selenskyj warnt vor neuen Großangriffen. Kanada meldet KI-gestützte Cyberangriffe. Israel beginnt Rücknahme der Justizreform. Kim Jong Un auf dem Weg nach China. Russland schlägt Waffenruhe am AKW Saporischschja vor.
+
+Kapitel:
+00:00 Begrüßung
+00:18 Mitternacht: Ukraine-Krieg
+01:12 Mitternacht: Europa und Deutschland
+02:02 Mitternacht: Welt
+02:53 Neu: Ukraine
+03:19 Neu: Cyberangriffe und Anthropic
+04:03 Neu: Israel, Frankreich, Spanien
+04:47 Neu: Welt und Deutschland</description>
+   <content:encoded><![CDATA[<p>Selenskyj warnt vor neuen Großangriffen. Kanada meldet KI-gestützte Cyberangriffe. Israel beginnt Rücknahme der Justizreform. Kim Jong Un auf dem Weg nach China. Russland schlägt Waffenruhe am AKW Saporischschja vor.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:18 Mitternacht: Ukraine-Krieg<br>01:12 Mitternacht: Europa und Deutschland<br>02:02 Mitternacht: Welt<br>02:53 Neu: Ukraine<br>03:19 Neu: Cyberangriffe und Anthropic<br>04:03 Neu: Israel, Frankreich, Spanien<br>04:47 Neu: Welt und Deutschland</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-01-0530</guid>
+   <pubDate>Tue, 01 Dec 2026 05:47:59 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-01-0530.m4a" length="2828998" type="audio/x-m4a"/>
+   <itunes:duration>349</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-01-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 30.11.2026, 20:00 (Abendausgabe)</title>
    <description>Sarkozy: fünf Jahre Haft bestätigt. Sánchez tritt als Parteichef zurück. Gaza: erste Truppensteller. Estland schließt Grenze zu Russland. Polen: Veto gegen Lockerung des Abtreibungsrechts. Dazu der Rückblick auf 24 Stunden.
 
