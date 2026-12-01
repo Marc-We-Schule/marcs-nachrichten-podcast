@@ -123,7 +123,7 @@ def zeitplan(kap_json, inhalt, woerter, dauer):
         for mi, m in enumerate(meld):
             if mi == 0: starts.append(k["start"]); continue
             sc, i = anker_suche(m.get("anker", ""), ws, pos, len(ws)) if (m.get("anker") and ws) else (0, None)
-            if i is not None and sc >= 0.68: starts.append(max(ws[i][1] - 0.15, starts[-1] + 1.5)); pos = i + 1
+            if i is not None and sc >= 0.68: starts.append(max(ws[i][1] - 0.15, max(x for x in starts if x is not None) + 1.5)); pos = i + 1
             else: starts.append(None)
         # Lücken (kein Treffer): nach Textlänge zwischen den Nachbarn verteilen
         for mi in range(1, len(meld)):
