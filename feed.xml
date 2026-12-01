@@ -12,6 +12,24 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 01.12.2026, 11:00 (Zwischenstand)</title>
+   <description>Großangriff auf Kiew. Ford beendet Autoproduktion in Köln. Kim Jong Un in Peking. UN-Bericht zu Israel im Libanon. Sieben Länder wollen Kinder aus Gaza holen.
+
+Kapitel:
+00:00 Begrüßung
+00:12 Neu: Ukraine
+00:54 Neu: Deutschland
+01:51 Neu: Asien
+02:15 Neu: Nahost
+02:52 Neu: Welt</description>
+   <content:encoded><![CDATA[<p>Großangriff auf Kiew. Ford beendet Autoproduktion in Köln. Kim Jong Un in Peking. UN-Bericht zu Israel im Libanon. Sieben Länder wollen Kinder aus Gaza holen.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:12 Neu: Ukraine<br>00:54 Neu: Deutschland<br>01:51 Neu: Asien<br>02:15 Neu: Nahost<br>02:52 Neu: Welt</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-01-1100</guid>
+   <pubDate>Tue, 01 Dec 2026 11:05:21 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-01-1100.m4a" length="1723000" type="audio/x-m4a"/>
+   <itunes:duration>215</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-01-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 01.12.2026, 5:30</title>
    <description>Selenskyj warnt vor neuen Großangriffen. Kanada meldet KI-gestützte Cyberangriffe. Israel beginnt Rücknahme der Justizreform. Kim Jong Un auf dem Weg nach China. Russland schlägt Waffenruhe am AKW Saporischschja vor.
 
