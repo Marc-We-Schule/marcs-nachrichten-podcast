@@ -2,7 +2,7 @@
 """Video-Feed für die Podcast-App. Die Videos liegen auf dem Zweig 'video' (immer nur ein einziger Commit, damit das Repo nicht wächst),
 der Feed 'feed-video.xml' und die Liste 'videos.json' liegen auf main.
 
-Aufruf:  python3 -I video_feed.py REPO VIDEO.mp4 FOLGEN_ID     (Video hinzufügen, Folgen älter als 30 Tage entfernen)
+Aufruf:  python3 -I video_feed.py REPO VIDEO.mp4 FOLGEN_ID     (Video hinzufügen, Videos älter als 14 Tage entfernen)
          python3 -I video_feed.py REPO - -                      (nur aufräumen und Feed neu schreiben)
 REPO ist der Ordner mit dem Podcast-Repository (main). Danach feed-video.xml und videos.json auf main committen und pushen.
 Der Zweig 'video' wird von diesem Skript selbst gepusht (Force-Push eines Einzelcommits)."""
@@ -26,7 +26,7 @@ if VIDEO != "-":
     f = folgen[FID]
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", VIDEO]))
     V = [x for x in V if x["id"] != FID] + [dict(id=FID, titel=f["titel"], beschreibung=f["beschreibung"], dauer=int(dur), groesse=os.path.getsize(VIDEO), datum=f["datum"])]
-grenze = datetime.datetime.now(TZ) - datetime.timedelta(days=30)
+grenze = datetime.datetime.now(TZ) - datetime.timedelta(days=14)
 V = [x for x in V if datetime.datetime.fromisoformat(x["datum"]) >= grenze]
 V.sort(key=lambda x: x["datum"], reverse=True)
 behalten = {x["id"] for x in V}

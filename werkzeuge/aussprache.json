@@ -1,0 +1,31 @@
+{
+ "hinweis": "Schreibweise -> Aussprache-Schreibweise für die Computerstimme. Nur eintragen, wenn die Aussprache wirklich schlecht ist. Einträge mit 'ungeprüft' im Feld 'pruefung' stammen aus Sprachwissen, nicht aus Gehörtem: nach dem Anhören bestätigen oder ändern. Marc (02.12.2026): erst einmal alle Regierungschefs und Staatsoberhäupter aufnehmen; Xi wurde als „elf“ vorgelesen.",
+ "woerter": {
+  "Xi Jinping": "Schi Dschinping",
+  "Xi": "Schi",
+  "Jinping": "Dschinping",
+  "Macron": "Makrong",
+  "Erdoğan": "Erdoan",
+  "Sánchez": "Sanches",
+  "Núñez Feijóo": "Nunjes Feichoo",
+  "Feijóo": "Feichoo",
+  "Orbán": "Orbahn",
+  "Lecornu": "Lekornü",
+  "Zelenskyy": "Selenskyj",
+  "Zelensky": "Selenskyj",
+  "Netanyahu": "Netanjahu",
+  "Takaichi": "Takaitschi",
+  "Lukashenko": "Lukaschenko",
+  "Erdogan": "Erdoan",
+  "Mishustin": "Mischustin",
+  "Carney": "Karni",
+  "Babiš": "Babisch",
+  "Plenković": "Plenkowitsch",
+  "Sheinbaum": "Schainbaum",
+  "Luxon": "Laksen",
+  "Støre": "Störe",
+  "Mojtaba": "Modschtaba",
+  "Pezeshkian": "Peseschkian"
+ },
+ "pruefung": "ungeprüft: Einträge nach Sprachwissen; Marc hört Folgen und meldet Namen, die falsch klingen"
+}

@@ -1,0 +1,982 @@
+{
+ "quelle": "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government (oldid=1388891172, jüngste Belege dort vom 12.07.2026, Seite zeigt kein Aktualisierungsdatum)",
+ "stand": "2026-12-02, UNGEPRÜFT: nicht gegen offizielle Quellen verglichen, kann veraltet sein. Wikipedia-Schreibweisen, teils englisch. Wo nur ein Amt genannt ist, steht dieselbe Person in beiden Feldern.",
+ "pflege": "Der Nachrichten-Chat gleicht Namen bei jeder Ausgabe mit den Meldungen ab, korrigiert hier bei Amtswechseln (Datum, Quelle) und trägt Aussprache in aussprache.json ein, wenn Marc eine Falschaussprache meldet.",
+ "laender": [
+  {
+   "land": "Afghanistan",
+   "staatsoberhaupt": "Hibatullah Akhundzada",
+   "regierungschef": "Hasan Akhund"
+  },
+  {
+   "land": "Albanien",
+   "staatsoberhaupt": "Bajram Begaj",
+   "regierungschef": "Edi Rama"
+  },
+  {
+   "land": "Algerien",
+   "staatsoberhaupt": "Abdelmadjid Tebboune",
+   "regierungschef": "Sifi Ghrieb"
+  },
+  {
+   "land": "Andorra",
+   "staatsoberhaupt": "Josep-Lluís Serrano Pentinat (und Emmanuel Macron als Kofürsten)",
+   "regierungschef": "Xavier Espot Zamora"
+  },
+  {
+   "land": "Angola",
+   "staatsoberhaupt": "João Lourenço",
+   "regierungschef": "João Lourenço"
+  },
+  {
+   "land": "Antigua und Barbuda",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Gaston Browne"
+  },
+  {
+   "land": "Argentinien",
+   "staatsoberhaupt": "Javier Milei",
+   "regierungschef": "Javier Milei"
+  },
+  {
+   "land": "Armenien",
+   "staatsoberhaupt": "Vahagn Khachaturyan",
+   "regierungschef": "Nikol Pashinyan"
+  },
+  {
+   "land": "Australien",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Anthony Albanese"
+  },
+  {
+   "land": "Österreich",
+   "staatsoberhaupt": "Alexander Van der Bellen",
+   "regierungschef": "Christian Stocker"
+  },
+  {
+   "land": "Aserbaidschan",
+   "staatsoberhaupt": "Ilham Aliyev",
+   "regierungschef": "Ali Asadov"
+  },
+  {
+   "land": "Bahamas",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Philip Davis"
+  },
+  {
+   "land": "Bahrain",
+   "staatsoberhaupt": "Hamad bin Isa Al Khalifa",
+   "regierungschef": "Salman bin Hamad Al Khalifa"
+  },
+  {
+   "land": "Bangladesch",
+   "staatsoberhaupt": "Mirza Fakhrul Islam Alamgir",
+   "regierungschef": "Tarique Rahman"
+  },
+  {
+   "land": "Barbados",
+   "staatsoberhaupt": "Jeffrey Bostic",
+   "regierungschef": "Mia Mottley"
+  },
+  {
+   "land": "Belarus",
+   "staatsoberhaupt": "Alexander Lukashenko",
+   "regierungschef": "Alexander Turchin"
+  },
+  {
+   "land": "Belgien",
+   "staatsoberhaupt": "Philippe",
+   "regierungschef": "Bart De Wever"
+  },
+  {
+   "land": "Belize",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Johnny Briceño"
+  },
+  {
+   "land": "Benin",
+   "staatsoberhaupt": "Romuald Wadagni",
+   "regierungschef": "Romuald Wadagni"
+  },
+  {
+   "land": "Bhutan",
+   "staatsoberhaupt": "Jigme Khesar Namgyel Wangchuck",
+   "regierungschef": "Tshering Tobgay"
+  },
+  {
+   "land": "Bolivien",
+   "staatsoberhaupt": "Rodrigo Paz",
+   "regierungschef": "Rodrigo Paz"
+  },
+  {
+   "land": "Bosnien und Herzegowina",
+   "staatsoberhaupt": "Präsidium: Željka Cvijanović, Denis Bećirović, Darijana Filipović",
+   "regierungschef": "Borjana Krišto"
+  },
+  {
+   "land": "Botswana",
+   "staatsoberhaupt": "Duma Boko",
+   "regierungschef": "Duma Boko"
+  },
+  {
+   "land": "Brasilien",
+   "staatsoberhaupt": "Luiz Inácio Lula da Silva",
+   "regierungschef": "Luiz Inácio Lula da Silva"
+  },
+  {
+   "land": "Brunei",
+   "staatsoberhaupt": "Hassanal Bolkiah",
+   "regierungschef": "Hassanal Bolkiah"
+  },
+  {
+   "land": "Bulgarien",
+   "staatsoberhaupt": "Iliana Iotova",
+   "regierungschef": "Rumen Radev"
+  },
+  {
+   "land": "Burkina Faso",
+   "staatsoberhaupt": "Ibrahim Traoré",
+   "regierungschef": "Jean Emmanuel Ouédraogo"
+  },
+  {
+   "land": "Burundi",
+   "staatsoberhaupt": "Évariste Ndayishimiye",
+   "regierungschef": "Nestor Ntahontuye"
+  },
+  {
+   "land": "Kambodscha",
+   "staatsoberhaupt": "Norodom Sihamoni",
+   "regierungschef": "Hun Manet"
+  },
+  {
+   "land": "Kamerun",
+   "staatsoberhaupt": "Paul Biya",
+   "regierungschef": "Joseph Ngute"
+  },
+  {
+   "land": "Kanada",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Mark Carney"
+  },
+  {
+   "land": "Kap Verde",
+   "staatsoberhaupt": "José Maria Neves",
+   "regierungschef": "Francisco Carvalho"
+  },
+  {
+   "land": "Zentralafrikanische Republik",
+   "staatsoberhaupt": "Faustin-Archange Touadéra",
+   "regierungschef": "Félix Moloua"
+  },
+  {
+   "land": "Tschad",
+   "staatsoberhaupt": "Mahamat Déby",
+   "regierungschef": "Allamaye Halina"
+  },
+  {
+   "land": "Chile",
+   "staatsoberhaupt": "José Antonio Kast",
+   "regierungschef": "José Antonio Kast"
+  },
+  {
+   "land": "China",
+   "staatsoberhaupt": "Xi Jinping",
+   "regierungschef": "Li Qiang"
+  },
+  {
+   "land": "Kolumbien",
+   "staatsoberhaupt": "Abelardo de la Espriella",
+   "regierungschef": "Abelardo de la Espriella"
+  },
+  {
+   "land": "Komoren",
+   "staatsoberhaupt": "Azali Assoumani",
+   "regierungschef": "Azali Assoumani"
+  },
+  {
+   "land": "Demokratische Republik Kongo",
+   "staatsoberhaupt": "Félix Tshisekedi",
+   "regierungschef": "Judith Suminwa"
+  },
+  {
+   "land": "Republik Kongo",
+   "staatsoberhaupt": "Denis Sassou Nguesso",
+   "regierungschef": "Anatole Collinet Makosso"
+  },
+  {
+   "land": "Costa Rica",
+   "staatsoberhaupt": "Laura Fernández",
+   "regierungschef": "Laura Fernández"
+  },
+  {
+   "land": "Kroatien",
+   "staatsoberhaupt": "Zoran Milanović",
+   "regierungschef": "Andrej Plenković"
+  },
+  {
+   "land": "Kuba",
+   "staatsoberhaupt": "Miguel Díaz-Canel",
+   "regierungschef": "Manuel Marrero Cruz"
+  },
+  {
+   "land": "Zypern",
+   "staatsoberhaupt": "Nikos Christodoulides",
+   "regierungschef": "Nikos Christodoulides"
+  },
+  {
+   "land": "Tschechien",
+   "staatsoberhaupt": "Petr Pavel",
+   "regierungschef": "Andrej Babiš"
+  },
+  {
+   "land": "Dänemark",
+   "staatsoberhaupt": "Frederik X.",
+   "regierungschef": "Mette Frederiksen"
+  },
+  {
+   "land": "Dschibuti",
+   "staatsoberhaupt": "Ismaïl Omar Guelleh",
+   "regierungschef": "Ismaïl Omar Guelleh"
+  },
+  {
+   "land": "Dominica",
+   "staatsoberhaupt": "Sylvanie Burton",
+   "regierungschef": "Roosevelt Skerrit"
+  },
+  {
+   "land": "Dominikanische Republik",
+   "staatsoberhaupt": "Luis Abinader",
+   "regierungschef": "Luis Abinader"
+  },
+  {
+   "land": "Ecuador",
+   "staatsoberhaupt": "Daniel Noboa",
+   "regierungschef": "Daniel Noboa"
+  },
+  {
+   "land": "Ägypten",
+   "staatsoberhaupt": "Abdel Fattah el-Sisi",
+   "regierungschef": "Mostafa Madbouly"
+  },
+  {
+   "land": "El Salvador",
+   "staatsoberhaupt": "Nayib Bukele",
+   "regierungschef": "Nayib Bukele"
+  },
+  {
+   "land": "Äquatorialguinea",
+   "staatsoberhaupt": "Teodoro Obiang Nguema Mbasogo",
+   "regierungschef": "Manuel Osa Nsue Nsua"
+  },
+  {
+   "land": "Eritrea",
+   "staatsoberhaupt": "Isaias Afwerki",
+   "regierungschef": "Isaias Afwerki"
+  },
+  {
+   "land": "Estland",
+   "staatsoberhaupt": "Ülle Madise",
+   "regierungschef": "Kristen Michal"
+  },
+  {
+   "land": "Eswatini",
+   "staatsoberhaupt": "Mswati III.",
+   "regierungschef": "Russell Dlamini"
+  },
+  {
+   "land": "Äthiopien",
+   "staatsoberhaupt": "Taye Atske Selassie",
+   "regierungschef": "Abiy Ahmed"
+  },
+  {
+   "land": "Fidschi",
+   "staatsoberhaupt": "Naiqama Lalabalavu",
+   "regierungschef": "Sitiveni Rabuka"
+  },
+  {
+   "land": "Finnland",
+   "staatsoberhaupt": "Alexander Stubb",
+   "regierungschef": "Petteri Orpo"
+  },
+  {
+   "land": "Frankreich",
+   "staatsoberhaupt": "Emmanuel Macron",
+   "regierungschef": "Sébastien Lecornu"
+  },
+  {
+   "land": "Gabun",
+   "staatsoberhaupt": "Brice Oligui Nguema",
+   "regierungschef": "Brice Oligui Nguema"
+  },
+  {
+   "land": "Gambia",
+   "staatsoberhaupt": "Adama Barrow",
+   "regierungschef": "Adama Barrow"
+  },
+  {
+   "land": "Georgien",
+   "staatsoberhaupt": "Mikheil Kavelashvili",
+   "regierungschef": "Irakli Kobakhidze"
+  },
+  {
+   "land": "Deutschland",
+   "staatsoberhaupt": "Frank-Walter Steinmeier",
+   "regierungschef": "Friedrich Merz"
+  },
+  {
+   "land": "Ghana",
+   "staatsoberhaupt": "John Mahama",
+   "regierungschef": "John Mahama"
+  },
+  {
+   "land": "Griechenland",
+   "staatsoberhaupt": "Konstantinos Tasoulas",
+   "regierungschef": "Kyriakos Mitsotakis"
+  },
+  {
+   "land": "Grenada",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Dickon Mitchell"
+  },
+  {
+   "land": "Guatemala",
+   "staatsoberhaupt": "Bernardo Arévalo",
+   "regierungschef": "Bernardo Arévalo"
+  },
+  {
+   "land": "Guinea",
+   "staatsoberhaupt": "Mamady Doumbouya",
+   "regierungschef": "Bah Oury"
+  },
+  {
+   "land": "Guinea-Bissau",
+   "staatsoberhaupt": "Horta Inta-A Na Man",
+   "regierungschef": "Ilídio Vieira Té"
+  },
+  {
+   "land": "Guyana",
+   "staatsoberhaupt": "Irfaan Ali",
+   "regierungschef": "Irfaan Ali"
+  },
+  {
+   "land": "Haiti",
+   "staatsoberhaupt": "(vakant)",
+   "regierungschef": "Alix Didier Fils-Aimé"
+  },
+  {
+   "land": "Honduras",
+   "staatsoberhaupt": "Nasry Asfura",
+   "regierungschef": "Nasry Asfura"
+  },
+  {
+   "land": "Ungarn",
+   "staatsoberhaupt": "András Baka",
+   "regierungschef": "Péter Magyar"
+  },
+  {
+   "land": "Island",
+   "staatsoberhaupt": "Halla Tómasdóttir",
+   "regierungschef": "Kristrún Frostadóttir"
+  },
+  {
+   "land": "Indien",
+   "staatsoberhaupt": "Droupadi Murmu",
+   "regierungschef": "Narendra Modi"
+  },
+  {
+   "land": "Indonesien",
+   "staatsoberhaupt": "Prabowo Subianto",
+   "regierungschef": "Prabowo Subianto"
+  },
+  {
+   "land": "Iran",
+   "staatsoberhaupt": "Mojtaba Khamenei",
+   "regierungschef": "Masoud Pezeshkian"
+  },
+  {
+   "land": "Irak",
+   "staatsoberhaupt": "Nizar Amidi",
+   "regierungschef": "Ali al-Zaidi"
+  },
+  {
+   "land": "Irland",
+   "staatsoberhaupt": "Catherine Connolly",
+   "regierungschef": "Micheál Martin"
+  },
+  {
+   "land": "Israel",
+   "staatsoberhaupt": "Isaac Herzog",
+   "regierungschef": "Benjamin Netanyahu"
+  },
+  {
+   "land": "Italien",
+   "staatsoberhaupt": "Sergio Mattarella",
+   "regierungschef": "Giorgia Meloni"
+  },
+  {
+   "land": "Elfenbeinküste",
+   "staatsoberhaupt": "Alassane Ouattara",
+   "regierungschef": "Robert Beugré Mambé"
+  },
+  {
+   "land": "Jamaika",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Andrew Holness"
+  },
+  {
+   "land": "Japan",
+   "staatsoberhaupt": "Naruhito",
+   "regierungschef": "Sanae Takaichi"
+  },
+  {
+   "land": "Jordanien",
+   "staatsoberhaupt": "Abdullah II.",
+   "regierungschef": "Jafar Hassan"
+  },
+  {
+   "land": "Kasachstan",
+   "staatsoberhaupt": "Kassym-Jomart Tokayev",
+   "regierungschef": "Oljas Bektenov"
+  },
+  {
+   "land": "Kenia",
+   "staatsoberhaupt": "William Ruto",
+   "regierungschef": "William Ruto"
+  },
+  {
+   "land": "Kiribati",
+   "staatsoberhaupt": "Taneti Maamau",
+   "regierungschef": "Taneti Maamau"
+  },
+  {
+   "land": "Kuwait",
+   "staatsoberhaupt": "Mishal Al-Ahmad Al-Jaber Al-Sabah",
+   "regierungschef": "Ahmad Al-Abdullah Al-Sabah"
+  },
+  {
+   "land": "Kirgisistan",
+   "staatsoberhaupt": "Sadyr Japarov",
+   "regierungschef": "Sadyr Japarov"
+  },
+  {
+   "land": "Laos",
+   "staatsoberhaupt": "Thongloun Sisoulith",
+   "regierungschef": "Saleumxay Kommasith"
+  },
+  {
+   "land": "Lettland",
+   "staatsoberhaupt": "Edgars Rinkēvičs",
+   "regierungschef": "Andris Kulbergs"
+  },
+  {
+   "land": "Libanon",
+   "staatsoberhaupt": "Joseph Aoun",
+   "regierungschef": "Nawaf Salam"
+  },
+  {
+   "land": "Lesotho",
+   "staatsoberhaupt": "Letsie III.",
+   "regierungschef": "Sam Matekane"
+  },
+  {
+   "land": "Liberia",
+   "staatsoberhaupt": "Joseph Boakai",
+   "regierungschef": "Joseph Boakai"
+  },
+  {
+   "land": "Libyen",
+   "staatsoberhaupt": "Mohamed al-Menfi",
+   "regierungschef": "Abdul Hamid Dbeibeh"
+  },
+  {
+   "land": "Liechtenstein",
+   "staatsoberhaupt": "Hans-Adam II.",
+   "regierungschef": "Brigitte Haas"
+  },
+  {
+   "land": "Litauen",
+   "staatsoberhaupt": "Gitanas Nausėda",
+   "regierungschef": "Mindaugas Sinkevičius"
+  },
+  {
+   "land": "Luxemburg",
+   "staatsoberhaupt": "Guillaume V.",
+   "regierungschef": "Luc Frieden"
+  },
+  {
+   "land": "Madagaskar",
+   "staatsoberhaupt": "Michael Randrianirina",
+   "regierungschef": "Mamitiana Rajaonarison"
+  },
+  {
+   "land": "Malawi",
+   "staatsoberhaupt": "Peter Mutharika",
+   "regierungschef": "Peter Mutharika"
+  },
+  {
+   "land": "Malaysia",
+   "staatsoberhaupt": "Ibrahim Iskandar",
+   "regierungschef": "Anwar Ibrahim"
+  },
+  {
+   "land": "Malediven",
+   "staatsoberhaupt": "Mohamed Muizzu",
+   "regierungschef": "Mohamed Muizzu"
+  },
+  {
+   "land": "Mali",
+   "staatsoberhaupt": "Assimi Goita",
+   "regierungschef": "Assimi Goita"
+  },
+  {
+   "land": "Malta",
+   "staatsoberhaupt": "Myriam Spiteri Debono",
+   "regierungschef": "Robert Abela"
+  },
+  {
+   "land": "Marshallinseln",
+   "staatsoberhaupt": "Hilda Heine",
+   "regierungschef": "Hilda Heine"
+  },
+  {
+   "land": "Mauretanien",
+   "staatsoberhaupt": "Mohamed Ould Ghazouani",
+   "regierungschef": "Mokhtar Ould Djay"
+  },
+  {
+   "land": "Mauritius",
+   "staatsoberhaupt": "Dharam Gokhool",
+   "regierungschef": "Navin Ramgoolam"
+  },
+  {
+   "land": "Mexiko",
+   "staatsoberhaupt": "Claudia Sheinbaum",
+   "regierungschef": "Claudia Sheinbaum"
+  },
+  {
+   "land": "Mikronesien",
+   "staatsoberhaupt": "Wesley Simina",
+   "regierungschef": "Wesley Simina"
+  },
+  {
+   "land": "Moldau",
+   "staatsoberhaupt": "Maia Sandu",
+   "regierungschef": "Vasile Tofan"
+  },
+  {
+   "land": "Monaco",
+   "staatsoberhaupt": "Albert II.",
+   "regierungschef": "Christophe Mirmand"
+  },
+  {
+   "land": "Mongolei",
+   "staatsoberhaupt": "Sandagiin Byambatsogt",
+   "regierungschef": "Nyam-Osoryn Uchral"
+  },
+  {
+   "land": "Montenegro",
+   "staatsoberhaupt": "Jakov Milatović",
+   "regierungschef": "Milojko Spajić"
+  },
+  {
+   "land": "Marokko",
+   "staatsoberhaupt": "Mohammed VI.",
+   "regierungschef": "Fatima Ezzahra El Mansouri"
+  },
+  {
+   "land": "Mosambik",
+   "staatsoberhaupt": "Daniel Chapo",
+   "regierungschef": "Daniel Chapo"
+  },
+  {
+   "land": "Myanmar",
+   "staatsoberhaupt": "Min Aung Hlaing",
+   "regierungschef": "Min Aung Hlaing"
+  },
+  {
+   "land": "Namibia",
+   "staatsoberhaupt": "Netumbo Nandi-Ndaitwah",
+   "regierungschef": "Netumbo Nandi-Ndaitwah"
+  },
+  {
+   "land": "Nauru",
+   "staatsoberhaupt": "David Adeang",
+   "regierungschef": "David Adeang"
+  },
+  {
+   "land": "Nepal",
+   "staatsoberhaupt": "Ram Chandra Paudel",
+   "regierungschef": "Balen Shah"
+  },
+  {
+   "land": "Niederlande",
+   "staatsoberhaupt": "Willem-Alexander",
+   "regierungschef": "Rob Jetten"
+  },
+  {
+   "land": "Neuseeland",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Christopher Luxon"
+  },
+  {
+   "land": "Nicaragua",
+   "staatsoberhaupt": "Daniel Ortega und Rosario Murillo",
+   "regierungschef": "Daniel Ortega und Rosario Murillo"
+  },
+  {
+   "land": "Niger",
+   "staatsoberhaupt": "Abdourahamane Tiani",
+   "regierungschef": "Ali Lamine Zeine"
+  },
+  {
+   "land": "Nigeria",
+   "staatsoberhaupt": "Bola Tinubu",
+   "regierungschef": "Bola Tinubu"
+  },
+  {
+   "land": "Nordkorea",
+   "staatsoberhaupt": "Kim Jong Un",
+   "regierungschef": "Pak Thae-song"
+  },
+  {
+   "land": "Nordmazedonien",
+   "staatsoberhaupt": "Gordana Siljanovska-Davkova",
+   "regierungschef": "Hristijan Mickoski"
+  },
+  {
+   "land": "Norwegen",
+   "staatsoberhaupt": "Haakon VIII.",
+   "regierungschef": "Jonas Gahr Støre"
+  },
+  {
+   "land": "Oman",
+   "staatsoberhaupt": "Haitham bin Tariq",
+   "regierungschef": "Haitham bin Tariq"
+  },
+  {
+   "land": "Pakistan",
+   "staatsoberhaupt": "Asif Ali Zardari",
+   "regierungschef": "Shehbaz Sharif"
+  },
+  {
+   "land": "Palau",
+   "staatsoberhaupt": "Surangel Whipps Jr.",
+   "regierungschef": "Surangel Whipps Jr."
+  },
+  {
+   "land": "Palästina",
+   "staatsoberhaupt": "Mahmoud Abbas",
+   "regierungschef": "Mohammad Mustafa"
+  },
+  {
+   "land": "Panama",
+   "staatsoberhaupt": "José Raúl Mulino",
+   "regierungschef": "José Raúl Mulino"
+  },
+  {
+   "land": "Papua-Neuguinea",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "James Marape"
+  },
+  {
+   "land": "Paraguay",
+   "staatsoberhaupt": "Pedro Alliana",
+   "regierungschef": "Pedro Alliana"
+  },
+  {
+   "land": "Peru",
+   "staatsoberhaupt": "Keiko Fujimori",
+   "regierungschef": "Keiko Fujimori"
+  },
+  {
+   "land": "Philippinen",
+   "staatsoberhaupt": "Bongbong Marcos",
+   "regierungschef": "Bongbong Marcos"
+  },
+  {
+   "land": "Polen",
+   "staatsoberhaupt": "Karol Nawrocki",
+   "regierungschef": "Donald Tusk"
+  },
+  {
+   "land": "Portugal",
+   "staatsoberhaupt": "António José Seguro",
+   "regierungschef": "Luís Montenegro"
+  },
+  {
+   "land": "Katar",
+   "staatsoberhaupt": "Tamim bin Hamad Al Thani",
+   "regierungschef": "Mohammed bin Abdulrahman bin Jassim Al Thani"
+  },
+  {
+   "land": "Rumänien",
+   "staatsoberhaupt": "Nicușor Dan",
+   "regierungschef": "Luca Niculescu"
+  },
+  {
+   "land": "Russland",
+   "staatsoberhaupt": "Wladimir Putin",
+   "regierungschef": "Michail Mischustin"
+  },
+  {
+   "land": "Ruanda",
+   "staatsoberhaupt": "Paul Kagame",
+   "regierungschef": "Justin Nsengiyumva"
+  },
+  {
+   "land": "St. Kitts und Nevis",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Terrance Drew"
+  },
+  {
+   "land": "St. Lucia",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Philip J. Pierre"
+  },
+  {
+   "land": "St. Vincent und die Grenadinen",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Godwin Friday"
+  },
+  {
+   "land": "Samoa",
+   "staatsoberhaupt": "Tuimalealiʻifano Vaʻaletoʻa Sualauvi II.",
+   "regierungschef": "Laʻauli Leuatea Schmidt"
+  },
+  {
+   "land": "San Marino",
+   "staatsoberhaupt": "Gerardo Giovagnoli und William Casali",
+   "regierungschef": "Luca Beccari"
+  },
+  {
+   "land": "São Tomé und Príncipe",
+   "staatsoberhaupt": "Carlos Vila Nova",
+   "regierungschef": "Américo Ramos"
+  },
+  {
+   "land": "Saudi-Arabien",
+   "staatsoberhaupt": "Salman",
+   "regierungschef": "Mohammed bin Salman"
+  },
+  {
+   "land": "Senegal",
+   "staatsoberhaupt": "Bassirou Diomaye Faye",
+   "regierungschef": "Ahmadou Al Aminou Lo"
+  },
+  {
+   "land": "Serbien",
+   "staatsoberhaupt": "Aleksandar Čupić",
+   "regierungschef": "Đuro Macut"
+  },
+  {
+   "land": "Seychellen",
+   "staatsoberhaupt": "Patrick Herminie",
+   "regierungschef": "Patrick Herminie"
+  },
+  {
+   "land": "Sierra Leone",
+   "staatsoberhaupt": "Julius Maada Bio",
+   "regierungschef": "Julius Maada Bio"
+  },
+  {
+   "land": "Singapur",
+   "staatsoberhaupt": "Tharman Shanmugaratnam",
+   "regierungschef": "Lawrence Wong"
+  },
+  {
+   "land": "Slowakei",
+   "staatsoberhaupt": "Peter Pellegrini",
+   "regierungschef": "Robert Fico"
+  },
+  {
+   "land": "Slowenien",
+   "staatsoberhaupt": "Nataša Pirc Musar",
+   "regierungschef": "Janez Janša"
+  },
+  {
+   "land": "Salomonen",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Matthew Wale"
+  },
+  {
+   "land": "Somalia",
+   "staatsoberhaupt": "Hassan Sheikh Mohamud",
+   "regierungschef": "Hamza Abdi Barre"
+  },
+  {
+   "land": "Südafrika",
+   "staatsoberhaupt": "Cyril Ramaphosa",
+   "regierungschef": "Cyril Ramaphosa"
+  },
+  {
+   "land": "Südkorea",
+   "staatsoberhaupt": "Lee Jae Myung",
+   "regierungschef": "Lee Jae Myung"
+  },
+  {
+   "land": "Südsudan",
+   "staatsoberhaupt": "Salva Kiir",
+   "regierungschef": "Salva Kiir"
+  },
+  {
+   "land": "Spanien",
+   "staatsoberhaupt": "Felipe VI.",
+   "regierungschef": "Pedro Sánchez"
+  },
+  {
+   "land": "Sri Lanka",
+   "staatsoberhaupt": "Anura Kumara Dissanayake",
+   "regierungschef": "Anura Kumara Dissanayake"
+  },
+  {
+   "land": "Sudan",
+   "staatsoberhaupt": "Abdel Fattah al-Burhan",
+   "regierungschef": "Kamil Idris"
+  },
+  {
+   "land": "Suriname",
+   "staatsoberhaupt": "Jennifer Geerlings-Simons",
+   "regierungschef": "Jennifer Geerlings-Simons"
+  },
+  {
+   "land": "Schweden",
+   "staatsoberhaupt": "Carl XVI. Gustaf",
+   "regierungschef": "Ulf Kristersson"
+  },
+  {
+   "land": "Schweiz",
+   "staatsoberhaupt": "Guy Parmelin (Bundespräsident)",
+   "regierungschef": "Bundesrat (Kollegium)"
+  },
+  {
+   "land": "Syrien",
+   "staatsoberhaupt": "Ahmed al-Sharaa",
+   "regierungschef": "Ahmed al-Sharaa"
+  },
+  {
+   "land": "Tadschikistan",
+   "staatsoberhaupt": "Emomali Rahmon",
+   "regierungschef": "Qohir Rasulzoda"
+  },
+  {
+   "land": "Tansania",
+   "staatsoberhaupt": "Samia Suluhu Hassan",
+   "regierungschef": "Samia Suluhu Hassan"
+  },
+  {
+   "land": "Thailand",
+   "staatsoberhaupt": "Vajiralongkorn",
+   "regierungschef": "Anutin Charnvirakul"
+  },
+  {
+   "land": "Osttimor",
+   "staatsoberhaupt": "José Ramos-Horta",
+   "regierungschef": "Xanana Gusmão"
+  },
+  {
+   "land": "Togo",
+   "staatsoberhaupt": "Jean-Lucien Savi de Tové",
+   "regierungschef": "Faure Gnassingbé"
+  },
+  {
+   "land": "Tonga",
+   "staatsoberhaupt": "Tupou VI.",
+   "regierungschef": "Fatafehi Fakafānua"
+  },
+  {
+   "land": "Trinidad und Tobago",
+   "staatsoberhaupt": "Christine Kangaloo",
+   "regierungschef": "Kamla Persad-Bissessar"
+  },
+  {
+   "land": "Tunesien",
+   "staatsoberhaupt": "Kais Saied",
+   "regierungschef": "Sara Zaafarani"
+  },
+  {
+   "land": "Türkei",
+   "staatsoberhaupt": "Recep Tayyip Erdoğan",
+   "regierungschef": "Recep Tayyip Erdoğan"
+  },
+  {
+   "land": "Turkmenistan",
+   "staatsoberhaupt": "Serdar Berdimuhamedow",
+   "regierungschef": "Serdar Berdimuhamedow"
+  },
+  {
+   "land": "Tuvalu",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Feleti Teo"
+  },
+  {
+   "land": "Uganda",
+   "staatsoberhaupt": "Yoweri Museveni",
+   "regierungschef": "Yoweri Museveni"
+  },
+  {
+   "land": "Ukraine",
+   "staatsoberhaupt": "Wolodymyr Selenskyj",
+   "regierungschef": "Serhii Koretskyi"
+  },
+  {
+   "land": "Vereinigte Arabische Emirate",
+   "staatsoberhaupt": "Mohamed bin Zayed Al Nahyan",
+   "regierungschef": "Mohammed bin Rashid Al Maktoum"
+  },
+  {
+   "land": "Vereinigtes Königreich",
+   "staatsoberhaupt": "Charles III.",
+   "regierungschef": "Andy Burnham"
+  },
+  {
+   "land": "Vereinigte Staaten",
+   "staatsoberhaupt": "Donald Trump",
+   "regierungschef": "Donald Trump"
+  },
+  {
+   "land": "Uruguay",
+   "staatsoberhaupt": "Yamandú Orsi",
+   "regierungschef": "Yamandú Orsi"
+  },
+  {
+   "land": "Usbekistan",
+   "staatsoberhaupt": "Shavkat Mirziyoyev",
+   "regierungschef": "Abdulla Aripov"
+  },
+  {
+   "land": "Vanuatu",
+   "staatsoberhaupt": "Nikenike Vurobaravu",
+   "regierungschef": "Jotham Napat"
+  },
+  {
+   "land": "Vatikanstadt",
+   "staatsoberhaupt": "Leo XIV.",
+   "regierungschef": "Raffaella Petrini (Präsidentin des Governatorats)"
+  },
+  {
+   "land": "Venezuela",
+   "staatsoberhaupt": "Nicolás Maduro (laut Quelle festgenommen 3.1.2026); Delcy Rodríguez (amtierend)",
+   "regierungschef": "Delcy Rodríguez (amtierend)"
+  },
+  {
+   "land": "Vietnam",
+   "staatsoberhaupt": "Tô Lâm",
+   "regierungschef": "Lê Minh Hưng"
+  },
+  {
+   "land": "Jemen",
+   "staatsoberhaupt": "Rashad al-Alimi",
+   "regierungschef": "Shaya al-Zindani"
+  },
+  {
+   "land": "Sambia",
+   "staatsoberhaupt": "Hakainde Hichilema",
+   "regierungschef": "Hakainde Hichilema"
+  },
+  {
+   "land": "Simbabwe",
+   "staatsoberhaupt": "Emmerson Mnangagwa",
+   "regierungschef": "Emmerson Mnangagwa"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Nutzung: python3 -I podcast.py REPO [AUDIODATEI KAPITEL.json TITEL BESCHREIBUNG ID]
 # Fügt optional eine Folge hinzu (folgen/ID.m4a, Kapitel als JSON), löscht Folgen älter als 30 Tage
-# aus dem Feed und Ordner, schreibt feed.xml und index.html neu.
+# aus dem Feed und Ordner, schreibt feed.xml neu (index.html ist eine feste Seite, siehe oben).
 import sys, os, json, shutil, subprocess, datetime, html
 from email.utils import format_datetime
 from zoneinfo import ZoneInfo
@@ -64,8 +64,7 @@ feed=f"""<?xml version="1.0" encoding="UTF-8"?>
 </rss>
 """
 open(R+'/feed.xml','w',encoding='utf-8').write(feed)
-open(R+'/index.html','w',encoding='utf-8').write(f"""<!DOCTYPE html><html lang="de"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Marcs Nachrichten</title>
-<body style="font-family:sans-serif;max-width:40em;margin:2em auto"><h1>Marcs Nachrichten</h1><p>Feed für die Podcast-App: <code>{BASE}feed.xml</code></p><ul>"""+''.join(f"<li><a href='folgen/{x['id']}.m4a'>{e(x['titel'])}</a></li>" for x in L)+"</ul></body></html>\n")
+# index.html (Webseite mit Audio/Video-Auswahl) liegt im Repo-Hauptordner und lädt folgen.json und videos.json selbst; nicht mehr überschreiben.
 open(R+'/robots.txt','w').write('User-agent: *\nDisallow: /\n')
 open(R+'/.nojekyll','w').write('')
 print(len(L),'Folgen im Feed')

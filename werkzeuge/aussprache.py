@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+"""Aussprachehilfe für die Computerstimme (wird von sprich.py vor dem Sprechen angewendet).
+
+Löst Probleme wie „Xi“ → die Stimme liest „elf“ (römische Ziffer XI), oder „Leo XIV.“ → „Leo vierzehn“.
+Ersetzungen stehen in aussprache.json (Schlüssel „woerter“: Schreibweise → Aussprache-Schreibweise).
+Nur Wörter eintragen, bei denen die Aussprache wirklich schlecht ist; jede Zeile wirkt in ALLEN Folgen.
+
+Aufruf zum Testen:  python3 aussprache.py "Text mit Xi Jinping und Papst Leo XIV."
+"""
+import json, os, re, sys
+
+HIER = os.path.dirname(os.path.abspath(__file__))
+ORDINAL = {"I": "der Erste", "II": "der Zweite", "III": "der Dritte", "IV": "der Vierte", "V": "der Fünfte", "VI": "der Sechste",
+           "VII": "der Siebte", "VIII": "der Achte", "IX": "der Neunte", "X": "der Zehnte", "XI": "der Elfte", "XII": "der Zwölfte",
+           "XIII": "der Dreizehnte", "XIV": "der Vierzehnte", "XV": "der Fünfzehnte", "XVI": "der Sechzehnte", "XVII": "der Siebzehnte",
+           "XVIII": "der Achtzehnte", "XIX": "der Neunzehnte", "XX": "der Zwanzigste"}
+
+def laden(pfad=None):
+    pfad = pfad or os.path.join(HIER, "aussprache.json")
+    d = json.load(open(pfad, encoding="utf-8")) if os.path.exists(pfad) else {}
+    return {k: v for k, v in d.get("woerter", {}).items() if v}
+
+def anwenden(text, woerter=None):
+    woerter = laden() if woerter is None else woerter
+    # 1) römische Ordnungszahlen nach Eigennamen: „Leo XIV.“ -> „Leo der Vierzehnte“ (Nominativ; für Fälle wie „von Leo XIV.“ nicht perfekt)
+    def rom(m):
+        z = m.group(2)
+        return f"{m.group(1)} {ORDINAL[z]}" if z in ORDINAL else m.group(0)
+    text = re.sub(r"\b([A-ZÄÖÜ][a-zäöüß]{2,})\s+([IVX]{1,5})\b\.?", rom, text)
+    # 2) Wortliste, längste Einträge zuerst, nur ganze Wörter
+    for schreib in sorted(woerter, key=len, reverse=True):
+        text = re.sub(r"(?<![\wäöüÄÖÜß-])" + re.escape(schreib) + r"(?![\wäöüÄÖÜß-])", woerter[schreib], text)
+    return text
+
+if __name__ == "__main__":
+    print(anwenden(" ".join(sys.argv[1:])))

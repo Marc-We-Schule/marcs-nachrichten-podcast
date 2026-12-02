@@ -1,2 +1,93 @@
-<!DOCTYPE html><html lang="de"><meta charset="utf-8"><meta name="robots" content="noindex"><title>Marcs Nachrichten</title>
-<body style="font-family:sans-serif;max-width:40em;margin:2em auto"><h1>Marcs Nachrichten</h1><p>Feed für die Podcast-App: <code>https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/feed.xml</code></p><ul><li><a href='folgen/2026-12-01-2000.m4a'>Nachrichten 01.12.2026, 20:00 (Abendausgabe)</a></li><li><a href='folgen/2026-12-01-1100.m4a'>Nachrichten 01.12.2026, 11:00 (Zwischenstand)</a></li><li><a href='folgen/2026-12-01-0530.m4a'>Nachrichten 01.12.2026, 5:30</a></li><li><a href='folgen/2026-11-30-2000.m4a'>Nachrichten 30.11.2026, 20:00 (Abendausgabe)</a></li><li><a href='folgen/2026-11-30-1048.m4a'>Nachrichten 30.11.2026, 10:48 (Zwischenstand)</a></li><li><a href='folgen/2026-11-30-0530.m4a'>Nachrichten 30.11.2026, 5:30</a></li><li><a href='folgen/2026-11-29-0530.m4a'>Sonntag, 29. November, 5:30 Uhr</a></li><li><a href='folgen/2026-11-28-0530.m4a'>Samstag, 28. November, 5:30 Uhr</a></li><li><a href='folgen/2026-11-27-0530.m4a'>Freitag, 27. November, 5:30 Uhr</a></li><li><a href='folgen/2026-11-26-0530.m4a'>Donnerstag, 26. November, 5:30 Uhr</a></li><li><a href='folgen/2026-11-25-0530.m4a'>Mittwoch, 25. November, 5:30 Uhr</a></li><li><a href='folgen/2026-11-24-0530.m4a'>Dienstag, 24. November, 5:30 Uhr</a></li></ul></body></html>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Marcs Nachrichten</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--fg:#0a1940;--mut:#5a6785;--acc:#dc1e28;--line:#d9deea;--navy:#0a1940}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1226;--card:#141d38;--fg:#eef2fb;--mut:#a3b0cf;--line:#26335a;--navy:#0b1226}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{background:var(--navy);color:#fff;padding:18px 16px 14px;border-bottom:4px solid var(--acc)}
+header h1{margin:0;font-size:22px}header p{margin:4px 0 0;color:#c7d0e8;font-size:14px}
+main{max-width:760px;margin:0 auto;padding:14px 16px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0}
+h2{font-size:17px;margin:0 0 6px}.mut{color:var(--mut);font-size:14px}
+code{display:block;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px;font-size:12.5px;word-break:break-all;margin:6px 0}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer}
+button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+button:disabled{opacity:.4;cursor:default}
+.seg{display:flex;gap:8px;margin:10px 0}.seg button{flex:1}
+.badge{display:inline-block;background:var(--acc);color:#fff;border-radius:6px;font-size:12px;padding:1px 7px;margin-left:6px;vertical-align:middle}
+audio,video{width:100%;margin-top:6px;border-radius:10px;background:#000}
+.kap{margin:8px 0 0;padding:0;list-style:none;font-size:14px}
+.kap li{padding:7px 4px;border-top:1px solid var(--line);cursor:pointer}.kap li:hover{background:var(--bg)}
+.kap span{color:var(--mut);margin-right:8px;font-variant-numeric:tabular-nums}
+details summary{cursor:pointer;font-weight:600}
+.fehler{color:var(--acc)}
+</style>
+</head>
+<body>
+<header><h1>Marcs Nachrichten</h1><p>Täglich Nachrichten aus Deutschland, Europa und der Welt, zusammengestellt von Claude (Anthropic). Computerstimme, gezeichneter KI-Sprecher.</p></header>
+<main>
+<div class="card">
+ <h2>Abonnieren</h2>
+ <details open><summary>Adressen für die Podcast-App</summary>
+  <p class="mut">Audio-Feed:</p><code id="fa">https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/feed.xml</code><button data-copy="fa">Audio-Adresse kopieren</button>
+  <p class="mut">Video-Feed:</p><code id="fv">https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/feed-video.xml</code><button data-copy="fv">Video-Adresse kopieren</button>
+  <p class="mut"><b>iPhone (Apple Podcasts):</b> Mediathek → „…“ → „Sendung per URL folgen“ → Adresse einfügen.<br>
+  <b>Android:</b> zum Beispiel die App AntennaPod (kostenlos): Menü → „+ Add Podcast“ → „Add by RSS address“ → Adresse einfügen. Pocket Casts und Podcast Addict gehen auch.</p>
+ </details>
+</div>
+<div id="liste"><p class="mut">Folgen werden geladen …</p></div>
+<noscript><p>Ohne JavaScript: Die Audiodateien liegen im Ordner <a href="folgen/">folgen</a>.</p></noscript>
+</main>
+<script>
+const RAW="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/";
+const $=(s,e=document)=>e.querySelector(s);
+const wahl=(()=>{try{return localStorage.getItem("modus")||"audio"}catch(e){return "audio"}})();
+function merke(m){try{localStorage.setItem("modus",m)}catch(e){}}
+function zeit(s){s=Math.round(s);const m=Math.floor(s/60),r=s%60;return m+":"+String(r).padStart(2,"0")}
+function datum(iso){try{return new Date(iso).toLocaleString("de-DE",{weekday:"long",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})+" Uhr"}catch(e){return iso}}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b)return;const t=$("#"+b.dataset.copy).textContent;
+ (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{b.textContent="Kopiert ✓"},()=>{const r=document.createRange();r.selectNodeContents($("#"+b.dataset.copy));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent="Markiert, jetzt kopieren"})});
+async function lade(url){const r=await fetch(url,{cache:"no-cache"});if(!r.ok)throw new Error(url+" "+r.status);return r.json()}
+function pauseAlle(ausser){document.querySelectorAll("audio,video").forEach(p=>{if(p!==ausser)p.pause()})}
+function baue(f,hatVideo){
+ const c=document.createElement("div");c.className="card";
+ const brenn=/brennpunkt/.test(f.id);
+ c.innerHTML=`<h2></h2><div class="mut"></div><p></p><div class="seg"><button data-m="audio">🎧 Audio</button><button data-m="video">🎬 Video</button></div><div class="player"></div><ul class="kap"></ul>`;
+ $("h2",c).textContent=f.titel;if(brenn){const b=document.createElement("span");b.className="badge";b.textContent="Brennpunkt";$("h2",c).appendChild(b)}
+ $(".mut",c).textContent=datum(f.datum)+" · "+zeit(f.dauer);$("p",c).textContent=f.beschreibung;
+ const vb=$('[data-m="video"]',c);if(!hatVideo){vb.disabled=true;vb.title="Zu dieser Folge gibt es kein Video"}
+ let kapitel=null,player=null;
+ async function zeigeKap(){if(kapitel===null){try{kapitel=(await lade("folgen/"+f.id+".chapters.json")).chapters||[]}catch(e){kapitel=[]}}
+  const ul=$(".kap",c);ul.innerHTML="";kapitel.forEach(k=>{const li=document.createElement("li");li.innerHTML="<span>"+zeit(k.startTime)+"</span>";li.append(k.title.replace(/^\d+\.\s*/,""));
+   li.onclick=()=>{if(player){player.currentTime=k.startTime;player.play()}};ul.appendChild(li)})}
+ function setze(m,spielen){
+  merke(m);c.querySelectorAll("[data-m]").forEach(b=>b.classList.toggle("on",b.dataset.m===m));
+  const t=$(".player",c);const alt=player,zeitpunkt=alt?alt.currentTime:0;if(alt)alt.pause();t.innerHTML="";
+  player=document.createElement(m==="video"?"video":"audio");player.controls=true;player.preload="metadata";if(m==="video")player.playsInline=true;
+  player.src=m==="video"?RAW+"video/videos/"+f.id+".mp4":"folgen/"+f.id+".m4a";
+  player.addEventListener("play",()=>pauseAlle(player));
+  player.addEventListener("loadedmetadata",()=>{if(zeitpunkt)try{player.currentTime=Math.min(zeitpunkt,player.duration||zeitpunkt)}catch(e){}if(spielen)player.play()},{once:true});
+  t.appendChild(player);zeigeKap()}
+ c.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>setze(b.dataset.m,!!player&&!player.paused));
+ c.setze=setze;return c}
+(async()=>{
+ const L=$("#liste");
+ try{
+  const folgen=await lade("folgen.json");let videos=[];try{videos=await lade("videos.json")}catch(e){}
+  const hat=new Set(videos.map(v=>v.id));L.innerHTML="";
+  if(!folgen.length){L.innerHTML='<p class="mut">Noch keine Folgen.</p>';return}
+  folgen.forEach((f,i)=>{const c=baue(f,hat.has(f.id));L.appendChild(c);
+   const m=(wahl==="video"&&hat.has(f.id))?"video":"audio";c.querySelectorAll("[data-m]").forEach(b=>b.classList.toggle("on",b.dataset.m===m));
+   if(i===0)c.setze(m,false);
+   else $(".seg",c).addEventListener("click",()=>{},{once:true})})
+ }catch(e){L.innerHTML='<p class="fehler">Die Folgenliste konnte nicht geladen werden ('+e.message+'). Probiere es später noch einmal.</p>'}
+})();
+</script>
+</body>
+</html>
