@@ -251,13 +251,12 @@ def v_sitze(v, p):
 def v_liste(v, p):
     # Passt die Liste nicht auf die Fläche, wird sie auf Seiten verteilt (je Seite so viele Punkte wie passen), statt unten abgeschnitten zu werden.
     dm = ImageDraw.Draw(Image.new("RGB", (PW, PH)))
-    fs = 28 if len(v["punkte"]) <= 4 else 22
-    gap = 24 if fs == 28 else 12
+    fs = 28; gap = 24  # Schrift bleibt groß (Marc, 02.12.2026); zu lange Listen werden umgeblättert
     fnt = F(R, fs); zh = fs + 6
     seiten, akt, y = [], [], 104
     for pt in v["punkte"]:
         zl = umbruch(pt, fnt, PW - 100, dm, 2); h = zh * len(zl) + gap
-        if akt and y + h > PH - 44: seiten.append(akt); akt, y = [], 104
+        if akt and y + h - gap > PH - 40: seiten.append(akt); akt, y = [], 104
         akt.append((pt, zl)); y += h
     if akt: seiten.append(akt)
     n = max(1, len(seiten)); si = min(n - 1, int(p * n)); pp = p * n - si
