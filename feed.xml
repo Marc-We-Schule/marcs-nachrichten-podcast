@@ -12,6 +12,35 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe 2. Dezember 2026, 20:00</title>
+   <description>Teil 1: Kiew – deutsche Botschaft beschädigt; NATO-Streit; Spritpreisdeckel beschlossen; Epstein-Gesetz im Senat; Weltraumwaffen; Papst und Gaza; Sachsen-Anhalt; Nvidia; Welt und Europa kurz. Teil 2: Rückblick auf 24 Stunden. Neue Stimme: Brian. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:33 Kiew: Deutsche Botschaft beschädigt
+02:46 NATO: Streit über Abschuss russischer Raketen
+03:34 Spritpreisdeckel beschlossen, aber wenig Ersparnis
+04:27 Sachsen-Anhalt: Möglicher Finanzminister einer AfD-Regierung
+05:08 Weltraum: Chinas Test und deutsche Pläne
+05:59 Epstein-Gesetz: Auch der Senat stimmt zu
+06:23 Nvidia: Huang auf der Bühne, Lutnick sagt aus
+06:55 Papst verurteilt Angriffe auf Kirchen, Sturm in Gaza
+07:40 Welt kurz: Kapstadt, Papua, Kenia, Brasilien
+08:35 Europa und Deutschland kurz
+09:34 Rückblick: Warren Buffett ist tot
+10:21 Rückblick: Bootsunglück vor Mauretanien
+10:56 Rückblick: Libanon und Iran
+11:29 Rückblick: Cyberangriffe und künstliche Intelligenz
+12:00 Rückblick: Weitere Themen in Kürze
+13:08 Ausblick auf morgen</description>
+   <content:encoded><![CDATA[<p>Teil 1: Kiew – deutsche Botschaft beschädigt; NATO-Streit; Spritpreisdeckel beschlossen; Epstein-Gesetz im Senat; Weltraumwaffen; Papst und Gaza; Sachsen-Anhalt; Nvidia; Welt und Europa kurz. Teil 2: Rückblick auf 24 Stunden. Neue Stimme: Brian. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:33 Kiew: Deutsche Botschaft beschädigt<br>02:46 NATO: Streit über Abschuss russischer Raketen<br>03:34 Spritpreisdeckel beschlossen, aber wenig Ersparnis<br>04:27 Sachsen-Anhalt: Möglicher Finanzminister einer AfD-Regierung<br>05:08 Weltraum: Chinas Test und deutsche Pläne<br>05:59 Epstein-Gesetz: Auch der Senat stimmt zu<br>06:23 Nvidia: Huang auf der Bühne, Lutnick sagt aus<br>06:55 Papst verurteilt Angriffe auf Kirchen, Sturm in Gaza<br>07:40 Welt kurz: Kapstadt, Papua, Kenia, Brasilien<br>08:35 Europa und Deutschland kurz<br>09:34 Rückblick: Warren Buffett ist tot<br>10:21 Rückblick: Bootsunglück vor Mauretanien<br>10:56 Rückblick: Libanon und Iran<br>11:29 Rückblick: Cyberangriffe und künstliche Intelligenz<br>12:00 Rückblick: Weitere Themen in Kürze<br>13:08 Ausblick auf morgen</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-02-2000</guid>
+   <pubDate>Wed, 02 Dec 2026 20:09:37 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-02-2000.m4a" length="7161854" type="audio/x-m4a"/>
+   <itunes:duration>826</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-02-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Zwischenstand 2. Dezember 2026, 11:00</title>
    <description>Charkiw: Tote am Busbahnhof; Nvidia: neue Vorwürfe; Spritpreisdeckel jetzt mit Autobahn; Mauretanien: mindestens 224 Tote; NATO-Treffen; Sachsen-Anhalt vor möglicher AfD-Regierung; Westjordanland, Iran, Jemen, Sudan; Asien, KI, Wirtschaft. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md
 
