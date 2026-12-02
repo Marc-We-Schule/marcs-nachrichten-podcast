@@ -15,13 +15,21 @@ ORDINAL = {"I": "der Erste", "II": "der Zweite", "III": "der Dritte", "IV": "der
            "XIII": "der Dreizehnte", "XIV": "der Vierzehnte", "XV": "der Fünfzehnte", "XVI": "der Sechzehnte", "XVII": "der Siebzehnte",
            "XVIII": "der Achtzehnte", "XIX": "der Neunzehnte", "XX": "der Zwanzigste"}
 
-def laden(pfad=None):
+def laden(pfad=None, stimme=None):
+    """Grundliste „woerter“; für eine Stimme mit eigenem Abschnitt in „stimmen“ gilt dieser:
+    basis=false: nur die Stimmen-Liste (z. B. englische Stimme, die englische Namen ohnehin richtig spricht),
+    sonst Grundliste plus Stimmen-Liste (leerer Wert = Eintrag der Grundliste für diese Stimme abschalten)."""
     pfad = pfad or os.path.join(HIER, "aussprache.json")
     d = json.load(open(pfad, encoding="utf-8")) if os.path.exists(pfad) else {}
-    return {k: v for k, v in d.get("woerter", {}).items() if v}
+    w = dict(d.get("woerter", {}))
+    st = d.get("stimmen", {}).get(stimme) if stimme else None
+    if st:
+        if st.get("basis") is False: w = {}
+        w.update(st.get("woerter", {}))
+    return {k: v for k, v in w.items() if v}
 
-def anwenden(text, woerter=None):
-    woerter = laden() if woerter is None else woerter
+def anwenden(text, woerter=None, stimme=None):
+    woerter = laden(stimme=stimme) if woerter is None else woerter
     # 1) römische Ordnungszahlen nach Eigennamen: „Leo XIV.“ -> „Leo der Vierzehnte“ (Nominativ; für Fälle wie „von Leo XIV.“ nicht perfekt)
     def rom(m):
         z = m.group(2)

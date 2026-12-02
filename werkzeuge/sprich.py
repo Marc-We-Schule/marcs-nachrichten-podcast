@@ -29,16 +29,16 @@ def teile(text):
     return out
 
 def main():
-    v, tf, out = sys.argv[1:4]
+    v, tf, out = sys.argv[1:4]  # Hauptstimme seit 02.12.2026 (Marc): en-US-BrianMultilingualNeural
     zv = sys.argv[4] if len(sys.argv) > 4 else None
     roh = open(tf, encoding="utf-8").read()
     if "[[Z]]" not in roh or not zv:
-        synth(aussprache.anwenden(re.sub(r"\[\[/?Z\]\]", "", roh)), v, out); return
+        synth(aussprache.anwenden(re.sub(r"\[\[/?Z\]\]", "", roh), stimme=v), v, out); return
     tmp = tempfile.mkdtemp(prefix="sprich-"); liste = []
     stille = os.path.join(tmp, "stille.mp3")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", "0.25", "-q:a", "9", stille], check=True)
     for i, (t, zitat) in enumerate(teile(roh)):
-        f = os.path.join(tmp, f"{i:03d}.mp3"); t = aussprache.anwenden(t)
+        f = os.path.join(tmp, f"{i:03d}.mp3"); t = aussprache.anwenden(t, stimme=zv if zitat else v)
         try: synth(t, zv if zitat else v, f)
         except Exception as e:
             if not zitat: raise

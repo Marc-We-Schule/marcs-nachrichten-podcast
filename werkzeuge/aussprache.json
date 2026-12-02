@@ -54,5 +54,26 @@
   "Threod": "Thrieod",
   "Inditex": "Inditecks"
  },
- "pruefung": "ungeprüft: Einträge nach Sprachwissen; Marc hört Folgen und meldet Namen, die falsch klingen"
+ "pruefung": "ungeprüft: Einträge nach Sprachwissen; Marc hört Folgen und meldet Namen, die falsch klingen",
+ "stimmen": {
+  "en-US-BrianMultilingualNeural": {
+   "basis": false,
+   "pruefung": "Rückwärtstest 02.12.2026: Brian vertont, mit faster-whisper (small) zurücktranskribiert, je Name 2-4 Schreibweisen, beste Übereinstimmung gewählt. Nicht angehört; Marc urteilt nach Hörprobe.",
+   "woerter": {
+    "Xi Jinping": "Shi Jinping",
+    "Xi": "Shi",
+    "J.D. Vance": "Jay Dee Vance",
+    "JD Vance": "Jay Dee Vance",
+    "Wolodymyr Selenskyj": "Wolodimir Selenski",
+    "Selenskyj": "Selenski",
+    "Zelenskyy": "Selenski",
+    "Zelensky": "Selenski",
+    "Andy Burnham": "Ändi Börnem",
+    "Núñez Feijóo": "Nunjes Feichoo",
+    "Feijóo": "Feichoo",
+    "Mojtaba Khamenei": "Mojtaba Hamenei",
+    "Khamenei": "Hamenei"
+   }
+  }
+ }
 }
