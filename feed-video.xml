@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 2. Dezember 2026, 5:30 (Video)</title>
+   <description>Warren Buffett ist tot; Bootsunglück vor Mauretanien; Nvidia-Chef Huang zwölf Stunden vor dem Kongress; Rente auf der Zielgeraden; Spritpreisdeckel im Kabinett; NATO-Treffen; Libanon, Israel, Iran; Epstein-Gesetz und Sturm in Kalifornien; Welt kompakt und Wissenschaft. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-02-0530</guid>
+   <pubDate>Wed, 02 Dec 2026 05:53:40 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-02-0530.mp4" length="28677027" type="video/mp4"/>
+   <itunes:duration>1173</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-02-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 01.12.2026, 20:00 (Abendausgabe) (Video)</title>
    <description>Rentenkompromiss bei der Frührente. Fünf Tote in Kiew. Eisenkot vor Regierungsbildung in Israel. Bootsunglück vor Mauretanien. Michael Caine gestorben. Dazu der Rückblick auf 24 Stunden.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-01-2000</guid>
