@@ -249,14 +249,27 @@ def v_sitze(v, p):
     return im
 
 def v_liste(v, p):
+    # Passt die Liste nicht auf die Fläche, wird sie auf Seiten verteilt (je Seite so viele Punkte wie passen), statt unten abgeschnitten zu werden.
+    dm = ImageDraw.Draw(Image.new("RGB", (PW, PH)))
+    fs = 28 if len(v["punkte"]) <= 4 else 22
+    gap = 24 if fs == 28 else 12
+    fnt = F(R, fs); zh = fs + 6
+    seiten, akt, y = [], [], 104
+    for pt in v["punkte"]:
+        zl = umbruch(pt, fnt, PW - 100, dm, 2); h = zh * len(zl) + gap
+        if akt and y + h > PH - 44: seiten.append(akt); akt, y = [], 104
+        akt.append((pt, zl)); y += h
+    if akt: seiten.append(akt)
+    n = max(1, len(seiten)); si = min(n - 1, int(p * n)); pp = p * n - si
     im = Image.new("RGB", (PW, PH), C["navy"]); d = ImageDraw.Draw(im); d.rectangle([0, 0, PW, 8], fill=C["accent"])
-    d.text((28, 48), v.get("titel", ""), font=F(B, 34), fill=(255, 255, 255), anchor="lm"); y = 104
-    for i, pt in enumerate(v["punkte"]):
-        k = ease((p - 0.25 * i) / 0.4); zl = umbruch(pt, F(R, 28), PW - 100, d, 2)
+    titel = v.get("titel", "") + (f"  ({si + 1}/{n})" if n > 1 else "")
+    d.text((28, 48), titel, font=F(B, 34), fill=(255, 255, 255), anchor="lm"); y = 104
+    for i, (pt, zl) in enumerate(seiten[si] if seiten else []):
+        k = ease((pp - 0.15 * i) / 0.3) if n == 1 else ease((pp - 0.08 * i) / 0.2)
         if k > 0:
             d.ellipse([30, y + 8, 48, y + 26], fill=lerp(C["navy"], C["accent"], k))
-            for j, ln in enumerate(zl): d.text((64, y + 17 + j * 34), ln, font=F(R, 28), fill=lerp(C["navy"], (255, 255, 255), k), anchor="lm")
-        y += 34 * len(zl) + 28
+            for j, ln in enumerate(zl): d.text((64, y + 17 + j * zh), ln, font=fnt, fill=lerp(C["navy"], (255, 255, 255), k), anchor="lm")
+        y += zh * len(zl) + gap
     quelle_zeile(d, v.get("quelle"), PH - 22, F(R, 18), (150, 165, 195)); return im
 
 def v_zeitleiste(v, p):

@@ -65,3 +65,5 @@ Der **Anker** sind 2 bis 4 Wörter aus dem gesprochenen Text (so wie sie in der 
 - **Zitate (Marc, 30.11.2026): genau so, wie es gesagt oder geschrieben wurde.** Wörtlich aus dem Archiv übernehmen (das Archiv wiederum wörtlich aus dem Artikel). **Auslassungen immer als `[...]`**, nie als „…“ oder „...“ (video.py warnt davor). Anführungszeichen in Titeln und Bauchbinden nur bei exaktem Wortlaut; sonst ohne Anführungszeichen umschreiben. Übersetzte Zitate als „(übersetzt)“ kennzeichnen. Immer Name, Rolle und Quelle. Siehe Abschnitt 6 in `docs/nachrichten-auftrag.md`.
 - Zahlen und Quellen **nur aus dem Archiv**. Zitate wörtlich und mit Namen. Bei Meldungen mit ⚠️ im Archiv (nur Kurztext, nur Angaben einer Kriegspartei) das im Text sagen („nur Angaben der Kriegsparteien“).
 - Anfragen an Wikimedia mit allgemeinem User-Agent, ohne persönliche Daten.
+
+**Lange Listen (02.12.2026):** `liste` mit vielen Punkten (z. B. Überblick ohne Obergrenze) wird automatisch auf Seiten „(1/2)“ verteilt und über die Dauer des Abschnitts durchgeblättert, statt unten abgeschnitten zu werden. Ab 5 Punkten kleinere Schrift. Alle Überblick-Punkte in `punkte` angeben, nicht auf 4 kürzen.
