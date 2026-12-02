@@ -67,3 +67,5 @@ Der **Anker** sind 2 bis 4 Wörter aus dem gesprochenen Text (so wie sie in der 
 - Anfragen an Wikimedia mit allgemeinem User-Agent, ohne persönliche Daten.
 
 **Lange Listen (02.12.2026):** `liste` mit vielen Punkten (z. B. Überblick ohne Obergrenze) wird automatisch auf Seiten „(1/2)“ verteilt und über die Dauer des Abschnitts durchgeblättert, statt unten abgeschnitten zu werden. Alle Überblick-Punkte in `punkte` angeben, nicht auf 4 kürzen.
+
+**Sammelblatt für Meldungen ohne Grafik (Marc, 02.12.2026):** Hat eine Meldung kein `visual` (oder es gab kein Bild), zeigt die Bildfläche jetzt automatisch **Titel und Aussage (`inhalt`)**. Aufeinanderfolgende Meldungen ohne `visual` im selben Kapitel stehen **gebündelt auf einem Blatt** (bis zu 4, ohne Wechsel alle 2 Sekunden); die gerade gesprochene ist hervorgehoben, nur bei mehr als 4 wird umgeblättert („Seite 1/2“). Deshalb in `inhalt` die eigentliche **Aussage in 1 bis 2 Sätzen** schreiben (nicht nur das Land), alles, was im Ton gesagt wird. Gilt automatisch, nichts extra eintragen.

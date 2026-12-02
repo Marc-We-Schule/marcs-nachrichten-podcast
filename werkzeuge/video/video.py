@@ -271,6 +271,32 @@ def v_liste(v, p):
         y += zh * len(zl) + gap
     quelle_zeile(d, v.get("quelle"), PH - 22, F(R, 18), (150, 165, 195)); return im
 
+def sammel_seiten(items, d):
+    """Verteilt Meldungen (Titel, Aussage) auf Blätter: so viele pro Blatt wie passen. Gibt Liste von Blättern mit je (Index, Titelzeile, Aussagezeilen)."""
+    ft, fi = F(B, 21), F(R, 19); seiten, akt, y = [], [], 18
+    for i, (titel, text) in enumerate(items):
+        tz = umbruch(titel, ft, PW - 56, d, 1) or [""]; zl = umbruch(text, fi, PW - 56, d, 2); h = 28 + 23 * len(zl) + 10
+        if akt and y + h > PH - 10: seiten.append(akt); akt, y = [], 18
+        akt.append((i, tz[0], zl)); y += h
+    if akt: seiten.append(akt)
+    return seiten
+
+def v_sammel(items, aktiv, p):
+    """Sammelblatt für Meldungen ohne eigene Grafik: Titel und Aussage stehen lesbar, die gerade gesprochene ist hervorgehoben.
+    Alle Meldungen eines Kapitels stehen gebündelt auf einem Blatt; nur wenn es nicht passt, wird umgeblättert."""
+    im = Image.new("RGB", (PW, PH), C["navy"]); d = ImageDraw.Draw(im); d.rectangle([0, 0, PW, 8], fill=C["accent"])
+    seiten = sammel_seiten(items, d); si = next((k for k, sd in enumerate(seiten) if any(i == aktiv for i, _, _ in sd)), 0)
+    n = len(seiten)
+    if n > 1: d.text((PW - 20, PH - 14), f"Seite {si + 1}/{n}", font=F(R, 16), fill=(150, 165, 195), anchor="rm")
+    y = 18
+    for i, tz, zl in seiten[si]:
+        h = 28 + 23 * len(zl) + 10; an = (i == aktiv)
+        if an: d.rectangle([14, y + 2, PW - 14, y + h - 6], fill=(24, 46, 96)); d.rectangle([14, y + 2, 20, y + h - 6], fill=C["accent"])
+        d.text((34, y + 14), tz, font=F(B, 21), fill=(255, 255, 255) if an else (200, 210, 230), anchor="lm")
+        for j, ln in enumerate(zl): d.text((34, y + 38 + j * 23), ln, font=F(R, 19), fill=(235, 240, 250) if an else (150, 165, 195), anchor="lm")
+        y += h
+    return im
+
 def v_zeitleiste(v, p):
     """Senkrechte Zeitleiste mit bis zu 6 Ereignissen: [["Datum/Zeit", "Ereignis"], ...]. Die Ereignisse erscheinen nacheinander."""
     im = Image.new("RGB", (PW, PH), C["lt_bg"]); d = ImageDraw.Draw(im); d.rectangle([0, 0, PW, 8], fill=C["accent"])
@@ -300,7 +326,7 @@ def v_bild(v, p, f=None, img=None, rich=1):
     d.text((10, PH - 40), "Symbolbild, nicht vom Ereignis · " + f["lizenz"], font=F(R, 17), fill=(255, 255, 255), anchor="lm")
     d.text((10, PH - 16), ("Foto/Grafik: " + f["autor"] + " · Wikimedia Commons")[:70], font=F(R, 17), fill=(220, 225, 235), anchor="lm"); return im
 
-KOPF = {"zahl": "ZAHL", "zahlen": "ZAHLEN", "zitat": "ZITAT", "balken": "GRAFIK", "sitze": "GRAFIK", "liste": "ÜBERBLICK", "zeitleiste": "ZEITLEISTE", "bild": "SYMBOLBILD · FREI LIZENZIERT"}
+KOPF = {"zahl": "ZAHL", "zahlen": "ZAHLEN", "zitat": "ZITAT", "balken": "GRAFIK", "sitze": "GRAFIK", "liste": "ÜBERBLICK", "zeitleiste": "ZEITLEISTE", "bild": "SYMBOLBILD · FREI LIZENZIERT", "sammel": "WEITERE MELDUNGEN"}
 
 class Studio:
     def __init__(self, kap, segs, ticker, folge_id, dauer, fps, audio, cache):
@@ -317,6 +343,19 @@ class Studio:
                 funde = [f for q in v.get("suche", []) for f in bilder.suche(q, cache)[:1]]
                 if funde: s["_f"] = funde[0]; s["_img"] = Image.open(funde[0]["datei"]).convert("RGB"); self.credits.append(funde[0]) if funde[0] not in self.credits else None
                 else: s["visual"] = None           # kein Bild gefunden: Bildfläche bleibt leer
+        # Meldungen ohne eigene Grafik: Aussage zeigen, je Kapitel gebündelt auf einem Sammelblatt (Marc, 02.12.2026)
+        run = []
+        def schliesse():
+            if run and any(x.get("inhalt") for x in run):
+                items = [(x["titel"], x.get("inhalt", "")) for x in run]
+                for j, x in enumerate(run): x["_sammel"] = (items, j)
+            run.clear()
+        for x in segs:
+            if x.get("visual") is None and (not run or run[-1]["kap"] == x["kap"]): run.append(x)
+            else:
+                schliesse()
+                if x.get("visual") is None: run.append(x)
+        schliesse()
         self.cache_v = {}
 
     def seg_bei(self, t):
@@ -326,7 +365,9 @@ class Studio:
 
     def visual(self, s, t):
         v = s.get("visual"); p = t - s["von"]
-        if not v: return None, v_leer(p)
+        if not v:
+            if s.get("_sammel"): return "sammel", v_sammel(s["_sammel"][0], s["_sammel"][1], p)
+            return None, v_leer(p)
         art = v["art"]
         if art == "bild": return art, v_bild(v, p, s["_f"], s["_img"], 1 if s["kap"] % 2 == 0 else -1)
         return art, {"zahl": v_zahl, "zahlen": v_zahlen, "zitat": v_zitat, "balken": v_balken, "sitze": v_sitze, "liste": v_liste, "zeitleiste": v_zeitleiste}[art](v, p)
