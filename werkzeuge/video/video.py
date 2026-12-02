@@ -369,6 +369,7 @@ class Studio:
             if s.get("_sammel"): return "sammel", v_sammel(s["_sammel"][0], s["_sammel"][1], p)
             return None, v_leer(p)
         art = v["art"]
+        if art == "liste": return art, v_liste(v, p / max(1e-6, s["bis"] - s["von"]))  # v_liste erwartet den Anteil 0..1 der Abschnittsdauer (Umblättern)
         if art == "bild": return art, v_bild(v, p, s["_f"], s["_img"], 1 if s["kap"] % 2 == 0 else -1)
         return art, {"zahl": v_zahl, "zahlen": v_zahlen, "zitat": v_zitat, "balken": v_balken, "sitze": v_sitze, "liste": v_liste, "zeitleiste": v_zeitleiste}[art](v, p)
 
