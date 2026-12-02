@@ -12,6 +12,32 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 2. Dezember 2026, 5:30</title>
+   <description>Warren Buffett ist tot; Bootsunglück vor Mauretanien; Nvidia-Chef Huang zwölf Stunden vor dem Kongress; Rente auf der Zielgeraden; Spritpreisdeckel im Kabinett; NATO-Treffen; Libanon, Israel, Iran; Epstein-Gesetz und Sturm in Kalifornien; Welt kompakt und Wissenschaft. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:38 Warren Buffett ist tot
+03:56 Mauretanien: Viele Tote nach Bootsunglück
+05:09 Nvidia-Chef Huang zwölf Stunden vor dem Kongress
+06:58 Rente und Spritpreisdeckel
+08:54 Innenminister: Kein Böllerverbot in Sicht
+09:54 NATO-Treffen: Russland testet die Ostflanke
+11:40 Libanon und Israel: Proteste, Kirchen, Regierungsbildung
+13:15 Iran: Trump will kein Abkommen
+13:45 USA: Epstein-Gesetz und Sturm in Kalifornien
+15:20 Welt kompakt: Pazifik, Asien, Lateinamerika, Afrika
+17:07 Wissenschaft: Dengue, Ebola, Wort des Jahres
+18:04 Seit gestern Abend außerdem
+19:06 Das Wichtigste in einem Satz</description>
+   <content:encoded><![CDATA[<p>Warren Buffett ist tot; Bootsunglück vor Mauretanien; Nvidia-Chef Huang zwölf Stunden vor dem Kongress; Rente auf der Zielgeraden; Spritpreisdeckel im Kabinett; NATO-Treffen; Libanon, Israel, Iran; Epstein-Gesetz und Sturm in Kalifornien; Welt kompakt und Wissenschaft. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:38 Warren Buffett ist tot<br>03:56 Mauretanien: Viele Tote nach Bootsunglück<br>05:09 Nvidia-Chef Huang zwölf Stunden vor dem Kongress<br>06:58 Rente und Spritpreisdeckel<br>08:54 Innenminister: Kein Böllerverbot in Sicht<br>09:54 NATO-Treffen: Russland testet die Ostflanke<br>11:40 Libanon und Israel: Proteste, Kirchen, Regierungsbildung<br>13:15 Iran: Trump will kein Abkommen<br>13:45 USA: Epstein-Gesetz und Sturm in Kalifornien<br>15:20 Welt kompakt: Pazifik, Asien, Lateinamerika, Afrika<br>17:07 Wissenschaft: Dengue, Ebola, Wort des Jahres<br>18:04 Seit gestern Abend außerdem<br>19:06 Das Wichtigste in einem Satz</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-02-0530</guid>
+   <pubDate>Wed, 02 Dec 2026 05:53:40 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-02-0530.m4a" length="9440454" type="audio/x-m4a"/>
+   <itunes:duration>1167</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-02-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 01.12.2026, 20:00 (Abendausgabe)</title>
    <description>Rentenkompromiss bei der Frührente. Fünf Tote in Kiew. Eisenkot vor Regierungsbildung in Israel. Bootsunglück vor Mauretanien. Michael Caine gestorben. Dazu der Rückblick auf 24 Stunden.
 
