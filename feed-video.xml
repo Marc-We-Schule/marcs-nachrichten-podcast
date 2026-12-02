@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe 2. Dezember 2026, 20:00 (Video)</title>
+   <description>Teil 1: Kiew – deutsche Botschaft beschädigt; NATO-Streit; Spritpreisdeckel beschlossen; Epstein-Gesetz im Senat; Weltraumwaffen; Papst und Gaza; Sachsen-Anhalt; Nvidia; Welt und Europa kurz. Teil 2: Rückblick auf 24 Stunden. Neue Stimme: Brian. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-02-2000</guid>
+   <pubDate>Wed, 02 Dec 2026 20:09:37 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-02-2000.mp4" length="22238230" type="video/mp4"/>
+   <itunes:duration>832</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-02-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Zwischenstand 2. Dezember 2026, 11:00 (Video)</title>
    <description>Charkiw: Tote am Busbahnhof; Nvidia: neue Vorwürfe; Spritpreisdeckel jetzt mit Autobahn; Mauretanien: mindestens 224 Tote; NATO-Treffen; Sachsen-Anhalt vor möglicher AfD-Regierung; Westjordanland, Iran, Jemen, Sudan; Asien, KI, Wirtschaft. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-02-1100</guid>
