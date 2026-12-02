@@ -248,23 +248,50 @@ def v_sitze(v, p):
     d.text((18, PH - 18), ("Quelle: " + v.get("quelle", ""))[:110], font=F(R, 14), fill=C["grey"], anchor="lm")
     return im
 
+def liste_zeiten(punkte, von, bis, woerter):
+    """Startzeit je Listenpunkt als Anteil (0..1) der Abschnittsdauer, passend zum gesprochenen Text.
+    Ein Punkt kann Text oder {"text": …, "anker": "Wörter im Ton"} sein. Ohne Treffer wird nach Textlänge zwischen den Nachbarn verteilt."""
+    n = len(punkte); dauer = max(1e-6, bis - von)
+    texte = [(pt["text"] if isinstance(pt, dict) else pt) for pt in punkte]
+    ws = [(norm(x["w"]), x["s"]) for x in (woerter or []) if von - 0.3 <= x["s"] < bis + 0.3 and norm(x["w"])]
+    st = [None] * n; st[0] = von; pos = 0
+    for i in range(1, n):
+        anker = (punkte[i].get("anker") if isinstance(punkte[i], dict) else None) or " ".join(texte[i].split()[:4])
+        sc, j = anker_suche(anker, ws, pos, len(ws)) if ws else (0, None)
+        if j is not None and sc >= 0.62: st[i] = max(ws[j][1] - 0.4, max(x for x in st if x is not None) + 0.5); pos = j + 1
+    for i in range(1, n):
+        if st[i] is None:
+            a = max(j for j in range(i) if st[j] is not None); b = next((j for j in range(i + 1, n) if st[j] is not None), None)
+            ende = st[b] if b is not None else bis; idx = list(range(a, b if b is not None else n))
+            gew = [max(20, len(texte[j])) for j in idx]; acc = st[a]; tot = sum(gew)
+            for j, g in zip(idx, gew):
+                if j != a: st[j] = acc
+                acc += (ende - st[a]) * g / tot
+    return [min(1.0, max(0.0, (t - von) / dauer)) for t in st]
+
 def v_liste(v, p):
-    # Passt die Liste nicht auf die Fläche, wird sie auf Seiten verteilt (je Seite so viele Punkte wie passen), statt unten abgeschnitten zu werden.
+    # Passt die Liste nicht auf die Fläche, wird sie auf Seiten verteilt (Schrift bleibt groß). Das Umblättern folgt dem Sprecher:
+    # v["_starts"] = Startanteile der Punkte (aus liste_zeiten); ohne sie gleichmäßig über die Dauer.
     dm = ImageDraw.Draw(Image.new("RGB", (PW, PH)))
-    fs = 28; gap = 24  # Schrift bleibt groß (Marc, 02.12.2026); zu lange Listen werden umgeblättert
+    fs = 28; gap = 24
     fnt = F(R, fs); zh = fs + 6
     seiten, akt, y = [], [], 104
-    for pt in v["punkte"]:
+    for idx, pt in enumerate(v["punkte"]):
+        pt = pt["text"] if isinstance(pt, dict) else pt
         zl = umbruch(pt, fnt, PW - 100, dm, 2); h = zh * len(zl) + gap
         if akt and y + h - gap > PH - 40: seiten.append(akt); akt, y = [], 104
-        akt.append((pt, zl)); y += h
+        akt.append((idx, zl)); y += h
     if akt: seiten.append(akt)
-    n = max(1, len(seiten)); si = min(n - 1, int(p * n)); pp = p * n - si
+    n = max(1, len(seiten)); starts = v.get("_starts")
+    if starts and len(starts) == len(v["punkte"]): si = max([k for k, sd in enumerate(seiten) if starts[sd[0][0]] <= p] or [0])
+    else: si = min(n - 1, int(p * n))
     im = Image.new("RGB", (PW, PH), C["navy"]); d = ImageDraw.Draw(im); d.rectangle([0, 0, PW, 8], fill=C["accent"])
     titel = v.get("titel", "") + (f"  ({si + 1}/{n})" if n > 1 else "")
     d.text((28, 48), titel, font=F(B, 34), fill=(255, 255, 255), anchor="lm"); y = 104
-    for i, (pt, zl) in enumerate(seiten[si] if seiten else []):
-        k = ease((pp - 0.15 * i) / 0.3) if n == 1 else ease((pp - 0.08 * i) / 0.2)
+    dur = v.get("_dur") or 1.0
+    for idx, zl in (seiten[si] if seiten else []):
+        if starts and len(starts) == len(v["punkte"]): k = ease((p - starts[idx]) * dur / 0.5)
+        else: k = ease((p * n - si - 0.1 * (idx - seiten[si][0][0])) / 0.3) if n > 1 else ease((p - 0.15 * (idx - seiten[si][0][0])) / 0.3)
         if k > 0:
             d.ellipse([30, y + 8, 48, y + 26], fill=lerp(C["navy"], C["accent"], k))
             for j, ln in enumerate(zl): d.text((64, y + 17 + j * zh), ln, font=fnt, fill=lerp(C["navy"], (255, 255, 255), k), anchor="lm")
@@ -329,7 +356,7 @@ def v_bild(v, p, f=None, img=None, rich=1):
 KOPF = {"zahl": "ZAHL", "zahlen": "ZAHLEN", "zitat": "ZITAT", "balken": "GRAFIK", "sitze": "GRAFIK", "liste": "ÜBERBLICK", "zeitleiste": "ZEITLEISTE", "bild": "SYMBOLBILD · FREI LIZENZIERT", "sammel": "WEITERE MELDUNGEN"}
 
 class Studio:
-    def __init__(self, kap, segs, ticker, folge_id, dauer, fps, audio, cache):
+    def __init__(self, kap, segs, ticker, folge_id, dauer, fps, audio, cache, woerter=None):
         self.kap, self.segs, self.fps, self.dauer = kap, segs, fps, dauer
         self.bg = hintergrund(); self.sprites = {(m, z): sprecher(m, z) for m in range(7) for z in (0, 1)}
         y, mo, da, hh, mi = (int(v) for v in re.match(r"(\d{4})-(\d{2})-(\d{2})-(\d{2})(\d{2})", folge_id).groups())
@@ -343,6 +370,10 @@ class Studio:
                 funde = [f for q in v.get("suche", []) for f in bilder.suche(q, cache)[:1]]
                 if funde: s["_f"] = funde[0]; s["_img"] = Image.open(funde[0]["datei"]).convert("RGB"); self.credits.append(funde[0]) if funde[0] not in self.credits else None
                 else: s["visual"] = None           # kein Bild gefunden: Bildfläche bleibt leer
+        for x in segs:   # Listen: Seitenwechsel parallel zum gesprochenen Text
+            v = x.get("visual")
+            if v and v.get("art") == "liste" and v.get("punkte"):
+                v["_starts"] = liste_zeiten(v["punkte"], x["von"], x["bis"], woerter); v["_dur"] = x["bis"] - x["von"]
         # Meldungen ohne eigene Grafik: Aussage zeigen, je Kapitel gebündelt auf einem Sammelblatt (Marc, 02.12.2026)
         run = []
         def schliesse():
@@ -438,7 +469,7 @@ def main():
     for s in segs: s["bis"] = min(s["bis"], dauer)
     print("Kapitel:", len(kap), "· Meldungen:", len(segs), "· Dauer:", round(dauer), "s", flush=True)
     for s in segs: print(f"  {s['von']:6.1f}–{s['bis']:6.1f}  K{s['kap'] + 1:<2} {s['titel'][:60]}  [{(s.get('visual') or {}).get('art', '-')}]", flush=True)
-    st = Studio(kap, segs, inhalt.get("eilmeldungen", []), a.folge, dauer, a.fps, audio, a.cache)
+    st = Studio(kap, segs, inhalt.get("eilmeldungen", []), a.folge, dauer, a.fps, audio, a.cache, woerter)
     ausschnitt = bool(a.von or a.bis); von = a.von; bis = min(a.bis or dauer, dauer)
     seiten, sps = ([], 6) if ausschnitt else abspann(st.credits)
     n0 = int(von * a.fps); n_audio = int(math.ceil(bis * a.fps))

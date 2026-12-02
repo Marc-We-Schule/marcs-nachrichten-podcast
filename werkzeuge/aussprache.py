@@ -35,6 +35,8 @@ def anwenden(text, woerter=None, stimme=None):
         z = m.group(2)
         return f"{m.group(1)} {ORDINAL[z]}" if z in ORDINAL else m.group(0)
     text = re.sub(r"\b([A-ZÄÖÜ][a-zäöüß]{2,})\s+([IVX]{1,5})\b\.?", rom, text)
+    # 1b) Klammer-Bindestrich-Schreibung: „(Welt-)All“ -> „Weltall“ (sonst liest eine mehrsprachige Stimme „All“ englisch)
+    text = re.sub(r"\(([A-Za-zÄÖÜäöüß]+)-\)([A-Za-zÄÖÜäöüß]+)", lambda m: m.group(1) + m.group(2).lower(), text)
     # 2) Wortliste, längste Einträge zuerst, nur ganze Wörter
     for schreib in sorted(woerter, key=len, reverse=True):
         text = re.sub(r"(?<![\wäöüÄÖÜß-])" + re.escape(schreib) + r"(?![\wäöüÄÖÜß-])", woerter[schreib], text)
