@@ -12,6 +12,33 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 3. Dezember 2026, 5:30</title>
+   <description>Ukraine: mindestens 25 Tote am Mittwoch; Nvidia: Chefjurist widerspricht Huang; Israel: Bennett zieht rote Linie; Merkel warnt vor AfD-Ministerpräsident; November über zwei Grad wärmer; Sánchez, Fort Hood, Mauretanien, Riad, Welt, KI-Studie, Nachruf. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:25 Ukraine: Mindestens 25 Tote an einem Tag
+02:34 Nvidia: Chefjurist widerspricht dem Konzernchef
+03:29 Israel: Bennett lehnt Unterstützung arabischer Parteien ab
+04:04 Sachsen-Anhalt: Merkel warnt vor AfD-Ministerpräsident
+04:50 Deutschland: Angriffe auf Supermärkte, Klinikbrand
+05:26 Klima: November mehr als zwei Grad wärmer
+05:59 Spanien: Polizei erhebt Vorwürfe gegen den abgewählten Regierungschef
+06:26 USA: Hinrichtung erlaubt, Vergleich für Epstein-Opfer
+07:12 Mauretanien: UN befürchtet Hunderte Tote
+07:34 Nahost: Rakete trifft Bürohaus in Riad
+08:06 Welt: Hunger, Armut, Urteile
+09:00 Künstliche Intelligenz: Studie und Warnung
+09:43 Nachruf: Moshe Zimmermann
+10:01 Ausblick auf heute</description>
+   <content:encoded><![CDATA[<p>Ukraine: mindestens 25 Tote am Mittwoch; Nvidia: Chefjurist widerspricht Huang; Israel: Bennett zieht rote Linie; Merkel warnt vor AfD-Ministerpräsident; November über zwei Grad wärmer; Sánchez, Fort Hood, Mauretanien, Riad, Welt, KI-Studie, Nachruf. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:25 Ukraine: Mindestens 25 Tote an einem Tag<br>02:34 Nvidia: Chefjurist widerspricht dem Konzernchef<br>03:29 Israel: Bennett lehnt Unterstützung arabischer Parteien ab<br>04:04 Sachsen-Anhalt: Merkel warnt vor AfD-Ministerpräsident<br>04:50 Deutschland: Angriffe auf Supermärkte, Klinikbrand<br>05:26 Klima: November mehr als zwei Grad wärmer<br>05:59 Spanien: Polizei erhebt Vorwürfe gegen den abgewählten Regierungschef<br>06:26 USA: Hinrichtung erlaubt, Vergleich für Epstein-Opfer<br>07:12 Mauretanien: UN befürchtet Hunderte Tote<br>07:34 Nahost: Rakete trifft Bürohaus in Riad<br>08:06 Welt: Hunger, Armut, Urteile<br>09:00 Künstliche Intelligenz: Studie und Warnung<br>09:43 Nachruf: Moshe Zimmermann<br>10:01 Ausblick auf heute</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-03-0530</guid>
+   <pubDate>Thu, 03 Dec 2026 05:49:48 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-03-0530.m4a" length="5460870" type="audio/x-m4a"/>
+   <itunes:duration>632</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-03-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe 2. Dezember 2026, 20:00</title>
    <description>Teil 1: Kiew – deutsche Botschaft beschädigt; NATO-Streit; Spritpreisdeckel beschlossen; Epstein-Gesetz im Senat; Weltraumwaffen; Papst und Gaza; Sachsen-Anhalt; Nvidia; Welt und Europa kurz. Teil 2: Rückblick auf 24 Stunden. Neue Stimme: Brian. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md
 
