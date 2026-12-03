@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Zwischenstand 3. Dezember 2026, 11:00 (Video)</title>
+   <description>Kiew: Einkaufszentrum getroffen, Botschafter einbestellt; NSA und Tech-Firmen warnen zur Verschlüsselung; Israel: Bennetts Abgeordnete laufen über; stärkster El Niño; Epstein-Gesetz; Bundespolizeichef in Moskau; Deutschland, Europa, Welt, Kultur. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-03-1100</guid>
+   <pubDate>Thu, 03 Dec 2026 11:11:51 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-03-1100.mp4" length="21246982" type="video/mp4"/>
+   <itunes:duration>783</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-03-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 3. Dezember 2026, 5:30 (Video)</title>
    <description>Ukraine: mindestens 25 Tote am Mittwoch; Nvidia: Chefjurist widerspricht Huang; Israel: Bennett zieht rote Linie; Merkel warnt vor AfD-Ministerpräsident; November über zwei Grad wärmer; Sánchez, Fort Hood, Mauretanien, Riad, Welt, KI-Studie, Nachruf. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-03-0530</guid>
