@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe 3. Dezember 2026, 20:00 (Video)</title>
+   <description>Teil 1: Huang im Senat räumt Chip-Schmuggel ein; Ukraine 33 Tote, Pistorius auf Russisch; EU-Visa für Russen; Sachsen-Anhalt: Grimm-Benne gegen Siegmund; Masern- und Klimaurteil; Strompreis-Rekord; Bitcoin; Israel, Gaza, USA, Welt. Teil 2: Rückblick auf 24 Stunden. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-03-2000</guid>
+   <pubDate>Thu, 03 Dec 2026 20:11:42 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-03-2000.mp4" length="21856291" type="video/mp4"/>
+   <itunes:duration>808</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-03-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Zwischenstand 3. Dezember 2026, 11:00 (Video)</title>
    <description>Kiew: Einkaufszentrum getroffen, Botschafter einbestellt; NSA und Tech-Firmen warnen zur Verschlüsselung; Israel: Bennetts Abgeordnete laufen über; stärkster El Niño; Epstein-Gesetz; Bundespolizeichef in Moskau; Deutschland, Europa, Welt, Kultur. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-03-1100</guid>
