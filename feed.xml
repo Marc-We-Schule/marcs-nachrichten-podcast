@@ -12,6 +12,32 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 4. Dezember 2026, 5:30</title>
+   <description>Israel: Eisenkot kurz vor Regierung; Nvidia: Huang entschuldigt sich, Trump will Ende der Ermittlungen; Ukraine: schnellere IRIS-T-Lieferung, Kreml droht Polen; Estland und die Ostsee; González zurück in Venezuela; AfD leitet Verfassungsschutz-Kontrolle; Deutschland, USA, Nahost, Welt, Kurioses. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:24 Israel: Eisenkot kurz vor neuer Regierung
+02:02 Nvidia: Entschuldigung und Trumps Rückendeckung
+02:40 Ukraine: Deutschland liefert schneller
+03:24 Estland droht mit Schließung der Ostsee
+03:54 Venezuela: González zurück aus dem Exil
+04:17 Sachsen-Anhalt: AfD leitet Verfassungsschutz-Kontrolle
+04:37 Rente, Energie, Unfall in Hamm
+05:10 USA: Demokraten stark, Begnadigungen, Reporter
+05:47 Nahost: Hormus, Beirut, Gaza
+06:16 Welt: Sudan, Westpapua, Haiti, Kanada
+06:48 Serbien, Argentinien, Frankreich
+07:19 Kurioses: Mondrad und Tiger Woods
+07:40 Ausblick auf heute</description>
+   <content:encoded><![CDATA[<p>Israel: Eisenkot kurz vor Regierung; Nvidia: Huang entschuldigt sich, Trump will Ende der Ermittlungen; Ukraine: schnellere IRIS-T-Lieferung, Kreml droht Polen; Estland und die Ostsee; González zurück in Venezuela; AfD leitet Verfassungsschutz-Kontrolle; Deutschland, USA, Nahost, Welt, Kurioses. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:24 Israel: Eisenkot kurz vor neuer Regierung<br>02:02 Nvidia: Entschuldigung und Trumps Rückendeckung<br>02:40 Ukraine: Deutschland liefert schneller<br>03:24 Estland droht mit Schließung der Ostsee<br>03:54 Venezuela: González zurück aus dem Exil<br>04:17 Sachsen-Anhalt: AfD leitet Verfassungsschutz-Kontrolle<br>04:37 Rente, Energie, Unfall in Hamm<br>05:10 USA: Demokraten stark, Begnadigungen, Reporter<br>05:47 Nahost: Hormus, Beirut, Gaza<br>06:16 Welt: Sudan, Westpapua, Haiti, Kanada<br>06:48 Serbien, Argentinien, Frankreich<br>07:19 Kurioses: Mondrad und Tiger Woods<br>07:40 Ausblick auf heute</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-04-0530</guid>
+   <pubDate>Fri, 04 Dec 2026 05:49:36 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-04-0530.m4a" length="4268980" type="audio/x-m4a"/>
+   <itunes:duration>495</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-04-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe 3. Dezember 2026, 20:00</title>
    <description>Teil 1: Huang im Senat räumt Chip-Schmuggel ein; Ukraine 33 Tote, Pistorius auf Russisch; EU-Visa für Russen; Sachsen-Anhalt: Grimm-Benne gegen Siegmund; Masern- und Klimaurteil; Strompreis-Rekord; Bitcoin; Israel, Gaza, USA, Welt. Teil 2: Rückblick auf 24 Stunden. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md
 
