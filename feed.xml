@@ -12,6 +12,30 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Zwischenstand 4. Dezember 2026, 11:00</title>
+   <description>Russland: fünf Tote im Atomforschungszentrum Sarow; Papua: mindestens 62 Tote; Trump rückt von Huang ab; Eisenkot optimistisch; CDU gegen Grimm-Benne; Grünen-Parteitag; Kfz-Steuer, Wohnungsbau, Ultranet, Hacker; Yoon-Strafe verkürzt; Europa und Welt. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:09 Russland: Tote im Atomforschungszentrum
+01:48 Indonesien: Zweiundsechzig Tote in Papua
+02:15 Nvidia: Trump rückt ab
+02:47 Israel: Eisenkot vorsichtig optimistisch
+03:11 Sachsen-Anhalt: CDU gegen Grimm-Benne
+03:36 Grüne: Parteitag im Streit
+03:56 Kfz-Steuer, Wohnungsbau, Stromleitung, Hacker
+04:35 Südkorea: Strafe für Yoon verkürzt
+04:55 Europa: Diplomatenstreit, Aufrüstung, Streik, Klimarat
+05:34 Welt: Venezuela, Philippinen, Argentinien, Turnlegende
+06:07 Ausblick auf den Rest des Tages</description>
+   <content:encoded><![CDATA[<p>Russland: fünf Tote im Atomforschungszentrum Sarow; Papua: mindestens 62 Tote; Trump rückt von Huang ab; Eisenkot optimistisch; CDU gegen Grimm-Benne; Grünen-Parteitag; Kfz-Steuer, Wohnungsbau, Ultranet, Hacker; Yoon-Strafe verkürzt; Europa und Welt. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:09 Russland: Tote im Atomforschungszentrum<br>01:48 Indonesien: Zweiundsechzig Tote in Papua<br>02:15 Nvidia: Trump rückt ab<br>02:47 Israel: Eisenkot vorsichtig optimistisch<br>03:11 Sachsen-Anhalt: CDU gegen Grimm-Benne<br>03:36 Grüne: Parteitag im Streit<br>03:56 Kfz-Steuer, Wohnungsbau, Stromleitung, Hacker<br>04:35 Südkorea: Strafe für Yoon verkürzt<br>04:55 Europa: Diplomatenstreit, Aufrüstung, Streik, Klimarat<br>05:34 Welt: Venezuela, Philippinen, Argentinien, Turnlegende<br>06:07 Ausblick auf den Rest des Tages</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-04-1100</guid>
+   <pubDate>Fri, 04 Dec 2026 11:04:18 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-04-1100.m4a" length="3477762" type="audio/x-m4a"/>
+   <itunes:duration>403</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-04-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 4. Dezember 2026, 5:30</title>
    <description>Israel: Eisenkot kurz vor Regierung; Nvidia: Huang entschuldigt sich, Trump will Ende der Ermittlungen; Ukraine: schnellere IRIS-T-Lieferung, Kreml droht Polen; Estland und die Ostsee; González zurück in Venezuela; AfD leitet Verfassungsschutz-Kontrolle; Deutschland, USA, Nahost, Welt, Kurioses. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md
 

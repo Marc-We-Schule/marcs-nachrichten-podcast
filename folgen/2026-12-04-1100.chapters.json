@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "1. Begrüßung und Überblick"
+  },
+  {
+   "startTime": 69.31,
+   "title": "2. Russland: Tote im Atomforschungszentrum"
+  },
+  {
+   "startTime": 108.86,
+   "title": "3. Indonesien: Zweiundsechzig Tote in Papua"
+  },
+  {
+   "startTime": 135.89,
+   "title": "4. Nvidia: Trump rückt ab"
+  },
+  {
+   "startTime": 167.3,
+   "title": "5. Israel: Eisenkot vorsichtig optimistisch"
+  },
+  {
+   "startTime": 191.9,
+   "title": "6. Sachsen-Anhalt: CDU gegen Grimm-Benne"
+  },
+  {
+   "startTime": 216.48,
+   "title": "7. Grüne: Parteitag im Streit"
+  },
+  {
+   "startTime": 236.16,
+   "title": "8. Kfz-Steuer, Wohnungsbau, Stromleitung, Hacker"
+  },
+  {
+   "startTime": 275.88,
+   "title": "9. Südkorea: Strafe für Yoon verkürzt"
+  },
+  {
+   "startTime": 295.22,
+   "title": "10. Europa: Diplomatenstreit, Aufrüstung, Streik, Klimarat"
+  },
+  {
+   "startTime": 334.15,
+   "title": "11. Welt: Venezuela, Philippinen, Argentinien, Turnlegende"
+  },
+  {
+   "startTime": 367.15,
+   "title": "12. Ausblick auf den Rest des Tages"
+  }
+ ]
+}
