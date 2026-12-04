@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Zwischenstand 4. Dezember 2026, 11:00 (Video)</title>
+   <description>Russland: fünf Tote im Atomforschungszentrum Sarow; Papua: mindestens 62 Tote; Trump rückt von Huang ab; Eisenkot optimistisch; CDU gegen Grimm-Benne; Grünen-Parteitag; Kfz-Steuer, Wohnungsbau, Ultranet, Hacker; Yoon-Strafe verkürzt; Europa und Welt. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-04-1100</guid>
+   <pubDate>Fri, 04 Dec 2026 11:04:18 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-04-1100.mp4" length="10946129" type="video/mp4"/>
+   <itunes:duration>409</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-04-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 4. Dezember 2026, 5:30 (Video)</title>
    <description>Israel: Eisenkot kurz vor Regierung; Nvidia: Huang entschuldigt sich, Trump will Ende der Ermittlungen; Ukraine: schnellere IRIS-T-Lieferung, Kreml droht Polen; Estland und die Ostsee; González zurück in Venezuela; AfD leitet Verfassungsschutz-Kontrolle; Deutschland, USA, Nahost, Welt, Kurioses. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-04-0530</guid>
