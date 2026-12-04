@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 4. Dezember 2026, 5:30 (Video)</title>
+   <description>Israel: Eisenkot kurz vor Regierung; Nvidia: Huang entschuldigt sich, Trump will Ende der Ermittlungen; Ukraine: schnellere IRIS-T-Lieferung, Kreml droht Polen; Estland und die Ostsee; González zurück in Venezuela; AfD leitet Verfassungsschutz-Kontrolle; Deutschland, USA, Nahost, Welt, Kurioses. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-04-0530</guid>
+   <pubDate>Fri, 04 Dec 2026 05:49:36 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-04-0530.mp4" length="13503751" type="video/mp4"/>
+   <itunes:duration>501</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-04-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe 3. Dezember 2026, 20:00 (Video)</title>
    <description>Teil 1: Huang im Senat räumt Chip-Schmuggel ein; Ukraine 33 Tote, Pistorius auf Russisch; EU-Visa für Russen; Sachsen-Anhalt: Grimm-Benne gegen Siegmund; Masern- und Klimaurteil; Strompreis-Rekord; Bitcoin; Israel, Gaza, USA, Welt. Teil 2: Rückblick auf 24 Stunden. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-03-2000</guid>
