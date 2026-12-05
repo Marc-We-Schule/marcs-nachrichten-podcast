@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Zwischenstand 5. Dezember 2026, 11:00 (Video)</title>
+   <description>Pakistan: Tote und Geiseln an Mine; Hormus: Iran spricht von Eigenbeschuss; Kiew am Trauertag; Grüne kippen Satzung; BSW verliert Spender; Rente; Gambia wählt; KI-Warnungen; Jemen, Korea, Stallone. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-05-1100</guid>
+   <pubDate>Sat, 05 Dec 2026 11:03:32 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-05-1100.mp4" length="7927809" type="video/mp4"/>
+   <itunes:duration>310</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-05-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 5. Dezember 2026, 5:30 (Video)</title>
    <description>Nvidia verschiebt Quartalsbericht; Fort-Hood-Hinrichtung heute; F-16 bei Hormus abgestürzt; Raketen auf Kiew; Ralph Siegel gestorben; Tunnelbrand in China; Geiseln in Pakistan; Deutschland, USA, Asien, Sport. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-05-0530</guid>
