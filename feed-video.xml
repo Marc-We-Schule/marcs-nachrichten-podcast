@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe 5. Dezember 2026, 20:00 (Video)</title>
+   <description>Teil 1: Pakistan, acht Tote an Mine; Grüne bestätigen Spitze, Basis setzt Vermögensteuer durch; Mercedes behält Werke; neuer CDU-Chef in Sachsen-Anhalt; Ukraine; OpenAI und Anthropic; Nahost; Nigeria, Gambia, Venezuela; DOSB. Teil 2: Rückblick. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-05-2000</guid>
+   <pubDate>Sat, 05 Dec 2026 20:06:26 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-05-2000.mp4" length="10975896" type="video/mp4"/>
+   <itunes:duration>421</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-05-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Zwischenstand 5. Dezember 2026, 11:00 (Video)</title>
    <description>Pakistan: Tote und Geiseln an Mine; Hormus: Iran spricht von Eigenbeschuss; Kiew am Trauertag; Grüne kippen Satzung; BSW verliert Spender; Rente; Gambia wählt; KI-Warnungen; Jemen, Korea, Stallone. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-05-1100</guid>
