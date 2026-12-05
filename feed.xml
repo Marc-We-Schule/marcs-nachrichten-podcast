@@ -12,6 +12,30 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 5. Dezember 2026, 5:30</title>
+   <description>Nvidia verschiebt Quartalsbericht; Fort-Hood-Hinrichtung heute; F-16 bei Hormus abgestürzt; Raketen auf Kiew; Ralph Siegel gestorben; Tunnelbrand in China; Geiseln in Pakistan; Deutschland, USA, Asien, Sport. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:14 Nvidia: Bericht verschoben, Führung versagt
+01:48 Fort Hood: Hinrichtung heute
+02:18 Hormus: Kampfjet abgestürzt
+02:53 Ukraine: Raketen auf Kiew, mehr Sold
+03:26 Ralph Siegel gestorben
+03:44 China, Pakistan, Tunesien
+04:08 Steuerreform, Energie, Kretschmann
+04:36 USA: Hacker, Begnadigung, Sprecher
+05:04 Japan: Hubschrauber, Weltraumwaffe
+05:23 Sport: Zwei klare Siege
+05:36 Ausblick auf heute</description>
+   <content:encoded><![CDATA[<p>Nvidia verschiebt Quartalsbericht; Fort-Hood-Hinrichtung heute; F-16 bei Hormus abgestürzt; Raketen auf Kiew; Ralph Siegel gestorben; Tunnelbrand in China; Geiseln in Pakistan; Deutschland, USA, Asien, Sport. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:14 Nvidia: Bericht verschoben, Führung versagt<br>01:48 Fort Hood: Hinrichtung heute<br>02:18 Hormus: Kampfjet abgestürzt<br>02:53 Ukraine: Raketen auf Kiew, mehr Sold<br>03:26 Ralph Siegel gestorben<br>03:44 China, Pakistan, Tunesien<br>04:08 Steuerreform, Energie, Kretschmann<br>04:36 USA: Hacker, Begnadigung, Sprecher<br>05:04 Japan: Hubschrauber, Weltraumwaffe<br>05:23 Sport: Zwei klare Siege<br>05:36 Ausblick auf heute</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-05-0530</guid>
+   <pubDate>Sat, 05 Dec 2026 05:48:39 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-05-0530.m4a" length="3093563" type="audio/x-m4a"/>
+   <itunes:duration>363</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-05-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe 4. Dezember 2026, 20:00</title>
    <description>Teil 1: US-Arbeitsmarkt schrumpft, Nvidia fällt; Sarow: Pulverladung explodiert; Eisenkot will Regierung nächste Woche; Schattenflotte; Kiew, Breuer, G20; Sachsen-Anhalt; Grüne; Bolton, Lagarde; Cannabis; Michael Caine gestorben. Teil 2: Rückblick. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md
 
