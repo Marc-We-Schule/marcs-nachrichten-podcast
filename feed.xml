@@ -12,6 +12,32 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 6. Dezember 2026, 5:30</title>
+   <description>Fort-Hood-Attentäter hingerichtet; Pakistan: Geiselnahme an Mine beendet; Israel: Eisenkots Frist endet heute; CIA-Chef zu Putin, Iran und Nvidia; Tanker und Huthi-Rakete; Sachsen-Anhalt vor der Wahl; Feuerpause in Saporischschja; Grüne, BSW, New York, Kurzmeldungen, Sport.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:18 Fort Hood: Attentäter hingerichtet
+02:20 Pakistan: Geiselnahme beendet
+03:07 Israel: Heute endet Eisenkots Frist
+03:51 CIA-Chef: Verhandlungen erst im Frühjahr
+04:32 Golfregion: Tanker brennen, Rakete auf Riad
+05:19 USA: Eineinhalb Billionen fürs Militär
+05:47 Sachsen-Anhalt: CDU warnt eigene Abgeordnete
+06:35 Ukraine: Feuerpause am Atomkraftwerk
+07:10 Grüne mit Generalsekretär, Wagenknecht bedauert
+07:42 New York: Protest nach Tod eines Kochs
+08:08 Kongo, Philippinen, Azoren, Gambia
+08:48 Kurzmeldungen und Sport
+09:29 Ausblick auf heute</description>
+   <content:encoded><![CDATA[<p>Fort-Hood-Attentäter hingerichtet; Pakistan: Geiselnahme an Mine beendet; Israel: Eisenkots Frist endet heute; CIA-Chef zu Putin, Iran und Nvidia; Tanker und Huthi-Rakete; Sachsen-Anhalt vor der Wahl; Feuerpause in Saporischschja; Grüne, BSW, New York, Kurzmeldungen, Sport.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:18 Fort Hood: Attentäter hingerichtet<br>02:20 Pakistan: Geiselnahme beendet<br>03:07 Israel: Heute endet Eisenkots Frist<br>03:51 CIA-Chef: Verhandlungen erst im Frühjahr<br>04:32 Golfregion: Tanker brennen, Rakete auf Riad<br>05:19 USA: Eineinhalb Billionen fürs Militär<br>05:47 Sachsen-Anhalt: CDU warnt eigene Abgeordnete<br>06:35 Ukraine: Feuerpause am Atomkraftwerk<br>07:10 Grüne mit Generalsekretär, Wagenknecht bedauert<br>07:42 New York: Protest nach Tod eines Kochs<br>08:08 Kongo, Philippinen, Azoren, Gambia<br>08:48 Kurzmeldungen und Sport<br>09:29 Ausblick auf heute</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-06-0530</guid>
+   <pubDate>Sun, 06 Dec 2026 05:52:53 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-06-0530.m4a" length="5257139" type="audio/x-m4a"/>
+   <itunes:duration>609</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-06-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe 5. Dezember 2026, 20:00</title>
    <description>Teil 1: Pakistan, acht Tote an Mine; Grüne bestätigen Spitze, Basis setzt Vermögensteuer durch; Mercedes behält Werke; neuer CDU-Chef in Sachsen-Anhalt; Ukraine; OpenAI und Anthropic; Nahost; Nigeria, Gambia, Venezuela; DOSB. Teil 2: Rückblick. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md
 
