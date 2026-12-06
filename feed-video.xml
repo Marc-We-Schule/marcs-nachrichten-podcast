@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe 6. Dezember 2026, 20:00 (Video)</title>
+   <description>Teil 1: Sachsen-Anhalt, CDU will eigenen Kandidaten; Eisenkot vor dem Ziel; Drohne trifft Turm in Riad; Selenskyj in London; Nigeria; Gambia; Le Pen und Feijóo; Steinmeier in Israel; weitere Meldungen; Sport. Teil 2: Rückblick auf 24 Stunden.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-06-2000</guid>
+   <pubDate>Sun, 06 Dec 2026 20:07:50 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-06-2000.mp4" length="16138133" type="video/mp4"/>
+   <itunes:duration>626</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-06-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Wochenrückblick 30. November bis 6. Dezember 2026 (Video)</title>
    <description>Die Woche: Angriffe auf die Ukraine, Eisenkot gegen Netanjahu, Iran-Krieg, Nvidia-Affäre, Verschlüsselung und Bitcoin, Sachsen-Anhalt vor der Wahl, Rente und Autowerke, Grüne und BSW, Europa, USA, Unglücke, Abschiede; was wichtig war und was nur laut, Korrekturen, Quellenbilanz, Ausblick.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-06-wochenrueckblick</guid>
