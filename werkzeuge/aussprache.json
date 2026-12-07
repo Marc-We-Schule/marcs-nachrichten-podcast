@@ -58,7 +58,7 @@
  "stimmen": {
   "en-US-BrianMultilingualNeural": {
    "basis": false,
-   "pruefung": "Rückwärtstest 02.12.2026: Brian vertont, mit faster-whisper (small) zurücktranskribiert, je Name 2-4 Schreibweisen, beste Übereinstimmung gewählt. Nicht angehört; Marc urteilt nach Hörprobe.",
+   "pruefung": "Rückwärtstest 02.12.2026: Brian vertont, mit faster-whisper (small) zurücktranskribiert, je Name 2-4 Schreibweisen, beste Übereinstimmung gewählt. Nicht angehört; Marc urteilt nach Hörprobe. 07.12.2026: Wagenknecht vorläufig als „Saara Vaagenknecht“ (deutsches W als V); Whisper unterscheidet die Varianten nicht, Hörprobe an Marc. 28 weitere deutsche Namen und Kürzel (Weidel, Söder, Klingbeil, Wadephul, Dobrindt, Pistorius, Lindner, Habeck, Baerbock, Reiche, Bas, Wüst, Schwesig, Woidke, Voigt, Kretschmer, Wegner, Merz, BSW, AfD, CDU, CSU, SPD, FDP, Bundestag, Bundesrat, Brandenburg, Sachsen-Anhalt) per Rückwärtstest unauffällig, nicht eingetragen.",
    "woerter": {
     "Xi Jinping": "Shi Jinping",
     "Xi": "Shi",
@@ -85,7 +85,10 @@
     "NSA": "En-Es-A",
     "Yoon Suk Yeol": "Jun Suk Jol",
     "Yoon": "Jun",
-    "CIA": "Ze-I-A"
+    "CIA": "Ze-I-A",
+    "Sahra Wagenknecht": "Saara Vaagenknecht",
+    "Wagenknecht": "Vaagenknecht",
+    "Wagenknechts": "Vaagenknechts"
    }
   }
  }
