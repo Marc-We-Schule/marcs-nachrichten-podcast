@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe 7. Dezember 2026, 20:00 (Video)</title>
+   <description>Teil 1: SPD und Grüne stützen Zieschang; Audi streicht Stellen; Rente; Israel; Ukraine; Jemen; Nvidia und Tesla; Urteile und Umfrage; Welt. Teil 2: Rückblick auf 24 Stunden.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-07-2000</guid>
+   <pubDate>Mon, 07 Dec 2026 20:06:32 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-07-2000.mp4" length="12909533" type="video/mp4"/>
+   <itunes:duration>501</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-07-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Zwischenstand 7. Dezember 2026, 11:00 (Video)</title>
    <description>Sachsen-Anhalt: Nein-Stimme im dritten Wahlgang; Israel: Abstimmung frühestens Donnerstag; BND hilft Ukraine bei Zielen; Amodei für KI-Pause mit China; Cyberangriffe; Gastanker; Steinmeier; Selenskyj; Welt.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-07-1100</guid>
