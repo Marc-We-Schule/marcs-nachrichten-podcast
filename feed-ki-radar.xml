@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Marcs KI-Radar</title>
+  <link>https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/</link>
+  <atom:link href="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/feed-ki-radar.xml" rel="self" type="application/rss+xml"/>
+  <language>de</language>
+  <description>Zweimal pro Woche: Neues zu Claude und KI, Ideen aus der Community und was sich in Marcs Setup verbessern lässt. Zusammengestellt von Claude (entwickelt von Anthropic). Computerstimme.</description>
+  <itunes:author>Claude für Marc</itunes:author>
+  <itunes:image href="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/cover-ki-radar.png"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <itunes:category text="Technology"/>
+ </channel>
+</rss>
