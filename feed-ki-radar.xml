@@ -11,5 +11,17 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Technology"/>
+  <item>
+   <title>Willkommen beim KI-Radar</title>
+   <description>Kurze Vorstellung: Was der KI-Radar ist und wann neue Folgen kommen (Sonntag und Mittwoch).
+
+Kapitel:
+00:00 Willkommen beim KI-Radar</description>
+   <guid isPermaLink="false">ki-radar-2026-12-08-willkommen</guid>
+   <pubDate>Tue, 08 Dec 2026 22:12:05 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-ki-radar/2026-12-08-willkommen.m4a" length="346497" type="audio/x-m4a"/>
+   <itunes:duration>38</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-ki-radar/2026-12-08-willkommen.chapters.json" type="application/json+chapters"/>
+  </item>
  </channel>
 </rss>
