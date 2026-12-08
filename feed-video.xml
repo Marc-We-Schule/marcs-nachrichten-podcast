@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Brennpunkt: Sachsen-Anhalt wählt den ersten AfD-Ministerpräsidenten (Video)</title>
+   <description>Ulrich Siegmund (AfD) ist im zweiten Wahlgang mit 44 von 83 Stimmen gewählt worden. Was passiert ist, wie es dazu kam, wer was sagt, die Zahlen, was wir nicht wissen und wie es weitergeht. Stand 8.12.2026, 13:40 Uhr. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-08-1340-brennpunkt</guid>
+   <pubDate>Tue, 08 Dec 2026 13:42:38 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-08-1340-brennpunkt.mp4" length="24298590" type="video/mp4"/>
+   <itunes:duration>922</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-08-1340-brennpunkt.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Zwischenstand 8. Dezember 2026, 11:00 (Video)</title>
    <description>Sachsen-Anhalt: Siegmund scheitert im ersten Wahlgang um eine Stimme; Katar beschuldigt Iran; Pentagon-Plan; Cyberangriffe; Pakistan; KI; Welt.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-08-1100</guid>
