@@ -12,6 +12,27 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Zwischenstand 8. Dezember 2026, 11:00</title>
+   <description>Sachsen-Anhalt: Siegmund scheitert im ersten Wahlgang um eine Stimme; Katar beschuldigt Iran; Pentagon-Plan; Cyberangriffe; Pakistan; KI; Welt.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+00:47 Sachsen-Anhalt: Siegmund fehlt eine Stimme
+01:46 Katar beschuldigt Iran
+02:04 USA: Pentagon plant für den Stillstand
+02:24 Cyberangriffe: Außenministerium und Woolworths
+02:45 Pakistan bombardiert Afghanistan
+02:58 KI: China, Klage, Cloud
+03:31 Somalia, Kenia, Indonesien, Ecuador
+04:21 Ausblick auf den Rest des Tages</description>
+   <content:encoded><![CDATA[<p>Sachsen-Anhalt: Siegmund scheitert im ersten Wahlgang um eine Stimme; Katar beschuldigt Iran; Pentagon-Plan; Cyberangriffe; Pakistan; KI; Welt.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>00:47 Sachsen-Anhalt: Siegmund fehlt eine Stimme<br>01:46 Katar beschuldigt Iran<br>02:04 USA: Pentagon plant für den Stillstand<br>02:24 Cyberangriffe: Außenministerium und Woolworths<br>02:45 Pakistan bombardiert Afghanistan<br>02:58 KI: China, Klage, Cloud<br>03:31 Somalia, Kenia, Indonesien, Ecuador<br>04:21 Ausblick auf den Rest des Tages</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-08-1100</guid>
+   <pubDate>Tue, 08 Dec 2026 11:03:37 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-08-1100.m4a" length="2524203" type="audio/x-m4a"/>
+   <itunes:duration>296</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-08-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 8. Dezember 2026, 5:30</title>
    <description>Sachsen-Anhalt wählt heute; Trump droht mit Truppenabzug; Rente verschoben; Cyberangriffe; Nvidia; britisches Social-Media-Verbot; Welt; Wirtschaft und Wissenschaft.
 
