@@ -12,6 +12,28 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 8. Dezember 2026, 5:30</title>
+   <description>Sachsen-Anhalt wählt heute; Trump droht mit Truppenabzug; Rente verschoben; Cyberangriffe; Nvidia; britisches Social-Media-Verbot; Welt; Wirtschaft und Wissenschaft.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+00:55 Sachsen-Anhalt: Der Wahltag
+01:52 USA: Trump droht mit Truppenabzug
+02:36 Rente: Reform kommt erst 2027
+02:53 Cyberangriffe: Münchener Rück und Nestlé
+03:17 Nvidia: Klage und Abschrift
+03:44 Großbritannien: Social-Media-Verbot
+03:58 Somalia, Iran, Jordanien, Australien
+04:41 Wirtschaft und Wissenschaft
+05:11 Ausblick auf heute</description>
+   <content:encoded><![CDATA[<p>Sachsen-Anhalt wählt heute; Trump droht mit Truppenabzug; Rente verschoben; Cyberangriffe; Nvidia; britisches Social-Media-Verbot; Welt; Wirtschaft und Wissenschaft.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>00:55 Sachsen-Anhalt: Der Wahltag<br>01:52 USA: Trump droht mit Truppenabzug<br>02:36 Rente: Reform kommt erst 2027<br>02:53 Cyberangriffe: Münchener Rück und Nestlé<br>03:17 Nvidia: Klage und Abschrift<br>03:44 Großbritannien: Social-Media-Verbot<br>03:58 Somalia, Iran, Jordanien, Australien<br>04:41 Wirtschaft und Wissenschaft<br>05:11 Ausblick auf heute</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-08-0530</guid>
+   <pubDate>Tue, 08 Dec 2026 05:48:50 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-08-0530.m4a" length="2973054" type="audio/x-m4a"/>
+   <itunes:duration>348</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-08-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe 7. Dezember 2026, 20:00</title>
    <description>Teil 1: SPD und Grüne stützen Zieschang; Audi streicht Stellen; Rente; Israel; Ukraine; Jemen; Nvidia und Tesla; Urteile und Umfrage; Welt. Teil 2: Rückblick auf 24 Stunden.
 
