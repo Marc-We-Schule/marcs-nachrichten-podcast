@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 08.12.2026, 20:00 (Video)</title>
+   <description>Abendausgabe: Sachsen-Anhalt hat eine AfD-Regierung, Reaktionen aus dem In- und Ausland, Israel, US-Haushaltsstreit, Nvidia, Iran, Frankreich, Ukraine, Bundesverfassungsgericht, Firmenpleiten, KI, Nigeria; Rückblick auf 24 Stunden. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-08-2000</guid>
+   <pubDate>Tue, 08 Dec 2026 20:10:50 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-08-2000.mp4" length="25736360" type="video/mp4"/>
+   <itunes:duration>996</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-08-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Brennpunkt: Sachsen-Anhalt wählt den ersten AfD-Ministerpräsidenten (Video)</title>
    <description>Ulrich Siegmund (AfD) ist im zweiten Wahlgang mit 44 von 83 Stimmen gewählt worden. Was passiert ist, wie es dazu kam, wer was sagt, die Zahlen, was wir nicht wissen und wie es weitergeht. Stand 8.12.2026, 13:40 Uhr. KI-Stimme.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-08-1340-brennpunkt</guid>
