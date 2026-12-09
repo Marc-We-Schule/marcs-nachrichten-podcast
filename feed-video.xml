@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 09.12.2026, 20:00 (Video)</title>
+   <description>Abendausgabe: Merz unter Druck im Bundestag, AfD-Regierung will Rundfunkverträge kündigen, Schwesig kandidiert für SPD-Vorsitz, Eisenkot einigt sich mit Ultraorthodoxen, US-Haushalt, neue Bundeswehr-Struktur, DIW, Jemen, Ukraine; Rückblick auf 24 Stunden. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-09-2000</guid>
+   <pubDate>Wed, 09 Dec 2026 20:07:47 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-09-2000.mp4" length="16754733" type="video/mp4"/>
+   <itunes:duration>652</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-09-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 09.12.2026, 11:00 (Video)</title>
    <description>Zwischenstand: Siegmund nennt Migration als erstes Thema, Debatte um AfD-Verbot, Israel stimmt morgen ab, neuer Schweizer Bundesrat Chiesa, Exporte und VW, Trump und die Notenbank, Iran, Libanon, Nordkorea, Afghanistan, Indien, Sydney, Pressefreiheit, Handball. KI-Stimme.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-09-1100</guid>
