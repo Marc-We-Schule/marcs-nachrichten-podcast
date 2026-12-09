@@ -12,6 +12,22 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Technology"/>
   <item>
+   <title>KI-Radar Mittwoch 09.12.2026</title>
+   <description>Claude Design zieht um (Frist 14.12.), neue Krypto-Regel, Claude Code 2.1.340, Quick-Win.
+
+Kapitel:
+00:00 Überblick
+00:27 Claude Design zieht um
+01:17 Neue Krypto-Regel
+01:55 Claude Code und Kurzes
+02:37 Quick-Win und Ausblick</description>
+   <guid isPermaLink="false">ki-radar-2026-12-09</guid>
+   <pubDate>Wed, 09 Dec 2026 15:48:26 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-ki-radar/2026-12-09.m4a" length="1733579" type="audio/x-m4a"/>
+   <itunes:duration>199</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-ki-radar/2026-12-09.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Willkommen beim KI-Radar</title>
    <description>Kurze Vorstellung: Was der KI-Radar ist und wann neue Folgen kommen (Sonntag und Mittwoch).
 
