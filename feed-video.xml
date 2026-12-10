@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 10.12.2026, 20:00 (Video)</title>
+   <description>Abendausgabe: Israel stimmt über Eisenkot ab, erste MPK mit Siegmund, Haushaltssperre und Rundfunk in Sachsen-Anhalt, Time-Person des Jahres Amodei (Anthropic), Nobelpreise, US-Inflation und Zölle, Ökostrom und Baurecht, Wirecard, Putin, Libanon; Rückblick auf 24 Stunden. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-10-2000</guid>
+   <pubDate>Thu, 10 Dec 2026 20:11:04 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-10-2000.mp4" length="23885988" type="video/mp4"/>
+   <itunes:duration>921</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-10-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 10.12.2026, 11:00 (Video)</title>
    <description>Zwischenstand: Eisenkots Kabinett, Siegmund bei der Ministerpräsidentenkonferenz, Mohring, Inflation 2,6 Prozent, Trump gegen die Notenbank, Passdaten-Lücke, Organspende, EU-Truppenverlegung, Kaliningrad, Nigeria, Nordkorea, China. KI-Stimme.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-10-1100</guid>
