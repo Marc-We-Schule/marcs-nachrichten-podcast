@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 11.12.2026, 20:00 (Video)</title>
+   <description>Abendausgabe: Klingbeil gibt SPD-Vorsitz ab, Autobombe in Kiew, Feuerpausen-Zusage Putins, EU-Sanktionen, Pflegereform und Spritpreisdeckel beschlossen, Merz lädt Eisenkot ein, Köln, Passdaten-Leck, US-Haushalt; Rückblick auf 24 Stunden. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-11-2000</guid>
+   <pubDate>Fri, 11 Dec 2026 20:06:39 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-11-2000.mp4" length="17879966" type="video/mp4"/>
+   <itunes:duration>711</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-11-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 11.12.2026, 11:00 (Video)</title>
    <description>Zwischenstand: CDU für Mohring-Ausschluss, Siegmund spottet über MPK, Hubig zu AfD-Verbot, Pflegereform, Kurssturz und gestopptes Rechenzentrum für Anthropic, Netanjahu ruft zu Protest, Explosion in Kiew, Wort des Jahres, Zyklon auf den Malediven. KI-Stimme.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-11-1100</guid>
