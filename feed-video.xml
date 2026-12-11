@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 11.12.2026, 11:00 (Video)</title>
+   <description>Zwischenstand: CDU für Mohring-Ausschluss, Siegmund spottet über MPK, Hubig zu AfD-Verbot, Pflegereform, Kurssturz und gestopptes Rechenzentrum für Anthropic, Netanjahu ruft zu Protest, Explosion in Kiew, Wort des Jahres, Zyklon auf den Malediven. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-11-1100</guid>
+   <pubDate>Fri, 11 Dec 2026 11:04:38 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-11-1100.mp4" length="12767277" type="video/mp4"/>
+   <itunes:duration>501</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-11-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 11.12.2026, 5:30 (Video)</title>
    <description>Morgenausgabe: Eisenkot löst Netanjahu ab, von der Leyen ohne dritte Amtszeit, US-Haus gegen Iran-Krieg und Haushaltsfrist, Anthropic sieht höhere KI-Risiken, Nvidia und Wall Street, SPD-Vorsitz, Ukraine, Fluglärm und Pflege, Rushdie, Don McLean, Sport. KI-Stimme.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-11-0530</guid>
