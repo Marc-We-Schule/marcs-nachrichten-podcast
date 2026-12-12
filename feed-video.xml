@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 12.12.2026, 20:00 (Video)</title>
+   <description>Abendausgabe: Elf Tote nach Explosionen in Serbien, 130.000 bei Demos gegen die AfD, Schwesig nominiert, belgische Regierung zurückgetreten, Trump drängt Selenskyj nach Moskau, Prosor nach Washington, Puigdemont; Rückblick auf 24 Stunden. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-12-2000</guid>
+   <pubDate>Sat, 12 Dec 2026 20:05:44 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-12-2000.mp4" length="11048743" type="video/mp4"/>
+   <itunes:duration>441</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-12-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 12.12.2026, 11:00 (Video)</title>
    <description>Zwischenstand: Explosion in Sprengstofffabrik bei Belgrad, Demonstrationen gegen AfD-Regierung, SPD-Führung, Trumps Atomdeal mit Saudi-Arabien, Puigdemont zurück, Emissionshandel, Ukraine. KI-Stimme.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-12-1100</guid>
