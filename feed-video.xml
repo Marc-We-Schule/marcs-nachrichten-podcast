@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 12.12.2026, 11:00 (Video)</title>
+   <description>Zwischenstand: Explosion in Sprengstofffabrik bei Belgrad, Demonstrationen gegen AfD-Regierung, SPD-Führung, Trumps Atomdeal mit Saudi-Arabien, Puigdemont zurück, Emissionshandel, Ukraine. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-12-1100</guid>
+   <pubDate>Sat, 12 Dec 2026 11:03:03 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-12-1100.mp4" length="8688757" type="video/mp4"/>
+   <itunes:duration>350</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-12-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 12.12.2026, 5:30 (Video)</title>
    <description>Morgenausgabe: Feuerpausen und großer Gefangenenaustausch in der Ukraine, US-Stillstand abgewendet, Angriff auf Moschee in Milwaukee, AfD-Regierung will Verfassungsschutz-Akten, Datenklau bei Fluggesellschaften, Lieberman gegen Siedlergewalt, älteste Frau der Welt gestorben, Joshua schlägt Fury. KI-Stimme.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-12-0530</guid>
