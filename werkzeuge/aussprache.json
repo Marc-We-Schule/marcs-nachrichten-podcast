@@ -58,7 +58,7 @@
  "stimmen": {
   "en-US-BrianMultilingualNeural": {
    "basis": false,
-   "pruefung": "Rückwärtstest 02.12.2026: Brian vertont, mit faster-whisper (small) zurücktranskribiert, je Name 2-4 Schreibweisen, beste Übereinstimmung gewählt. Nicht angehört; Marc urteilt nach Hörprobe. 07.12.2026: Wagenknecht vorläufig als „Saara Vaagenknecht“ (deutsches W als V); Whisper unterscheidet die Varianten nicht, Hörprobe an Marc. 28 weitere deutsche Namen und Kürzel (Weidel, Söder, Klingbeil, Wadephul, Dobrindt, Pistorius, Lindner, Habeck, Baerbock, Reiche, Bas, Wüst, Schwesig, Woidke, Voigt, Kretschmer, Wegner, Merz, BSW, AfD, CDU, CSU, SPD, FDP, Bundestag, Bundesrat, Brandenburg, Sachsen-Anhalt) per Rückwärtstest unauffällig, nicht eingetragen. 07.12.2026: „Am“ am Satzanfang nach einem vorigen Satz wurde wie „A.M.“ gesprochen (Satzlänge wie bei „A.M.“); „Amm“ ist so lang wie kleines „am“, daher Am→Amm. Kurze Wörter (Im, In, Ab, An, Es, Er, Das, Die, Mit, Bis, Um, Uhr, PM, Dr., Prof., z. B., ca., usw., bzw.) im Rückwärtstest unauffällig. 10.12.2026: Amodei→Amodäi (Brian sprach „Amodai“). Hegemann, Deisseroth, Nestlé, Pkw-Maut, KI, Hisbollah, Barkat, Schnieder, Kurth, Pillay, Salam, Frederiksen, Carney, Kimmich im Rückwärtstest unauffällig. 11.12.2026: Pyschnyj→Püschni (Brian buchstabierte). Himes, Krueger, Bovenschulte, Rushdie, McLean, Asllani, Panathinaikos, Sindarov, Gukesh, Charnvirakul, Taganrog, Makariw unauffällig.",
+   "pruefung": "Rückwärtstest 02.12.2026: Brian vertont, mit faster-whisper (small) zurücktranskribiert, je Name 2-4 Schreibweisen, beste Übereinstimmung gewählt. Nicht angehört; Marc urteilt nach Hörprobe. 07.12.2026: Wagenknecht vorläufig als „Saara Vaagenknecht“ (deutsches W als V); Whisper unterscheidet die Varianten nicht, Hörprobe an Marc. 28 weitere deutsche Namen und Kürzel (Weidel, Söder, Klingbeil, Wadephul, Dobrindt, Pistorius, Lindner, Habeck, Baerbock, Reiche, Bas, Wüst, Schwesig, Woidke, Voigt, Kretschmer, Wegner, Merz, BSW, AfD, CDU, CSU, SPD, FDP, Bundestag, Bundesrat, Brandenburg, Sachsen-Anhalt) per Rückwärtstest unauffällig, nicht eingetragen. 07.12.2026: „Am“ am Satzanfang nach einem vorigen Satz wurde wie „A.M.“ gesprochen (Satzlänge wie bei „A.M.“); „Amm“ ist so lang wie kleines „am“, daher Am→Amm. Kurze Wörter (Im, In, Ab, An, Es, Er, Das, Die, Mit, Bis, Um, Uhr, PM, Dr., Prof., z. B., ca., usw., bzw.) im Rückwärtstest unauffällig. 10.12.2026: Amodei→Amodäi (Brian sprach „Amodai“). Hegemann, Deisseroth, Nestlé, Pkw-Maut, KI, Hisbollah, Barkat, Schnieder, Kurth, Pillay, Salam, Frederiksen, Carney, Kimmich im Rückwärtstest unauffällig. 11.12.2026: Pyschnyj→Püschni (Brian buchstabierte). Himes, Krueger, Bovenschulte, Rushdie, McLean, Asllani, Panathinaikos, Sindarov, Gukesh, Charnvirakul, Taganrog, Makariw unauffällig. 12.12.2026 (Wunsch von Marc über den Masterchat): „Die“ am Satzanfang kippte bei Brian in etwa 8 % der Fälle zu „dai“ (englisches Wort). Formant-Messung (F1/F2) über 35 Folgen: 20 von 262 großgeschriebenen „Die“ gekippt, 0 von 1.061 kleinen „die“. Gegentest mit 19 betroffenen Kapiteln: „Die“ 10 gekippt, „Dieh“ 0, „Dii“ 0; „Dieh“ trifft die Formanten des normalen „Die“ am besten (F1 251/F2 2456 Hz gegen 255/2455), daher Die→Dieh (nur großgeschrieben, nur ganzes Wort; kleines „die“ bleibt).",
    "woerter": {
     "Xi Jinping": "Shi Jinping",
     "Xi": "Shi",
@@ -92,7 +92,8 @@
     "Am": "Amm",
     "Rzeszów": "Scheschuf",
     "Amodei": "Amodäi",
-    "Pyschnyj": "Püschni"
+    "Pyschnyj": "Püschni",
+    "Die": "Dieh"
    }
   }
  }
