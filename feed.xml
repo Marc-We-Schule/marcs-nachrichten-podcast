@@ -12,6 +12,30 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 12.12.2026, 20:00</title>
+   <description>Abendausgabe: Elf Tote nach Explosionen in Serbien, 130.000 bei Demos gegen die AfD, Schwesig nominiert, belgische Regierung zurückgetreten, Trump drängt Selenskyj nach Moskau, Prosor nach Washington, Puigdemont; Rückblick auf 24 Stunden. KI-Stimme.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:17 Serbien: Elf Tote nach Explosionen
+02:00 Demonstrationen gegen die AfD
+02:50 SPD: Schwesig nominiert
+03:16 Belgien: Regierung zurückgetreten
+03:49 Ukraine: Trump drängt auf Moskau-Reise
+04:32 Israel: Prosor wird Botschafter in Washington
+04:55 Spanien: Jubel für Puigdemont
+05:15 Kurz gemeldet
+05:50 Rückblick: USA, Milwaukee, Saudi-Arabien
+06:20 Rückblick in Kürze
+06:50 Ausblick</description>
+   <content:encoded><![CDATA[<p>Abendausgabe: Elf Tote nach Explosionen in Serbien, 130.000 bei Demos gegen die AfD, Schwesig nominiert, belgische Regierung zurückgetreten, Trump drängt Selenskyj nach Moskau, Prosor nach Washington, Puigdemont; Rückblick auf 24 Stunden. KI-Stimme.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:17 Serbien: Elf Tote nach Explosionen<br>02:00 Demonstrationen gegen die AfD<br>02:50 SPD: Schwesig nominiert<br>03:16 Belgien: Regierung zurückgetreten<br>03:49 Ukraine: Trump drängt auf Moskau-Reise<br>04:32 Israel: Prosor wird Botschafter in Washington<br>04:55 Spanien: Jubel für Puigdemont<br>05:15 Kurz gemeldet<br>05:50 Rückblick: USA, Milwaukee, Saudi-Arabien<br>06:20 Rückblick in Kürze<br>06:50 Ausblick</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-12-2000</guid>
+   <pubDate>Sat, 12 Dec 2026 20:05:44 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-12-2000.m4a" length="3734902" type="audio/x-m4a"/>
+   <itunes:duration>435</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-12-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 12.12.2026, 11:00</title>
    <description>Zwischenstand: Explosion in Sprengstofffabrik bei Belgrad, Demonstrationen gegen AfD-Regierung, SPD-Führung, Trumps Atomdeal mit Saudi-Arabien, Puigdemont zurück, Emissionshandel, Ukraine. KI-Stimme.
 
