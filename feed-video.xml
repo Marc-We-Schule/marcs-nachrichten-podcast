@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Wochenrückblick 13.12.2026 (Video)</title>
+   <description>Wochenrückblick 7. bis 13. Dezember: erste AfD-Regierung in Sachsen-Anhalt und die Folgen, SPD-Führungswechsel, Machtwechsel in Israel, Feuerpausen-Angebot für die Ukraine, US-Haushalt und Zinsen, Explosionen in Serbien, KI, Organspende und Pflege. Dazu: wichtig oder laut, Korrekturen, Quellenbilanz, Ausblick. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-13-wochenrueckblick</guid>
+   <pubDate>Sun, 13 Dec 2026 16:17:09 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-13-wochenrueckblick.mp4" length="30499329" type="video/mp4"/>
+   <itunes:duration>1180</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-13-wochenrueckblick.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 13.12.2026, 11:00 (Video)</title>
    <description>Zwischenstand: Flixbus-Unglück auf der A24, tödliche Schüsse in Berlin-Charlottenburg, Siegmund will Konferenz Mitteldeutschland, Sarmat-Rakete und Stromausfälle in der Ukraine, Opfer in Serbien, Stichwahlen und Golfplatz in den USA. KI-Stimme.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-13-1100</guid>
