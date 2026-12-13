@@ -12,6 +12,27 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 13.12.2026, 5:30</title>
+   <description>Morgenausgabe: Zusammenstöße in Tel Aviv, Staatstrauer in Serbien, Burkhard Jung für die SPD-Spitze?, Trump unterschreibt Haushalt, Putin nur virtuell beim G20, Freihandel Kanada-Indien, Ortega im Krankenhaus. KI-Stimme.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+00:54 Israel: Zusammenstöße in Tel Aviv
+01:26 Serbien: Staatstrauer nach den Explosionen
+02:09 SPD: Burkhard Jung als Co-Chef?
+02:42 USA: Haushalt unterschrieben, Streit um den G20-Gipfel
+03:16 Kanada und Indien: Freihandelsabkommen
+03:39 Nicaragua: Ortega im Krankenhaus
+03:56 Kurz gemeldet
+04:29 Ausblick auf den Tag</description>
+   <content:encoded><![CDATA[<p>Morgenausgabe: Zusammenstöße in Tel Aviv, Staatstrauer in Serbien, Burkhard Jung für die SPD-Spitze?, Trump unterschreibt Haushalt, Putin nur virtuell beim G20, Freihandel Kanada-Indien, Ortega im Krankenhaus. KI-Stimme.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>00:54 Israel: Zusammenstöße in Tel Aviv<br>01:26 Serbien: Staatstrauer nach den Explosionen<br>02:09 SPD: Burkhard Jung als Co-Chef?<br>02:42 USA: Haushalt unterschrieben, Streit um den G20-Gipfel<br>03:16 Kanada und Indien: Freihandelsabkommen<br>03:39 Nicaragua: Ortega im Krankenhaus<br>03:56 Kurz gemeldet<br>04:29 Ausblick auf den Tag</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-13-0530</guid>
+   <pubDate>Sun, 13 Dec 2026 05:38:04 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-13-0530.m4a" length="2483573" type="audio/x-m4a"/>
+   <itunes:duration>289</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-13-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 12.12.2026, 20:00</title>
    <description>Abendausgabe: Elf Tote nach Explosionen in Serbien, 130.000 bei Demos gegen die AfD, Schwesig nominiert, belgische Regierung zurückgetreten, Trump drängt Selenskyj nach Moskau, Prosor nach Washington, Puigdemont; Rückblick auf 24 Stunden. KI-Stimme.
 
