@@ -1,0 +1,45 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "1. Begrüßung und Überblick"
+  },
+  {
+   "startTime": 64.78,
+   "title": "2. A24: Flixbus verunglückt"
+  },
+  {
+   "startTime": 105.26,
+   "title": "3. Berlin: Tödliche Schüsse in Charlottenburg"
+  },
+  {
+   "startTime": 129.34,
+   "title": "4. Ostdeutschland: Siegmund will eine Konferenz Mitteldeutschland"
+  },
+  {
+   "startTime": 166.49,
+   "title": "5. Russland und Ukraine: Sarmat-Rakete und Stromausfälle"
+  },
+  {
+   "startTime": 215.62,
+   "title": "6. Serbien: Mehr über die Opfer"
+  },
+  {
+   "startTime": 256.92,
+   "title": "7. USA: Stichwahlen und Golfplatz"
+  },
+  {
+   "startTime": 291.17,
+   "title": "8. Kurz gemeldet"
+  },
+  {
+   "startTime": 336.19,
+   "title": "9. Sport und Himmel"
+  },
+  {
+   "startTime": 364.92,
+   "title": "10. Ausblick auf den Tag"
+  }
+ ]
+}

@@ -12,6 +12,28 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 13.12.2026, 11:00</title>
+   <description>Zwischenstand: Flixbus-Unglück auf der A24, tödliche Schüsse in Berlin-Charlottenburg, Siegmund will Konferenz Mitteldeutschland, Sarmat-Rakete und Stromausfälle in der Ukraine, Opfer in Serbien, Stichwahlen und Golfplatz in den USA. KI-Stimme.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:04 A24: Flixbus verunglückt
+01:45 Berlin: Tödliche Schüsse in Charlottenburg
+02:09 Ostdeutschland: Siegmund will eine Konferenz Mitteldeutschland
+02:46 Russland und Ukraine: Sarmat-Rakete und Stromausfälle
+03:35 Serbien: Mehr über die Opfer
+04:16 USA: Stichwahlen und Golfplatz
+04:51 Kurz gemeldet
+05:36 Sport und Himmel
+06:04 Ausblick auf den Tag</description>
+   <content:encoded><![CDATA[<p>Zwischenstand: Flixbus-Unglück auf der A24, tödliche Schüsse in Berlin-Charlottenburg, Siegmund will Konferenz Mitteldeutschland, Sarmat-Rakete und Stromausfälle in der Ukraine, Opfer in Serbien, Stichwahlen und Golfplatz in den USA. KI-Stimme.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:04 A24: Flixbus verunglückt<br>01:45 Berlin: Tödliche Schüsse in Charlottenburg<br>02:09 Ostdeutschland: Siegmund will eine Konferenz Mitteldeutschland<br>02:46 Russland und Ukraine: Sarmat-Rakete und Stromausfälle<br>03:35 Serbien: Mehr über die Opfer<br>04:16 USA: Stichwahlen und Golfplatz<br>04:51 Kurz gemeldet<br>05:36 Sport und Himmel<br>06:04 Ausblick auf den Tag</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-13-1100</guid>
+   <pubDate>Sun, 13 Dec 2026 11:07:56 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-13-1100.m4a" length="3400564" type="audio/x-m4a"/>
+   <itunes:duration>393</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-13-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 13.12.2026, 5:30</title>
    <description>Morgenausgabe: Zusammenstöße in Tel Aviv, Staatstrauer in Serbien, Burkhard Jung für die SPD-Spitze?, Trump unterschreibt Haushalt, Putin nur virtuell beim G20, Freihandel Kanada-Indien, Ortega im Krankenhaus. KI-Stimme.
 
