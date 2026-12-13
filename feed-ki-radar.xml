@@ -12,6 +12,24 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Technology"/>
   <item>
+   <title>KI-Radar 13.12.2026</title>
+   <description>Claude Duet (nicht in der EU), Cloud-Sitzungen mit eigenem Rechner, Connectors per Terminal, REVIEW.md, 4 Setup-Vorschläge.
+
+Kapitel:
+00:00 Überblick
+00:36 Claude Duet
+01:25 Claude Code und Connectors
+02:29 Artifacts und Code Review
+03:19 Kurzmeldungen
+04:17 Setup-Check
+05:03 Deine Idee und Ausblick</description>
+   <guid isPermaLink="false">ki-radar-2026-12-13</guid>
+   <pubDate>Sun, 13 Dec 2026 09:50:16 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-ki-radar/2026-12-13.m4a" length="2954259" type="audio/x-m4a"/>
+   <itunes:duration>339</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-ki-radar/2026-12-13.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>KI-Radar Mittwoch 09.12.2026</title>
    <description>Claude Design zieht um (Frist 14.12.), neue Krypto-Regel, Claude Code 2.1.340, Quick-Win.
 

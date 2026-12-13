@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-13",
+  "titel": "KI-Radar 13.12.2026",
+  "beschreibung": "Claude Duet (nicht in der EU), Cloud-Sitzungen mit eigenem Rechner, Connectors per Terminal, REVIEW.md, 4 Setup-Vorschläge.",
+  "dauer": 339,
+  "groesse": 2954259,
+  "datum": "2026-12-13T09:50:16+01:00"
+ },
+ {
   "id": "2026-12-09",
   "titel": "KI-Radar Mittwoch 09.12.2026",
   "beschreibung": "Claude Design zieht um (Frist 14.12.), neue Krypto-Regel, Claude Code 2.1.340, Quick-Win.",
