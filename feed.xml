@@ -12,6 +12,27 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 14.12.2026, 5:30</title>
+   <description>Morgenausgabe: Erdbeben in China, G20-Gipfel in Miami mit Putin per Video, Eisenkot bei Trump, Iran und Kuwait, Ermittlungen nach Busunglück, SPD-Arbeitnehmer für Heil, Bondi-Gedenken. KI-Stimme.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:07 China: Tote bei Erdbeben in Gansu
+01:46 G20: Gipfel in Trumps Golfressort
+03:00 Israel: Eisenkot bei Trump, Botschafter für Spanien
+03:46 Golf: Angriff in Kuwait, Streit um Minen
+04:35 A24: Ermittlungen gegen den Busfahrer
+05:10 SPD: Arbeitnehmerflügel für Heil
+05:44 Kurz gemeldet
+07:13 Ausblick auf den Tag</description>
+   <content:encoded><![CDATA[<p>Morgenausgabe: Erdbeben in China, G20-Gipfel in Miami mit Putin per Video, Eisenkot bei Trump, Iran und Kuwait, Ermittlungen nach Busunglück, SPD-Arbeitnehmer für Heil, Bondi-Gedenken. KI-Stimme.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:07 China: Tote bei Erdbeben in Gansu<br>01:46 G20: Gipfel in Trumps Golfressort<br>03:00 Israel: Eisenkot bei Trump, Botschafter für Spanien<br>03:46 Golf: Angriff in Kuwait, Streit um Minen<br>04:35 A24: Ermittlungen gegen den Busfahrer<br>05:10 SPD: Arbeitnehmerflügel für Heil<br>05:44 Kurz gemeldet<br>07:13 Ausblick auf den Tag</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-14-0530</guid>
+   <pubDate>Mon, 14 Dec 2026 05:39:01 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-14-0530.m4a" length="4101757" type="audio/x-m4a"/>
+   <itunes:duration>472</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-14-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 13.12.2026, 20:00</title>
    <description>Abendausgabe: Zweiter Toter beim Busunglück auf der A24, 14 Tote in Serbien, Israel plant Untersuchung zum 7. Oktober, Tanker auf Minen in Hormus, Selenskyj gegen Russland beim G20, AfD-Streit, Mélenchon, neue Kardinäle. Dazu Rückblick auf 24 Stunden. KI-Stimme.
 
