@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-14-2000",
+  "titel": "Nachrichten 14.12.2026, 20:00",
+  "beschreibung": "Abendausgabe: Putin beim G20 per Video, Feuerpausen bestätigt, EU-Sanktionen und Schröder, BSW stützt AfD-Antrag, Eisenkot, Kolumbien, neue Euro-Scheine, Musterungszentrum, Mietrecht. Dazu Rückblick auf 24 Stunden. KI-Stimme.",
+  "dauer": 602,
+  "groesse": 15181399,
+  "datum": "2026-12-14T20:06:21+01:00"
+ },
+ {
   "id": "2026-12-14-1100",
   "titel": "Nachrichten 14.12.2026, 11:00",
   "beschreibung": "Zwischenstand: 61 Tote nach Erdbeben in China, Israel beschließt Untersuchung zum 7. Oktober, EU-Sanktionspaket mit Sportverbot, Burnham wirft Russland Cyberangriff vor, Kuwait, Meta- und Microsoft-Störungen, Heil, Ifo, Mietrecht. KI-Stimme.",
@@ -350,13 +358,5 @@
   "dauer": 355,
   "groesse": 9023937,
   "datum": "2026-12-01T05:47:59+01:00"
- },
- {
-  "id": "2026-11-30-2000",
-  "titel": "Nachrichten 30.11.2026, 20:00 (Abendausgabe)",
-  "beschreibung": "Sarkozy: fünf Jahre Haft bestätigt. Sánchez tritt als Parteichef zurück. Gaza: erste Truppensteller. Estland schließt Grenze zu Russland. Polen: Veto gegen Lockerung des Abtreibungsrechts. Dazu der Rückblick auf 24 Stunden.",
-  "dauer": 573,
-  "groesse": 14797767,
-  "datum": "2026-11-30T20:07:16+01:00"
  }
 ]
