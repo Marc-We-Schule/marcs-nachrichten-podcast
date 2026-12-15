@@ -12,6 +12,29 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 15.12.2026, 20:00</title>
+   <description>Abendausgabe: Siegmunds Remigrationsstelle, größter Gefangenenaustausch, G20-Streit um KI, EU-Parlament zu Verbrenner und EZB, Gesundheitsreform-Vorschläge, BGH zu Corona-Masken, Rigaer 94, Rückblick auf 24 Stunden. KI-Stimme.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:14 Sachsen-Anhalt: Stelle für Remigration
+02:26 Ukraine: Größter Gefangenenaustausch
+02:56 G20: Streit um künstliche Intelligenz
+04:24 EU-Parlament: Verbrenner, Zentralbank, Ungarn
+05:21 Deutschland: Gesundheit, Masken, AfD
+06:41 Berlin: Rigaer vierundneunzig
+07:12 Kurz gemeldet
+08:28 Rückblick: Golf, Israel und Handel
+09:15 Rückblick: Weitere Meldungen
+09:51 Ausblick auf morgen</description>
+   <content:encoded><![CDATA[<p>Abendausgabe: Siegmunds Remigrationsstelle, größter Gefangenenaustausch, G20-Streit um KI, EU-Parlament zu Verbrenner und EZB, Gesundheitsreform-Vorschläge, BGH zu Corona-Masken, Rigaer 94, Rückblick auf 24 Stunden. KI-Stimme.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:14 Sachsen-Anhalt: Stelle für Remigration<br>02:26 Ukraine: Größter Gefangenenaustausch<br>02:56 G20: Streit um künstliche Intelligenz<br>04:24 EU-Parlament: Verbrenner, Zentralbank, Ungarn<br>05:21 Deutschland: Gesundheit, Masken, AfD<br>06:41 Berlin: Rigaer vierundneunzig<br>07:12 Kurz gemeldet<br>08:28 Rückblick: Golf, Israel und Handel<br>09:15 Rückblick: Weitere Meldungen<br>09:51 Ausblick auf morgen</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-15-2000</guid>
+   <pubDate>Tue, 15 Dec 2026 20:09:08 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-15-2000.m4a" length="5405102" type="audio/x-m4a"/>
+   <itunes:duration>624</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-15-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 15.12.2026, 11:00</title>
    <description>Zwischenstand: Siegmunds erste Regierungserklärung, Räumung Rigaer Straße, größter Gefangenenaustausch, Busfahrer in U-Haft, Trump beim G20-Dinner, Iran gegen Blockade, Venezuela, Nvidia, JFK. KI-Stimme.
 
