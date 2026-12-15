@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-15-1100",
+  "titel": "Nachrichten 15.12.2026, 11:00",
+  "beschreibung": "Zwischenstand: Siegmunds erste Regierungserklärung, Räumung Rigaer Straße, größter Gefangenenaustausch, Busfahrer in U-Haft, Trump beim G20-Dinner, Iran gegen Blockade, Venezuela, Nvidia, JFK. KI-Stimme.",
+  "dauer": 370,
+  "groesse": 9416169,
+  "datum": "2026-12-15T11:03:48+01:00"
+ },
+ {
   "id": "2026-12-15-0530",
   "titel": "Nachrichten 15.12.2026, 5:30",
   "beschreibung": "Morgenausgabe: G20 – Europäer gegen Putin, Trump relativiert; Handelsabkommen mit Indien und Vietnam; Israel greift im Libanon an, Marokko schickt Botschafterin; Iran droht; Comey; Siegmunds Regierungserklärung, Rigaer Straße, Saturn. KI-Stimme.",
@@ -350,21 +358,5 @@
   "dauer": 324,
   "groesse": 7922894,
   "datum": "2026-12-01T20:05:45+01:00"
- },
- {
-  "id": "2026-12-01-1100",
-  "titel": "Nachrichten 01.12.2026, 11:00 (Zwischenstand)",
-  "beschreibung": "Großangriff auf Kiew. Ford beendet Autoproduktion in Köln. Kim Jong Un in Peking. UN-Bericht zu Israel im Libanon. Sieben Länder wollen Kinder aus Gaza holen.",
-  "dauer": 221,
-  "groesse": 5498932,
-  "datum": "2026-12-01T11:05:21+01:00"
- },
- {
-  "id": "2026-12-01-0530",
-  "titel": "Nachrichten 01.12.2026, 5:30",
-  "beschreibung": "Selenskyj warnt vor neuen Großangriffen. Kanada meldet KI-gestützte Cyberangriffe. Israel beginnt Rücknahme der Justizreform. Kim Jong Un auf dem Weg nach China. Russland schlägt Waffenruhe am AKW Saporischschja vor.",
-  "dauer": 355,
-  "groesse": 9023937,
-  "datum": "2026-12-01T05:47:59+01:00"
  }
 ]
