@@ -12,6 +12,22 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Technology"/>
   <item>
+   <title>KI-Radar Mittwoch 16.12.2026</title>
+   <description>Widgets, Sprachgespräche in Claude Code, Chats in Projekte verschieben, Quick-Win.
+
+Kapitel:
+00:00 Überblick
+00:09 Widgets
+00:44 Sprache in Claude Code
+01:07 Chats in Projekte
+01:29 Quick-Win</description>
+   <guid isPermaLink="false">ki-radar-2026-12-16</guid>
+   <pubDate>Wed, 16 Dec 2026 15:46:47 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-ki-radar/2026-12-16.m4a" length="912873" type="audio/x-m4a"/>
+   <itunes:duration>106</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-ki-radar/2026-12-16.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>KI-Radar 13.12.2026</title>
    <description>Claude Duet (nicht in der EU), Cloud-Sitzungen mit eigenem Rechner, Connectors per Terminal, REVIEW.md, 4 Setup-Vorschläge.
 
