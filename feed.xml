@@ -12,6 +12,27 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 16.12.2026, 5:30</title>
+   <description>Morgenausgabe: G20-Erklärung ohne Klima und Ukraine, Selenskyj bietet Rücktritt an, Angriff auf Kiew, Anklage im Fall Pretti, Nvidia und Comey, Rigaer Straße, Energieverbrauch, Handball-Halbfinale, Kurzmeldungen. KI-Stimme.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:04 G20: Erklärung ohne Klima und Ukraine
+02:27 Ukraine: Selenskyj bietet Rücktritt an
+03:14 Ukraine: Angriff auf Kiew während des Austauschs
+03:53 USA: Anklage im Fall Pretti
+04:32 USA: Nvidia und Comey
+05:13 Deutschland: Rigaer Straße, Energie, Handball
+05:55 Kurz gemeldet
+07:02 Ausblick auf den heutigen Tag</description>
+   <content:encoded><![CDATA[<p>Morgenausgabe: G20-Erklärung ohne Klima und Ukraine, Selenskyj bietet Rücktritt an, Angriff auf Kiew, Anklage im Fall Pretti, Nvidia und Comey, Rigaer Straße, Energieverbrauch, Handball-Halbfinale, Kurzmeldungen. KI-Stimme.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:04 G20: Erklärung ohne Klima und Ukraine<br>02:27 Ukraine: Selenskyj bietet Rücktritt an<br>03:14 Ukraine: Angriff auf Kiew während des Austauschs<br>03:53 USA: Anklage im Fall Pretti<br>04:32 USA: Nvidia und Comey<br>05:13 Deutschland: Rigaer Straße, Energie, Handball<br>05:55 Kurz gemeldet<br>07:02 Ausblick auf den heutigen Tag</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-16-0530</guid>
+   <pubDate>Wed, 16 Dec 2026 05:39:36 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-16-0530.m4a" length="4038097" type="audio/x-m4a"/>
+   <itunes:duration>466</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-16-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 15.12.2026, 20:00</title>
    <description>Abendausgabe: Siegmunds Remigrationsstelle, größter Gefangenenaustausch, G20-Streit um KI, EU-Parlament zu Verbrenner und EZB, Gesundheitsreform-Vorschläge, BGH zu Corona-Masken, Rigaer 94, Rückblick auf 24 Stunden. KI-Stimme.
 
