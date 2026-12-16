@@ -12,6 +12,27 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 16.12.2026, 11:00</title>
+   <description>Zwischenstand: mehr Tote nach Angriffen auf die Ukraine, Austausch geht weiter, USA und China bei Chips, Nvidia-Ermittlungen, Abkommen EU–Indien, Rundfunkverträge in Magdeburg, SPD, Breuer, Nordkorea, Kurzmeldungen. KI-Stimme.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:01 Ukraine: Mehr Tote, Austausch geht weiter
+01:47 USA und China: Zusammenarbeit bei Chips
+02:23 Nvidia: Ermittlungen in New York
+02:55 EU und Indien: Großes Handelsabkommen
+03:22 Deutschland: Rundfunk, SPD, Bundeswehr
+04:28 Nordkorea feuert Raketen ab
+04:48 Kurz gemeldet
+06:03 Ausblick auf den Rest des Tages</description>
+   <content:encoded><![CDATA[<p>Zwischenstand: mehr Tote nach Angriffen auf die Ukraine, Austausch geht weiter, USA und China bei Chips, Nvidia-Ermittlungen, Abkommen EU–Indien, Rundfunkverträge in Magdeburg, SPD, Breuer, Nordkorea, Kurzmeldungen. KI-Stimme.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:01 Ukraine: Mehr Tote, Austausch geht weiter<br>01:47 USA und China: Zusammenarbeit bei Chips<br>02:23 Nvidia: Ermittlungen in New York<br>02:55 EU und Indien: Großes Handelsabkommen<br>03:22 Deutschland: Rundfunk, SPD, Bundeswehr<br>04:28 Nordkorea feuert Raketen ab<br>04:48 Kurz gemeldet<br>06:03 Ausblick auf den Rest des Tages</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-16-1100</guid>
+   <pubDate>Wed, 16 Dec 2026 11:06:56 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-16-1100.m4a" length="3542886" type="audio/x-m4a"/>
+   <itunes:duration>404</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-16-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 16.12.2026, 5:30</title>
    <description>Morgenausgabe: G20-Erklärung ohne Klima und Ukraine, Selenskyj bietet Rücktritt an, Angriff auf Kiew, Anklage im Fall Pretti, Nvidia und Comey, Rigaer Straße, Energieverbrauch, Handball-Halbfinale, Kurzmeldungen. KI-Stimme.
 
