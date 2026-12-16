@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 16.12.2026, 5:30 (Video)</title>
+   <description>Morgenausgabe: G20-Erklärung ohne Klima und Ukraine, Selenskyj bietet Rücktritt an, Angriff auf Kiew, Anklage im Fall Pretti, Nvidia und Comey, Rigaer Straße, Energieverbrauch, Handball-Halbfinale, Kurzmeldungen. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-16-0530</guid>
+   <pubDate>Wed, 16 Dec 2026 05:39:36 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-16-0530.mp4" length="12008594" type="video/mp4"/>
+   <itunes:duration>472</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-16-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 15.12.2026, 20:00 (Video)</title>
    <description>Abendausgabe: Siegmunds Remigrationsstelle, größter Gefangenenaustausch, G20-Streit um KI, EU-Parlament zu Verbrenner und EZB, Gesundheitsreform-Vorschläge, BGH zu Corona-Masken, Rigaer 94, Rückblick auf 24 Stunden. KI-Stimme.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-15-2000</guid>
