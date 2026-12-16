@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-16-2000",
+  "titel": "Nachrichten 16.12.2026, 20:00",
+  "beschreibung": "Abendausgabe: Landtag Sachsen-Anhalt für Kündigung der Rundfunkverträge, Schwesig will Heil, Gefangenenaustausch beendet, Macron widerspricht Trump, UN-Soldaten in Syrien getötet, Abkommen EU–Indien, Tanker im Golf, Klage gegen KI-Firmen, Rückblick auf 24 Stunden. KI-Stimme.",
+  "dauer": 606,
+  "groesse": 15449918,
+  "datum": "2026-12-16T20:07:07+01:00"
+ },
+ {
   "id": "2026-12-16-1100",
   "titel": "Nachrichten 16.12.2026, 11:00",
   "beschreibung": "Zwischenstand: mehr Tote nach Angriffen auf die Ukraine, Austausch geht weiter, USA und China bei Chips, Nvidia-Ermittlungen, Abkommen EU–Indien, Rundfunkverträge in Magdeburg, SPD, Breuer, Nordkorea, Kurzmeldungen. KI-Stimme.",
@@ -350,13 +358,5 @@
   "dauer": 638,
   "groesse": 16623686,
   "datum": "2026-12-03T05:49:48+01:00"
- },
- {
-  "id": "2026-12-02-2000",
-  "titel": "Abendausgabe 2. Dezember 2026, 20:00",
-  "beschreibung": "Teil 1: Kiew – deutsche Botschaft beschädigt; NATO-Streit; Spritpreisdeckel beschlossen; Epstein-Gesetz im Senat; Weltraumwaffen; Papst und Gaza; Sachsen-Anhalt; Nvidia; Welt und Europa kurz. Teil 2: Rückblick auf 24 Stunden. Neue Stimme: Brian. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md",
-  "dauer": 832,
-  "groesse": 22238230,
-  "datum": "2026-12-02T20:09:37+01:00"
  }
 ]

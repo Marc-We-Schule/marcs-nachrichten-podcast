@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 16.12.2026, 20:00 (Video)</title>
+   <description>Abendausgabe: Landtag Sachsen-Anhalt für Kündigung der Rundfunkverträge, Schwesig will Heil, Gefangenenaustausch beendet, Macron widerspricht Trump, UN-Soldaten in Syrien getötet, Abkommen EU–Indien, Tanker im Golf, Klage gegen KI-Firmen, Rückblick auf 24 Stunden. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-16-2000</guid>
+   <pubDate>Wed, 16 Dec 2026 20:07:07 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-16-2000.mp4" length="15449918" type="video/mp4"/>
+   <itunes:duration>606</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-16-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 16.12.2026, 11:00 (Video)</title>
    <description>Zwischenstand: mehr Tote nach Angriffen auf die Ukraine, Austausch geht weiter, USA und China bei Chips, Nvidia-Ermittlungen, Abkommen EU–Indien, Rundfunkverträge in Magdeburg, SPD, Breuer, Nordkorea, Kurzmeldungen. KI-Stimme.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-16-1100</guid>
@@ -406,15 +415,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-03-0530.mp4" length="16623686" type="video/mp4"/>
    <itunes:duration>638</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-03-0530.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Abendausgabe 2. Dezember 2026, 20:00 (Video)</title>
-   <description>Teil 1: Kiew – deutsche Botschaft beschädigt; NATO-Streit; Spritpreisdeckel beschlossen; Epstein-Gesetz im Senat; Weltraumwaffen; Papst und Gaza; Sachsen-Anhalt; Nvidia; Welt und Europa kurz. Teil 2: Rückblick auf 24 Stunden. Neue Stimme: Brian. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-02-2000</guid>
-   <pubDate>Wed, 02 Dec 2026 20:09:37 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-02-2000.mp4" length="22238230" type="video/mp4"/>
-   <itunes:duration>832</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-02-2000.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
