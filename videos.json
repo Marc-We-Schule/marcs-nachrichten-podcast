@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-17-2000",
+  "titel": "Nachrichten 17.12.2026, 20:00",
+  "beschreibung": "Abendausgabe: Kongress überstimmt Trumps Epstein-Veto, EZB erhöht Zinsen, Rekordstrafe für TikTok, Burnham will Oberhaus abschaffen, Ukraine und Sanktionen, Tanker im Golf, Lutnick zu Nvidia, Raketen aus Israel, Grippewelle, Rückblick auf 24 Stunden. KI-Stimme.",
+  "dauer": 546,
+  "groesse": 13788052,
+  "datum": "2026-12-17T20:05:39+01:00"
+ },
+ {
   "id": "2026-12-17-1100",
   "titel": "Nachrichten 17.12.2026, 11:00",
   "beschreibung": "Zwischenstand: Trumps Veto gegen Epstein-Gesetz, Bewährung für Scheuer, Schwesig hinter der Koalition, Mietrecht, Angriffe auf Saporischschja, Ölpreis, Pflege, KI-Training vor dem EuGH, Kurzmeldungen. KI-Stimme.",
@@ -358,13 +366,5 @@
   "dauer": 808,
   "groesse": 21856291,
   "datum": "2026-12-03T20:11:42+01:00"
- },
- {
-  "id": "2026-12-03-1100",
-  "titel": "Zwischenstand 3. Dezember 2026, 11:00",
-  "beschreibung": "Kiew: Einkaufszentrum getroffen, Botschafter einbestellt; NSA und Tech-Firmen warnen zur Verschlüsselung; Israel: Bennetts Abgeordnete laufen über; stärkster El Niño; Epstein-Gesetz; Bundespolizeichef in Moskau; Deutschland, Europa, Welt, Kultur. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md",
-  "dauer": 783,
-  "groesse": 21246982,
-  "datum": "2026-12-03T11:11:51+01:00"
  }
 ]
