@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-17-1100",
+  "titel": "Nachrichten 17.12.2026, 11:00",
+  "beschreibung": "Zwischenstand: Trumps Veto gegen Epstein-Gesetz, Bewährung für Scheuer, Schwesig hinter der Koalition, Mietrecht, Angriffe auf Saporischschja, Ölpreis, Pflege, KI-Training vor dem EuGH, Kurzmeldungen. KI-Stimme.",
+  "dauer": 350,
+  "groesse": 8606464,
+  "datum": "2026-12-17T11:08:01+01:00"
+ },
+ {
   "id": "2026-12-17-0530",
   "titel": "Nachrichten 17.12.2026, 5:30",
   "beschreibung": "Morgenausgabe: Heil als SPD-Co-Chef nominiert, EU-Gipfel ernennt neuen EZB-Chef, Selenskyj nennt Trump-Aussage Unsinn, vier UN-Soldaten tot, Google zahlt eine Milliarde, Kanada beschuldigt Iran, Le Pen scheitert, Guterres-Nachfolge offen, BAMF und Syrer, Kurzmeldungen. KI-Stimme.",
@@ -358,13 +366,5 @@
   "dauer": 783,
   "groesse": 21246982,
   "datum": "2026-12-03T11:11:51+01:00"
- },
- {
-  "id": "2026-12-03-0530",
-  "titel": "Morgenausgabe 3. Dezember 2026, 5:30",
-  "beschreibung": "Ukraine: mindestens 25 Tote am Mittwoch; Nvidia: Chefjurist widerspricht Huang; Israel: Bennett zieht rote Linie; Merkel warnt vor AfD-Ministerpräsident; November über zwei Grad wärmer; Sánchez, Fort Hood, Mauretanien, Riad, Welt, KI-Studie, Nachruf. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md",
-  "dauer": 638,
-  "groesse": 16623686,
-  "datum": "2026-12-03T05:49:48+01:00"
  }
 ]
