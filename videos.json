@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-18-2000",
+  "titel": "Abendausgabe 18.12.2026, 20:00",
+  "beschreibung": "Teil 1: neu seit 11 Uhr – Bundesrat beschließt Prüfung eines AfD-Verbots, Aigner nominiert, Iran-Diplomatie in Berlin, Erdbeben vor Japan, Saluschnyj tritt zurück, Handballerinnen im EM-Finale. Teil 2: Rückblick auf 24 Stunden. Ausblick auf Samstag.",
+  "dauer": 744,
+  "groesse": 18682530,
+  "datum": "2026-12-18T20:08:32+01:00"
+ },
+ {
   "id": "2026-12-18-1100",
   "titel": "Nachrichten 18.12.2026, 11:00",
   "beschreibung": "Zwischenstand: Bundesrat zur AfD-Prüfung, Spritpreisdeckel, Linke-Kandidatin fürs Präsidentenamt, Krim-Brücke, nach dem Epstein-Gesetz, Japans Zinsen, Proteste in Israel, Kurzmeldungen. KI-Stimme.",
@@ -350,13 +358,5 @@
   "dauer": 369,
   "groesse": 9451439,
   "datum": "2026-12-05T05:48:39+01:00"
- },
- {
-  "id": "2026-12-04-2000",
-  "titel": "Abendausgabe 4. Dezember 2026, 20:00",
-  "beschreibung": "Teil 1: US-Arbeitsmarkt schrumpft, Nvidia fällt; Sarow: Pulverladung explodiert; Eisenkot will Regierung nächste Woche; Schattenflotte; Kiew, Breuer, G20; Sachsen-Anhalt; Grüne; Bolton, Lagarde; Cannabis; Michael Caine gestorben. Teil 2: Rückblick. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md",
-  "dauer": 488,
-  "groesse": 12809959,
-  "datum": "2026-12-04T20:07:40+01:00"
  }
 ]
