@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 18.12.2026, 11:00 (Video)</title>
+   <description>Zwischenstand: Bundesrat zur AfD-Prüfung, Spritpreisdeckel, Linke-Kandidatin fürs Präsidentenamt, Krim-Brücke, nach dem Epstein-Gesetz, Japans Zinsen, Proteste in Israel, Kurzmeldungen. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-18-1100</guid>
+   <pubDate>Fri, 18 Dec 2026 11:08:19 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-18-1100.mp4" length="8241835" type="video/mp4"/>
+   <itunes:duration>329</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-18-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 18.12.2026, 5:30 (Video)</title>
    <description>Morgenausgabe: Epstein-Gesetz in Kraft, Streit um Nvidia in Trumps Regierung, USA mit Abwanderung, Proteste in Israel, Krim-Brücke, Bundesrat zur AfD-Prüfung, Reserve, Rente, Verbrenner vertagt, Kurzmeldungen. KI-Stimme.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-18-0530</guid>
@@ -406,24 +415,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-04-2000.mp4" length="12809959" type="video/mp4"/>
    <itunes:duration>488</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-04-2000.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Zwischenstand 4. Dezember 2026, 11:00 (Video)</title>
-   <description>Russland: fünf Tote im Atomforschungszentrum Sarow; Papua: mindestens 62 Tote; Trump rückt von Huang ab; Eisenkot optimistisch; CDU gegen Grimm-Benne; Grünen-Parteitag; Kfz-Steuer, Wohnungsbau, Ultranet, Hacker; Yoon-Strafe verkürzt; Europa und Welt. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-04-1100</guid>
-   <pubDate>Fri, 04 Dec 2026 11:04:18 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-04-1100.mp4" length="10946129" type="video/mp4"/>
-   <itunes:duration>409</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-04-1100.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Morgenausgabe 4. Dezember 2026, 5:30 (Video)</title>
-   <description>Israel: Eisenkot kurz vor Regierung; Nvidia: Huang entschuldigt sich, Trump will Ende der Ermittlungen; Ukraine: schnellere IRIS-T-Lieferung, Kreml droht Polen; Estland und die Ostsee; González zurück in Venezuela; AfD leitet Verfassungsschutz-Kontrolle; Deutschland, USA, Nahost, Welt, Kurioses. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-04-0530</guid>
-   <pubDate>Fri, 04 Dec 2026 05:49:36 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-04-0530.mp4" length="13503751" type="video/mp4"/>
-   <itunes:duration>501</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-04-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
