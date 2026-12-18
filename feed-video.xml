@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Nachrichten 18.12.2026, 5:30 (Video)</title>
+   <description>Morgenausgabe: Epstein-Gesetz in Kraft, Streit um Nvidia in Trumps Regierung, USA mit Abwanderung, Proteste in Israel, Krim-Brücke, Bundesrat zur AfD-Prüfung, Reserve, Rente, Verbrenner vertagt, Kurzmeldungen. KI-Stimme.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-18-0530</guid>
+   <pubDate>Fri, 18 Dec 2026 05:37:47 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-18-0530.mp4" length="9763290" type="video/mp4"/>
+   <itunes:duration>385</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-18-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Nachrichten 17.12.2026, 20:00 (Video)</title>
    <description>Abendausgabe: Kongress überstimmt Trumps Epstein-Veto, EZB erhöht Zinsen, Rekordstrafe für TikTok, Burnham will Oberhaus abschaffen, Ukraine und Sanktionen, Tanker im Golf, Lutnick zu Nvidia, Raketen aus Israel, Grippewelle, Rückblick auf 24 Stunden. KI-Stimme.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-17-2000</guid>
@@ -415,15 +424,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-04-0530.mp4" length="13503751" type="video/mp4"/>
    <itunes:duration>501</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-04-0530.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Abendausgabe 3. Dezember 2026, 20:00 (Video)</title>
-   <description>Teil 1: Huang im Senat räumt Chip-Schmuggel ein; Ukraine 33 Tote, Pistorius auf Russisch; EU-Visa für Russen; Sachsen-Anhalt: Grimm-Benne gegen Siegmund; Masern- und Klimaurteil; Strompreis-Rekord; Bitcoin; Israel, Gaza, USA, Welt. Teil 2: Rückblick auf 24 Stunden. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-03-2000</guid>
-   <pubDate>Thu, 03 Dec 2026 20:11:42 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-03-2000.mp4" length="21856291" type="video/mp4"/>
-   <itunes:duration>808</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-03-2000.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
