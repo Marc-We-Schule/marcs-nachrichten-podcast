@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Zwischenstand 19.12.2026, 11:00 (Video)</title>
+   <description>Neu seit 5:30: Großer israelischer Militäreinsatz im Westjordanland, Rumänien beschuldigt Russland, Oklahoma klagt wegen Epstein-Akten, Merz zum Breitscheidplatz-Jahrestag, Siegmund will an AfD-Arbeitsgruppe teilnehmen. Ausblick auf den Rest des Tages.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-19-1100</guid>
+   <pubDate>Sat, 19 Dec 2026 11:08:12 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-19-1100.mp4" length="8231532" type="video/mp4"/>
+   <itunes:duration>326</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-19-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 19.12.2026, 5:30 (Video)</title>
    <description>Neu seit gestern 20 Uhr: 35 Jahre Haft für Mangione, Dobrindt bremst AfD-Arbeitsgruppe, ICE-Unfall in Brandenburg, zehn Jahre Breitscheidplatz, Trump droht Südkorea, Drohnen treffen Schiffe vor Rumänien, Frankreichs Haushalt. Ausblick auf Samstag.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-19-0530</guid>
@@ -406,15 +415,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-05-2000.mp4" length="10975896" type="video/mp4"/>
    <itunes:duration>421</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-05-2000.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Zwischenstand 5. Dezember 2026, 11:00 (Video)</title>
-   <description>Pakistan: Tote und Geiseln an Mine; Hormus: Iran spricht von Eigenbeschuss; Kiew am Trauertag; Grüne kippen Satzung; BSW verliert Spender; Rente; Gambia wählt; KI-Warnungen; Jemen, Korea, Stallone. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-05-1100</guid>
-   <pubDate>Sat, 05 Dec 2026 11:03:32 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-05-1100.mp4" length="7927809" type="video/mp4"/>
-   <itunes:duration>310</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-05-1100.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>

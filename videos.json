@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-19-1100",
+  "titel": "Zwischenstand 19.12.2026, 11:00",
+  "beschreibung": "Neu seit 5:30: Großer israelischer Militäreinsatz im Westjordanland, Rumänien beschuldigt Russland, Oklahoma klagt wegen Epstein-Akten, Merz zum Breitscheidplatz-Jahrestag, Siegmund will an AfD-Arbeitsgruppe teilnehmen. Ausblick auf den Rest des Tages.",
+  "dauer": 326,
+  "groesse": 8231532,
+  "datum": "2026-12-19T11:08:12+01:00"
+ },
+ {
   "id": "2026-12-19-0530",
   "titel": "Morgenausgabe 19.12.2026, 5:30",
   "beschreibung": "Neu seit gestern 20 Uhr: 35 Jahre Haft für Mangione, Dobrindt bremst AfD-Arbeitsgruppe, ICE-Unfall in Brandenburg, zehn Jahre Breitscheidplatz, Trump droht Südkorea, Drohnen treffen Schiffe vor Rumänien, Frankreichs Haushalt. Ausblick auf Samstag.",
@@ -350,13 +358,5 @@
   "dauer": 421,
   "groesse": 10975896,
   "datum": "2026-12-05T20:06:26+01:00"
- },
- {
-  "id": "2026-12-05-1100",
-  "titel": "Zwischenstand 5. Dezember 2026, 11:00",
-  "beschreibung": "Pakistan: Tote und Geiseln an Mine; Hormus: Iran spricht von Eigenbeschuss; Kiew am Trauertag; Grüne kippen Satzung; BSW verliert Spender; Rente; Gambia wählt; KI-Warnungen; Jemen, Korea, Stallone. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md",
-  "dauer": 310,
-  "groesse": 7927809,
-  "datum": "2026-12-05T11:03:32+01:00"
  }
 ]
