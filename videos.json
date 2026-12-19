@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-19-0530",
+  "titel": "Morgenausgabe 19.12.2026, 5:30",
+  "beschreibung": "Neu seit gestern 20 Uhr: 35 Jahre Haft für Mangione, Dobrindt bremst AfD-Arbeitsgruppe, ICE-Unfall in Brandenburg, zehn Jahre Breitscheidplatz, Trump droht Südkorea, Drohnen treffen Schiffe vor Rumänien, Frankreichs Haushalt. Ausblick auf Samstag.",
+  "dauer": 586,
+  "groesse": 14713093,
+  "datum": "2026-12-19T05:40:18+01:00"
+ },
+ {
   "id": "2026-12-18-2000",
   "titel": "Abendausgabe 18.12.2026, 20:00",
   "beschreibung": "Teil 1: neu seit 11 Uhr – Bundesrat beschließt Prüfung eines AfD-Verbots, Aigner nominiert, Iran-Diplomatie in Berlin, Erdbeben vor Japan, Saluschnyj tritt zurück, Handballerinnen im EM-Finale. Teil 2: Rückblick auf 24 Stunden. Ausblick auf Samstag.",
@@ -350,13 +358,5 @@
   "dauer": 310,
   "groesse": 7927809,
   "datum": "2026-12-05T11:03:32+01:00"
- },
- {
-  "id": "2026-12-05-0530",
-  "titel": "Morgenausgabe 5. Dezember 2026, 5:30",
-  "beschreibung": "Nvidia verschiebt Quartalsbericht; Fort-Hood-Hinrichtung heute; F-16 bei Hormus abgestürzt; Raketen auf Kiew; Ralph Siegel gestorben; Tunnelbrand in China; Geiseln in Pakistan; Deutschland, USA, Asien, Sport. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md",
-  "dauer": 369,
-  "groesse": 9451439,
-  "datum": "2026-12-05T05:48:39+01:00"
  }
 ]
