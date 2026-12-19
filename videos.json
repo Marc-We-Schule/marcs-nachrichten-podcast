@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-19-2000",
+  "titel": "Abendausgabe 19.12.2026, 20:00",
+  "beschreibung": "Teil 1: neu seit 11 Uhr – Steinmeier beklagt Staatsversagen nach Breitscheidplatz-Anschlag, Islamist in Berlin festgenommen, Rumänien und USA verdächtigen Russland, Proteste in Frankreich, neue Spitzen bei Freien Wählern und SPD. Teil 2: Rückblick auf 24 Stunden. Ausblick auf Sonntag.",
+  "dauer": 626,
+  "groesse": 15607087,
+  "datum": "2026-12-19T20:06:23+01:00"
+ },
+ {
   "id": "2026-12-19-1100",
   "titel": "Zwischenstand 19.12.2026, 11:00",
   "beschreibung": "Neu seit 5:30: Großer israelischer Militäreinsatz im Westjordanland, Rumänien beschuldigt Russland, Oklahoma klagt wegen Epstein-Akten, Merz zum Breitscheidplatz-Jahrestag, Siegmund will an AfD-Arbeitsgruppe teilnehmen. Ausblick auf den Rest des Tages.",
@@ -350,13 +358,5 @@
   "dauer": 615,
   "groesse": 16096579,
   "datum": "2026-12-06T05:52:53+01:00"
- },
- {
-  "id": "2026-12-05-2000",
-  "titel": "Abendausgabe 5. Dezember 2026, 20:00",
-  "beschreibung": "Teil 1: Pakistan, acht Tote an Mine; Grüne bestätigen Spitze, Basis setzt Vermögensteuer durch; Mercedes behält Werke; neuer CDU-Chef in Sachsen-Anhalt; Ukraine; OpenAI und Anthropic; Nahost; Nigeria, Gambia, Venezuela; DOSB. Teil 2: Rückblick. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md",
-  "dauer": 421,
-  "groesse": 10975896,
-  "datum": "2026-12-05T20:06:26+01:00"
  }
 ]
