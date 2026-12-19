@@ -1,0 +1,61 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0,
+   "title": "1. Begrüßung und Überblick"
+  },
+  {
+   "startTime": 79.39,
+   "title": "2. USA: 35 Jahre Haft für Mangione"
+  },
+  {
+   "startTime": 135.07,
+   "title": "3. AfD-Prüfung: Dobrindt bremst"
+  },
+  {
+   "startTime": 186.58,
+   "title": "4. Brandenburg: Zwei Tote bei ICE-Unfall"
+  },
+  {
+   "startTime": 215.62,
+   "title": "5. Berlin: Zehn Jahre nach dem Anschlag"
+  },
+  {
+   "startTime": 239.52,
+   "title": "6. Südkorea: Trump droht mit Truppenabzug"
+  },
+  {
+   "startTime": 274.39,
+   "title": "7. Schwarzes Meer: Drohnen treffen drei Schiffe"
+  },
+  {
+   "startTime": 309.36,
+   "title": "8. Frankreich: Haushalt steht, Proteste heute"
+  },
+  {
+   "startTime": 341.35,
+   "title": "9. USA: Waffen für Israel am Kongress vorbei"
+  },
+  {
+   "startTime": 367.54,
+   "title": "10. UN: Übergangschefin statt Generalsekretär"
+  },
+  {
+   "startTime": 390.58,
+   "title": "11. Nvidia-Skandal: Schwarze Liste"
+  },
+  {
+   "startTime": 416.28,
+   "title": "12. KI: Anthropic beschränkt Claude"
+  },
+  {
+   "startTime": 446.26,
+   "title": "13. Kurz gemeldet"
+  },
+  {
+   "startTime": 537.14,
+   "title": "14. Ausblick auf heute"
+  }
+ ]
+}
