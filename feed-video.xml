@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Wochenrückblick 14. bis 20.12.2026 (Video)</title>
+   <description>Die Woche: AfD-Prüfung und Streit um den Weg, Gefangenenaustausch und Rücktrittsangebot in der Ukraine, Russland unter Verdacht, Epstein-Gesetz, Nvidia-Skandal, Israels neue Regierung unter Druck, Golf, Deutschland und Europa. Dazu: Was war wichtig, was nur laut, Korrekturen, Quellenbilanz und Ausblick.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-20-wochenrueckblick</guid>
+   <pubDate>Sun, 20 Dec 2026 16:13:57 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-20-wochenrueckblick.mp4" length="25515811" type="video/mp4"/>
+   <itunes:duration>1040</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-20-wochenrueckblick.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Zwischenstand 20.12.2026, 11:00 (Video)</title>
    <description>Neu seit 5:30: Großangriff auf die Krim-Brücke, Eisenkot will Gewalt nicht nachgeben, Berliner Gefährder bleibt in Gewahrsam, Huthi-Drohne trifft Dschidda, neun Hinrichtungen in Jordanien. Ausblick auf den Rest des Tages.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-20-1100</guid>
@@ -406,15 +415,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-06-2000.mp4" length="16138133" type="video/mp4"/>
    <itunes:duration>626</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-06-2000.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Wochenrückblick 30. November bis 6. Dezember 2026 (Video)</title>
-   <description>Die Woche: Angriffe auf die Ukraine, Eisenkot gegen Netanjahu, Iran-Krieg, Nvidia-Affäre, Verschlüsselung und Bitcoin, Sachsen-Anhalt vor der Wahl, Rente und Autowerke, Grüne und BSW, Europa, USA, Unglücke, Abschiede; was wichtig war und was nur laut, Korrekturen, Quellenbilanz, Ausblick.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-06-wochenrueckblick</guid>
-   <pubDate>Sun, 06 Dec 2026 16:10:27 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-06-wochenrueckblick.mp4" length="23704840" type="video/mp4"/>
-   <itunes:duration>929</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-06-wochenrueckblick.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
