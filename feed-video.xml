@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe 20.12.2026, 20:00 (Video)</title>
+   <description>Teil 1: neu seit 11 Uhr – Bahnverkehr zur Krim gestoppt, Hisbollah-Großdemonstration in Beirut, Anschlagspläne in Frankreich, Tanker vor Basra, Israel und Gaza-Milizen, Chip-Gesetze in den USA, Handball-EM-Finale verloren. Teil 2: Rückblick auf 24 Stunden. Ausblick.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-20-2000</guid>
+   <pubDate>Sun, 20 Dec 2026 20:05:42 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-20-2000.mp4" length="13782225" type="video/mp4"/>
+   <itunes:duration>563</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-20-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Wochenrückblick 14. bis 20.12.2026 (Video)</title>
    <description>Die Woche: AfD-Prüfung und Streit um den Weg, Gefangenenaustausch und Rücktrittsangebot in der Ukraine, Russland unter Verdacht, Epstein-Gesetz, Nvidia-Skandal, Israels neue Regierung unter Druck, Golf, Deutschland und Europa. Dazu: Was war wichtig, was nur laut, Korrekturen, Quellenbilanz und Ausblick.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-20-wochenrueckblick</guid>
@@ -406,15 +415,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-07-0530.mp4" length="11468202" type="video/mp4"/>
    <itunes:duration>454</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-07-0530.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Abendausgabe 6. Dezember 2026, 20:00 (Video)</title>
-   <description>Teil 1: Sachsen-Anhalt, CDU will eigenen Kandidaten; Eisenkot vor dem Ziel; Drohne trifft Turm in Riad; Selenskyj in London; Nigeria; Gambia; Le Pen und Feijóo; Steinmeier in Israel; weitere Meldungen; Sport. Teil 2: Rückblick auf 24 Stunden.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-06-2000</guid>
-   <pubDate>Sun, 06 Dec 2026 20:07:50 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-06-2000.mp4" length="16138133" type="video/mp4"/>
-   <itunes:duration>626</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-06-2000.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
