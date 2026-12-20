@@ -12,6 +12,26 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Technology"/>
   <item>
+   <title>KI-Radar 20.12.2026</title>
+   <description>Skills von MCP-Servern, Auto-Modus ändert sich im Februar, Aufgaben im Sprachmodus, Sheets und Whiteboards fertig, Setup-Check.
+
+Kapitel:
+00:00 Überblick
+00:19 Skills von MCP-Servern
+00:58 Auto-Modus ändert sich
+01:35 Aufgaben im Sprachmodus
+02:10 Sheets, Whiteboards, Motion
+02:40 Google-Konten und Dateien
+03:06 Browser-Logins und Library
+03:33 Setup-Check
+04:12 Hör-Tipp</description>
+   <guid isPermaLink="false">ki-radar-2026-12-20</guid>
+   <pubDate>Sun, 20 Dec 2026 09:47:56 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-ki-radar/2026-12-20.m4a" length="2350469" type="audio/x-m4a"/>
+   <itunes:duration>272</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-ki-radar/2026-12-20.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>KI-Radar Mittwoch 16.12.2026</title>
    <description>Widgets, Sprachgespräche in Claude Code, Chats in Projekte verschieben, Quick-Win.
 
