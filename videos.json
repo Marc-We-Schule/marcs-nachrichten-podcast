@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-21-2000",
+  "titel": "Abendausgabe 21. Dezember",
+  "beschreibung": "Serbiens Ex-Regierungschef festgenommen, Macron im Libanon, Eisenkot vor Trump-Treffen, keine Einigung bei AfD-Prüfung, Angriff an Schule in Mühlhausen; dazu der Rückblick auf 24 Stunden.",
+  "dauer": 919,
+  "groesse": 22930860,
+  "datum": "2026-12-21T20:08:37+01:00"
+ },
+ {
   "id": "2026-12-21-1100",
   "titel": "Zwischenstand 21. Dezember, 11 Uhr",
   "beschreibung": "Polen verhindert Brandanschlag, EU-Ermittler in Serbien, Barrot in Gaza, Festnahmen wegen Beiruter Hafenexplosion, SPD-Vorschlag zur AfD-Prüfung.",
@@ -350,13 +358,5 @@
   "dauer": 354,
   "groesse": 9110633,
   "datum": "2026-12-08T05:48:50+01:00"
- },
- {
-  "id": "2026-12-07-2000",
-  "titel": "Abendausgabe 7. Dezember 2026, 20:00",
-  "beschreibung": "Teil 1: SPD und Grüne stützen Zieschang; Audi streicht Stellen; Rente; Israel; Ukraine; Jemen; Nvidia und Tesla; Urteile und Umfrage; Welt. Teil 2: Rückblick auf 24 Stunden.",
-  "dauer": 501,
-  "groesse": 12909533,
-  "datum": "2026-12-07T20:06:32+01:00"
  }
 ]
