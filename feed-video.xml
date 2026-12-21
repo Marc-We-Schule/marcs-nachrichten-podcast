@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Zwischenstand 21. Dezember, 11 Uhr (Video)</title>
+   <description>Polen verhindert Brandanschlag, EU-Ermittler in Serbien, Barrot in Gaza, Festnahmen wegen Beiruter Hafenexplosion, SPD-Vorschlag zur AfD-Prüfung.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-21-1100</guid>
+   <pubDate>Mon, 21 Dec 2026 11:11:28 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-21-1100.mp4" length="8854452" type="video/mp4"/>
+   <itunes:duration>363</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-21-1100.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 21.12.2026, 5:30 (Video)</title>
    <description>Neu seit gestern 20 Uhr: Weidels China-Kontakt, Ruf nach Lagezentrum gegen Sabotage, Rückendeckung für Dobrindt, Israels Frist für die Hamas, Libanon nach den Schüssen, Schiffe in Hormus getroffen, Trumps Friedhof, OpenAI stoppt KI-Experiment. Ausblick auf Montag.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-21-0530</guid>
@@ -406,24 +415,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-07-2000.mp4" length="12909533" type="video/mp4"/>
    <itunes:duration>501</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-07-2000.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Zwischenstand 7. Dezember 2026, 11:00 (Video)</title>
-   <description>Sachsen-Anhalt: Nein-Stimme im dritten Wahlgang; Israel: Abstimmung frühestens Donnerstag; BND hilft Ukraine bei Zielen; Amodei für KI-Pause mit China; Cyberangriffe; Gastanker; Steinmeier; Selenskyj; Welt.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-07-1100</guid>
-   <pubDate>Mon, 07 Dec 2026 11:04:20 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-07-1100.mp4" length="9251951" type="video/mp4"/>
-   <itunes:duration>360</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-07-1100.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Morgenausgabe 7. Dezember 2026, 5:30 (Video)</title>
-   <description>Eisenkot meldet Regierung; USA schossen eigenen Jet ab; CDU nominiert Zieschang; NSA erwägt Regeln für KI-Kryptografie; Nordzypern; Nigeria und Pakistan; Kallas und EU-Friedensrahmen; Börse, Sipri, Zinsen; Tornados und mehr; Handball.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-07-0530</guid>
-   <pubDate>Mon, 07 Dec 2026 05:50:20 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-07-0530.mp4" length="11468202" type="video/mp4"/>
-   <itunes:duration>454</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-07-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>

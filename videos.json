@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-21-1100",
+  "titel": "Zwischenstand 21. Dezember, 11 Uhr",
+  "beschreibung": "Polen verhindert Brandanschlag, EU-Ermittler in Serbien, Barrot in Gaza, Festnahmen wegen Beiruter Hafenexplosion, SPD-Vorschlag zur AfD-Prüfung.",
+  "dauer": 363,
+  "groesse": 8854452,
+  "datum": "2026-12-21T11:11:28+01:00"
+ },
+ {
   "id": "2026-12-21-0530",
   "titel": "Morgenausgabe 21.12.2026, 5:30",
   "beschreibung": "Neu seit gestern 20 Uhr: Weidels China-Kontakt, Ruf nach Lagezentrum gegen Sabotage, Rückendeckung für Dobrindt, Israels Frist für die Hamas, Libanon nach den Schüssen, Schiffe in Hormus getroffen, Trumps Friedhof, OpenAI stoppt KI-Experiment. Ausblick auf Montag.",
@@ -350,21 +358,5 @@
   "dauer": 501,
   "groesse": 12909533,
   "datum": "2026-12-07T20:06:32+01:00"
- },
- {
-  "id": "2026-12-07-1100",
-  "titel": "Zwischenstand 7. Dezember 2026, 11:00",
-  "beschreibung": "Sachsen-Anhalt: Nein-Stimme im dritten Wahlgang; Israel: Abstimmung frühestens Donnerstag; BND hilft Ukraine bei Zielen; Amodei für KI-Pause mit China; Cyberangriffe; Gastanker; Steinmeier; Selenskyj; Welt.",
-  "dauer": 360,
-  "groesse": 9251951,
-  "datum": "2026-12-07T11:04:20+01:00"
- },
- {
-  "id": "2026-12-07-0530",
-  "titel": "Morgenausgabe 7. Dezember 2026, 5:30",
-  "beschreibung": "Eisenkot meldet Regierung; USA schossen eigenen Jet ab; CDU nominiert Zieschang; NSA erwägt Regeln für KI-Kryptografie; Nordzypern; Nigeria und Pakistan; Kallas und EU-Friedensrahmen; Börse, Sipri, Zinsen; Tornados und mehr; Handball.",
-  "dauer": 454,
-  "groesse": 11468202,
-  "datum": "2026-12-07T05:50:20+01:00"
  }
 ]
