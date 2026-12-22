@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-22-2000",
+  "titel": "Abendausgabe 22. Dezember",
+  "beschreibung": "Anschlag auf Drohnenzulieferer in Südbaden vereitelt, Kritik an Merz, Brückenangriffe vor der Feuerpause in der Ukraine, Eisenkot bei Trump, Jemen, Serbien; dazu der Rückblick auf 24 Stunden.",
+  "dauer": 1348,
+  "groesse": 33522257,
+  "datum": "2026-12-22T20:09:00+01:00"
+ },
+ {
   "id": "2026-12-22-0530",
   "titel": "Morgenausgabe 22. Dezember",
   "beschreibung": "Erstmals eine Frau an der UN-Spitze, Merz gegen AfD-Arbeitsgruppe, Iran greift Kuwait an, Eisenkot bei Trump, strengere US-Regeln für KI-Chips.",
@@ -350,21 +358,5 @@
   "dauer": 930,
   "groesse": 24442781,
   "datum": "2026-12-08T22:27:28+01:00"
- },
- {
-  "id": "2026-12-08-1100",
-  "titel": "Zwischenstand 8. Dezember 2026, 11:00",
-  "beschreibung": "Sachsen-Anhalt: Siegmund scheitert im ersten Wahlgang um eine Stimme; Katar beschuldigt Iran; Pentagon-Plan; Cyberangriffe; Pakistan; KI; Welt.",
-  "dauer": 302,
-  "groesse": 7624677,
-  "datum": "2026-12-08T11:03:37+01:00"
- },
- {
-  "id": "2026-12-08-0530",
-  "titel": "Morgenausgabe 8. Dezember 2026, 5:30",
-  "beschreibung": "Sachsen-Anhalt wählt heute; Trump droht mit Truppenabzug; Rente verschoben; Cyberangriffe; Nvidia; britisches Social-Media-Verbot; Welt; Wirtschaft und Wissenschaft.",
-  "dauer": 354,
-  "groesse": 9110633,
-  "datum": "2026-12-08T05:48:50+01:00"
  }
 ]

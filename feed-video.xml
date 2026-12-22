@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe 22. Dezember (Video)</title>
+   <description>Anschlag auf Drohnenzulieferer in Südbaden vereitelt, Kritik an Merz, Brückenangriffe vor der Feuerpause in der Ukraine, Eisenkot bei Trump, Jemen, Serbien; dazu der Rückblick auf 24 Stunden.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-22-2000</guid>
+   <pubDate>Tue, 22 Dec 2026 20:09:00 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-22-2000.mp4" length="33522257" type="video/mp4"/>
+   <itunes:duration>1348</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-22-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 22. Dezember (Video)</title>
    <description>Erstmals eine Frau an der UN-Spitze, Merz gegen AfD-Arbeitsgruppe, Iran greift Kuwait an, Eisenkot bei Trump, strengere US-Regeln für KI-Chips.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-22-0530</guid>
@@ -406,24 +415,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-08-1340-brennpunkt.mp4" length="24442781" type="video/mp4"/>
    <itunes:duration>930</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-08-1340-brennpunkt.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Zwischenstand 8. Dezember 2026, 11:00 (Video)</title>
-   <description>Sachsen-Anhalt: Siegmund scheitert im ersten Wahlgang um eine Stimme; Katar beschuldigt Iran; Pentagon-Plan; Cyberangriffe; Pakistan; KI; Welt.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-08-1100</guid>
-   <pubDate>Tue, 08 Dec 2026 11:03:37 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-08-1100.mp4" length="7624677" type="video/mp4"/>
-   <itunes:duration>302</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-08-1100.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Morgenausgabe 8. Dezember 2026, 5:30 (Video)</title>
-   <description>Sachsen-Anhalt wählt heute; Trump droht mit Truppenabzug; Rente verschoben; Cyberangriffe; Nvidia; britisches Social-Media-Verbot; Welt; Wirtschaft und Wissenschaft.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-08-0530</guid>
-   <pubDate>Tue, 08 Dec 2026 05:48:50 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-08-0530.mp4" length="9110633" type="video/mp4"/>
-   <itunes:duration>354</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-08-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
