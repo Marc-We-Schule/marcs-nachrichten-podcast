@@ -12,6 +12,31 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 22. Dezember</title>
+   <description>Erstmals eine Frau an der UN-Spitze, Merz gegen AfD-Arbeitsgruppe, Iran greift Kuwait an, Eisenkot bei Trump, strengere US-Regeln für KI-Chips.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:21 UN: Erstmals eine Frau an der Spitze
+02:18 AfD-Prüfung: Merz sagt Nein
+03:07 Merz: Serbien und Hoffnung auf Frieden
+04:06 Iran-Krieg: Angriff auf Kuwait, Tote im Irak
+04:58 Israel: Eisenkot heute bei Trump
+05:46 USA: Strengere Regeln für KI-Chips
+06:37 KI: Anthropic mit neuen Modellen und Regeln
+07:43 Cyberangriffe in Europa
+08:21 Nordkorea: Kim will mehr Atomwaffen
+08:50 Raumfahrt: Starship-Booster aufgefangen
+09:11 Kurz gemeldet
+10:18 Ausblick auf heute</description>
+   <content:encoded><![CDATA[<p>Erstmals eine Frau an der UN-Spitze, Merz gegen AfD-Arbeitsgruppe, Iran greift Kuwait an, Eisenkot bei Trump, strengere US-Regeln für KI-Chips.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:21 UN: Erstmals eine Frau an der Spitze<br>02:18 AfD-Prüfung: Merz sagt Nein<br>03:07 Merz: Serbien und Hoffnung auf Frieden<br>04:06 Iran-Krieg: Angriff auf Kuwait, Tote im Irak<br>04:58 Israel: Eisenkot heute bei Trump<br>05:46 USA: Strengere Regeln für KI-Chips<br>06:37 KI: Anthropic mit neuen Modellen und Regeln<br>07:43 Cyberangriffe in Europa<br>08:21 Nordkorea: Kim will mehr Atomwaffen<br>08:50 Raumfahrt: Starship-Booster aufgefangen<br>09:11 Kurz gemeldet<br>10:18 Ausblick auf heute</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-22-0530</guid>
+   <pubDate>Tue, 22 Dec 2026 05:39:32 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-22-0530.m4a" length="5661070" type="audio/x-m4a"/>
+   <itunes:duration>652</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-22-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe 21. Dezember</title>
    <description>Serbiens Ex-Regierungschef festgenommen, Macron im Libanon, Eisenkot vor Trump-Treffen, keine Einigung bei AfD-Prüfung, Angriff an Schule in Mühlhausen; dazu der Rückblick auf 24 Stunden.
 
