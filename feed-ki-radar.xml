@@ -12,6 +12,21 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="Technology"/>
   <item>
+   <title>KI-Radar Mittwoch 23.12.2026</title>
+   <description>Claude Opus 5.6 und Sonnet 5.6, Projekte schreiben sich Nachrichten, 3D Builds, Advisor, Quick-Win.
+
+Kapitel:
+00:00 Überblick
+00:20 Modelle und Daten
+01:19 Projekte, 3D, Advisor
+02:06 Quick-Win</description>
+   <guid isPermaLink="false">ki-radar-2026-12-23</guid>
+   <pubDate>Wed, 23 Dec 2026 17:05:52 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-ki-radar/2026-12-23.m4a" length="1333535" type="audio/x-m4a"/>
+   <itunes:duration>151</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-ki-radar/2026-12-23.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>KI-Radar 20.12.2026</title>
    <description>Skills von MCP-Servern, Auto-Modus ändert sich im Februar, Aufgaben im Sprachmodus, Sheets und Whiteboards fertig, Setup-Check.
 
