@@ -54,7 +54,7 @@
   "Threod": "Thrieod",
   "Inditex": "Inditecks"
  },
- "pruefung": "ungeprüft: Einträge nach Sprachwissen; Marc hört Folgen und meldet Namen, die falsch klingen 21.12.2026 abends: Vučević, Vučić, Novi Sad, Nyala, Mounir ergänzt; Mar-a-Lago und Tuominen umgangen.",
+ "pruefung": "ungeprüft: Einträge nach Sprachwissen; Marc hört Folgen und meldet Namen, die falsch klingen 21.12.2026 abends: Vučević, Vučić, Novi Sad, Nyala, Mounir ergänzt; Mar-a-Lago und Tuominen umgangen. 23.12.2026 abends: Šoškić ergänzt.",
  "stimmen": {
   "en-US-BrianMultilingualNeural": {
    "basis": false,
@@ -116,7 +116,8 @@
     "Vučić": "Wutschitsch",
     "Novi Sad": "Nowi Sad",
     "Nyala": "Njala",
-    "Mounir": "Munir"
+    "Mounir": "Munir",
+    "Šoškić": "Schoschkitsch"
    }
   }
  }
