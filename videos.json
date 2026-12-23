@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-23-2000",
+  "titel": "Abendausgabe 23. Dezember",
+  "beschreibung": "Viele Tote vor der Feuerpause in der Ukraine, Flugobjekt über Finnland abgeschossen, FDP gegen die Brandmauer, Blockaden in Beirut, Frankreich wählt früher; dazu der Rückblick auf 24 Stunden.",
+  "dauer": 1125,
+  "groesse": 28189974,
+  "datum": "2026-12-23T20:08:28+01:00"
+ },
+ {
   "id": "2026-12-23-0530",
   "titel": "Morgenausgabe 23. Dezember",
   "beschreibung": "Angriffe auf Kiew vor der Feuerpause heute Abend, Trump und Eisenkot ohne Iran-Plan, Clint Eastwood gestorben, Drohnenverdacht in Serbien, Mordanklagen in Beirut.",
@@ -326,29 +334,5 @@
   "dauer": 519,
   "groesse": 13201252,
   "datum": "2026-12-10T05:49:23+01:00"
- },
- {
-  "id": "2026-12-09-2000",
-  "titel": "Nachrichten 09.12.2026, 20:00",
-  "beschreibung": "Abendausgabe: Merz unter Druck im Bundestag, AfD-Regierung will Rundfunkverträge kündigen, Schwesig kandidiert für SPD-Vorsitz, Eisenkot einigt sich mit Ultraorthodoxen, US-Haushalt, neue Bundeswehr-Struktur, DIW, Jemen, Ukraine; Rückblick auf 24 Stunden. KI-Stimme.",
-  "dauer": 652,
-  "groesse": 16754733,
-  "datum": "2026-12-09T20:07:47+01:00"
- },
- {
-  "id": "2026-12-09-1100",
-  "titel": "Nachrichten 09.12.2026, 11:00",
-  "beschreibung": "Zwischenstand: Siegmund nennt Migration als erstes Thema, Debatte um AfD-Verbot, Israel stimmt morgen ab, neuer Schweizer Bundesrat Chiesa, Exporte und VW, Trump und die Notenbank, Iran, Libanon, Nordkorea, Afghanistan, Indien, Sydney, Pressefreiheit, Handball. KI-Stimme.",
-  "dauer": 489,
-  "groesse": 12318076,
-  "datum": "2026-12-09T11:04:00+01:00"
- },
- {
-  "id": "2026-12-09-0530",
-  "titel": "Nachrichten 09.12.2026, 05:30",
-  "beschreibung": "Morgenausgabe: Erste Sitzung der AfD-Regierung in Sachsen-Anhalt und bundesweite Proteste, Mohring-Ausschluss, Huthi-Angriff auf Riad, Israel, US-Haushalt, Iran, Afghanistan, Anthropic und Verschlüsselung, Ukraine-Gespräche, Kriegsdienstverweigerer, Champions League. KI-Stimme.",
-  "dauer": 590,
-  "groesse": 15176011,
-  "datum": "2026-12-09T05:48:59+01:00"
  }
 ]
