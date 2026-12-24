@@ -12,6 +12,47 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe 24. Dezember</title>
+   <description>Die Waffenruhe in der Ukraine hält weitgehend, Trump will das Chipgesetz unterschreiben, Anschlag in Pakistan, Kamerabrillen-Verbot für Meta, Explosion in Jülich; dazu der Rückblick auf 24 Stunden.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+02:42 Ukraine: Die Waffenruhe hält weitgehend
+04:24 USA und China: Trump will Chipgesetz unterschreiben
+05:22 Pakistan: Anschlag auf eine Trauerfeier
+06:22 Golf: Tanker vor Oman getroffen
+07:36 Südamerika: Kein Ende der Überschwemmungen
+08:35 Kongo: Viele Tote durch Hochwasser und Sorge wegen Ebola
+09:19 Meta: Kamerabrillen in den Niederlanden verboten
+10:14 KI: Eine Hochzeit unter Programmen und die Frage der Kontrolle
+11:35 Jülich: Explosion in einem Wohnhaus
+12:01 Sachsen-Anhalt: Streit um Waffen und einen Büroleiter
+13:06 Pflege: Soll man sein Haus verkaufen?
+14:02 Kritik an Merz und Streit ums Kindergeld
+14:45 Libanon: Hisbollah unterbricht Proteste
+15:25 Israel, Gaza und Weihnachten in Bethlehem
+16:21 Syrien: Explosion in Damaskus
+16:47 Türkei: Neue Anklage gegen Imamoglu
+17:40 Belgien: König Philippe fordert Ende der Krise
+18:13 Afrika: Libyen, Sudan und Burkina Faso
+19:13 Wirtschaft: Tabak, Gas und Trumps Kryptofirma
+20:10 Wetter: Nasse Weihnachten und Reisechaos in den USA
+20:43 Kurz gemeldet: Deutschland
+21:38 Kurz gemeldet: Welt
+22:49 Rückblick: Catherine Pollard führt vorläufig die UN
+23:29 Rückblick: Steinmeiers letzte Weihnachtsansprache
+23:56 Rückblick: Sheikh Hasina und Bangladesch
+24:29 Rückblick: Mutmaßliche Anschlagspläne in Brasilien
+24:52 Rückblick: Weitere Meldungen
+26:10 Ausblick auf morgen</description>
+   <content:encoded><![CDATA[<p>Die Waffenruhe in der Ukraine hält weitgehend, Trump will das Chipgesetz unterschreiben, Anschlag in Pakistan, Kamerabrillen-Verbot für Meta, Explosion in Jülich; dazu der Rückblick auf 24 Stunden.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>02:42 Ukraine: Die Waffenruhe hält weitgehend<br>04:24 USA und China: Trump will Chipgesetz unterschreiben<br>05:22 Pakistan: Anschlag auf eine Trauerfeier<br>06:22 Golf: Tanker vor Oman getroffen<br>07:36 Südamerika: Kein Ende der Überschwemmungen<br>08:35 Kongo: Viele Tote durch Hochwasser und Sorge wegen Ebola<br>09:19 Meta: Kamerabrillen in den Niederlanden verboten<br>10:14 KI: Eine Hochzeit unter Programmen und die Frage der Kontrolle<br>11:35 Jülich: Explosion in einem Wohnhaus<br>12:01 Sachsen-Anhalt: Streit um Waffen und einen Büroleiter<br>13:06 Pflege: Soll man sein Haus verkaufen?<br>14:02 Kritik an Merz und Streit ums Kindergeld<br>14:45 Libanon: Hisbollah unterbricht Proteste<br>15:25 Israel, Gaza und Weihnachten in Bethlehem<br>16:21 Syrien: Explosion in Damaskus<br>16:47 Türkei: Neue Anklage gegen Imamoglu<br>17:40 Belgien: König Philippe fordert Ende der Krise<br>18:13 Afrika: Libyen, Sudan und Burkina Faso<br>19:13 Wirtschaft: Tabak, Gas und Trumps Kryptofirma<br>20:10 Wetter: Nasse Weihnachten und Reisechaos in den USA<br>20:43 Kurz gemeldet: Deutschland<br>21:38 Kurz gemeldet: Welt<br>22:49 Rückblick: Catherine Pollard führt vorläufig die UN<br>23:29 Rückblick: Steinmeiers letzte Weihnachtsansprache<br>23:56 Rückblick: Sheikh Hasina und Bangladesch<br>24:29 Rückblick: Mutmaßliche Anschlagspläne in Brasilien<br>24:52 Rückblick: Weitere Meldungen<br>26:10 Ausblick auf morgen</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-24-2000</guid>
+   <pubDate>Thu, 24 Dec 2026 20:12:08 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-24-2000.m4a" length="14105573" type="audio/x-m4a"/>
+   <itunes:duration>1616</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-24-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 24. Dezember</title>
    <description>Die Feuerpause in der Ukraine hat begonnen, USA und China verlängern die Zollpause, Pollard führt vorläufig die UN, Steinmeiers letzte Weihnachtsansprache, Bergleute in Bolivien gerettet.
 
@@ -1992,31 +2033,6 @@ Kapitel:
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-25-0530.m4a" length="4961468" type="audio/x-m4a"/>
    <itunes:duration>614</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-25-0530.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Dienstag, 24. November, 5:30 Uhr</title>
-   <description>Zwischenstand 5:30: die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr. Kapitel je Thema.
-
-Kapitel:
-00:00 Begrüßung
-00:15 Mitternacht: Nvidia holt Huang zurück
-01:01 Mitternacht: Russland und der Weltraum
-01:34 Mitternacht: Ukraine, NATO und EU
-02:48 Mitternacht: Iran, Nahost und die Welt
-04:20 Mitternacht: Deutschland und Europa
-05:15 Neu: Russische Flugzeuge vor Südkorea
-06:00 Neu: Polen und Ukraine
-07:10 Neu: Deutschland
-08:05 Neu: Nvidia und die Börsen
-08:37 Neu: Iran und Nahost
-09:06 Neu: Amerika
-09:47 Neu: Asien und Pazifik</description>
-   <content:encoded><![CDATA[<p>Zwischenstand 5:30: die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr. Kapitel je Thema.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:15 Mitternacht: Nvidia holt Huang zurück<br>01:01 Mitternacht: Russland und der Weltraum<br>01:34 Mitternacht: Ukraine, NATO und EU<br>02:48 Mitternacht: Iran, Nahost und die Welt<br>04:20 Mitternacht: Deutschland und Europa<br>05:15 Neu: Russische Flugzeuge vor Südkorea<br>06:00 Neu: Polen und Ukraine<br>07:10 Neu: Deutschland<br>08:05 Neu: Nvidia und die Börsen<br>08:37 Neu: Iran und Nahost<br>09:06 Neu: Amerika<br>09:47 Neu: Asien und Pazifik</p>]]></content:encoded>
-   <guid isPermaLink="false">marcs-nachrichten-2026-11-24-0530</guid>
-   <pubDate>Tue, 24 Nov 2026 16:09:08 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-24-0530.m4a" length="5045811" type="audio/x-m4a"/>
-   <itunes:duration>628</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-24-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>

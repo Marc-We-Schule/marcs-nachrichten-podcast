@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-24-2000",
+  "titel": "Abendausgabe 24. Dezember",
+  "beschreibung": "Die Waffenruhe in der Ukraine hält weitgehend, Trump will das Chipgesetz unterschreiben, Anschlag in Pakistan, Kamerabrillen-Verbot für Meta, Explosion in Jülich; dazu der Rückblick auf 24 Stunden.",
+  "dauer": 1616,
+  "groesse": 14105573,
+  "datum": "2026-12-24T20:12:08+01:00"
+ },
+ {
   "id": "2026-12-24-0530",
   "titel": "Morgenausgabe 24. Dezember",
   "beschreibung": "Die Feuerpause in der Ukraine hat begonnen, USA und China verlängern die Zollpause, Pollard führt vorläufig die UN, Steinmeiers letzte Weihnachtsansprache, Bergleute in Bolivien gerettet.",
@@ -638,13 +646,5 @@
   "dauer": 614,
   "groesse": 4961468,
   "datum": "2026-11-25T05:49:39+01:00"
- },
- {
-  "id": "2026-11-24-0530",
-  "titel": "Dienstag, 24. November, 5:30 Uhr",
-  "beschreibung": "Zwischenstand 5:30: die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr. Kapitel je Thema.",
-  "dauer": 628,
-  "groesse": 5045811,
-  "datum": "2026-11-24T16:09:08+01:00"
  }
 ]
