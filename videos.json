@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-25-2000",
+  "titel": "Abendausgabe 25. Dezember",
+  "beschreibung": "Russischer Marschflugkörper über Finnland abgeschossen, Waffenruhe in der Ukraine läuft aus, kaum Hoffnung in Jülich, Appelle von Papst Leo und König Charles, China droht wegen Chipgesetz; dazu der Rückblick auf 24 Stunden.",
+  "dauer": 1378,
+  "groesse": 35249357,
+  "datum": "2026-12-25T20:10:07+01:00"
+ },
+ {
   "id": "2026-12-25-0530",
   "titel": "Morgenausgabe 25. Dezember",
   "beschreibung": "Waffenruhe in der Ukraine hält größtenteils, Trump will bald über Kuba entscheiden, Papst Leo ruft zum Frieden auf, noch ein Mensch in Jülich vermisst, neue Schätzung zu den Erdbeben in Venezuela.",
@@ -310,29 +318,5 @@
   "dauer": 404,
   "groesse": 9912596,
   "datum": "2026-12-12T05:38:23+01:00"
- },
- {
-  "id": "2026-12-11-2000",
-  "titel": "Nachrichten 11.12.2026, 20:00",
-  "beschreibung": "Abendausgabe: Klingbeil gibt SPD-Vorsitz ab, Autobombe in Kiew, Feuerpausen-Zusage Putins, EU-Sanktionen, Pflegereform und Spritpreisdeckel beschlossen, Merz lädt Eisenkot ein, Köln, Passdaten-Leck, US-Haushalt; Rückblick auf 24 Stunden. KI-Stimme.",
-  "dauer": 711,
-  "groesse": 17879966,
-  "datum": "2026-12-11T20:06:39+01:00"
- },
- {
-  "id": "2026-12-11-1100",
-  "titel": "Nachrichten 11.12.2026, 11:00",
-  "beschreibung": "Zwischenstand: CDU für Mohring-Ausschluss, Siegmund spottet über MPK, Hubig zu AfD-Verbot, Pflegereform, Kurssturz und gestopptes Rechenzentrum für Anthropic, Netanjahu ruft zu Protest, Explosion in Kiew, Wort des Jahres, Zyklon auf den Malediven. KI-Stimme.",
-  "dauer": 501,
-  "groesse": 12767277,
-  "datum": "2026-12-11T11:04:38+01:00"
- },
- {
-  "id": "2026-12-11-0530",
-  "titel": "Nachrichten 11.12.2026, 5:30",
-  "beschreibung": "Morgenausgabe: Eisenkot löst Netanjahu ab, von der Leyen ohne dritte Amtszeit, US-Haus gegen Iran-Krieg und Haushaltsfrist, Anthropic sieht höhere KI-Risiken, Nvidia und Wall Street, SPD-Vorsitz, Ukraine, Fluglärm und Pflege, Rushdie, Don McLean, Sport. KI-Stimme.",
-  "dauer": 597,
-  "groesse": 15172135,
-  "datum": "2026-12-11T05:50:26+01:00"
  }
 ]

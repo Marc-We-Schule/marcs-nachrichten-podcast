@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe 25. Dezember (Video)</title>
+   <description>Russischer Marschflugkörper über Finnland abgeschossen, Waffenruhe in der Ukraine läuft aus, kaum Hoffnung in Jülich, Appelle von Papst Leo und König Charles, China droht wegen Chipgesetz; dazu der Rückblick auf 24 Stunden.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-25-2000</guid>
+   <pubDate>Fri, 25 Dec 2026 20:10:07 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-25-2000.mp4" length="35249357" type="video/mp4"/>
+   <itunes:duration>1378</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-25-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 25. Dezember (Video)</title>
    <description>Waffenruhe in der Ukraine hält größtenteils, Trump will bald über Kuba entscheiden, Papst Leo ruft zum Frieden auf, noch ein Mensch in Jülich vermisst, neue Schätzung zu den Erdbeben in Venezuela.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-25-0530</guid>
@@ -361,33 +370,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-12-0530.mp4" length="9912596" type="video/mp4"/>
    <itunes:duration>404</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-12-0530.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 11.12.2026, 20:00 (Video)</title>
-   <description>Abendausgabe: Klingbeil gibt SPD-Vorsitz ab, Autobombe in Kiew, Feuerpausen-Zusage Putins, EU-Sanktionen, Pflegereform und Spritpreisdeckel beschlossen, Merz lädt Eisenkot ein, Köln, Passdaten-Leck, US-Haushalt; Rückblick auf 24 Stunden. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-11-2000</guid>
-   <pubDate>Fri, 11 Dec 2026 20:06:39 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-11-2000.mp4" length="17879966" type="video/mp4"/>
-   <itunes:duration>711</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-11-2000.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 11.12.2026, 11:00 (Video)</title>
-   <description>Zwischenstand: CDU für Mohring-Ausschluss, Siegmund spottet über MPK, Hubig zu AfD-Verbot, Pflegereform, Kurssturz und gestopptes Rechenzentrum für Anthropic, Netanjahu ruft zu Protest, Explosion in Kiew, Wort des Jahres, Zyklon auf den Malediven. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-11-1100</guid>
-   <pubDate>Fri, 11 Dec 2026 11:04:38 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-11-1100.mp4" length="12767277" type="video/mp4"/>
-   <itunes:duration>501</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-11-1100.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 11.12.2026, 5:30 (Video)</title>
-   <description>Morgenausgabe: Eisenkot löst Netanjahu ab, von der Leyen ohne dritte Amtszeit, US-Haus gegen Iran-Krieg und Haushaltsfrist, Anthropic sieht höhere KI-Risiken, Nvidia und Wall Street, SPD-Vorsitz, Ukraine, Fluglärm und Pflege, Rushdie, Don McLean, Sport. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-11-0530</guid>
-   <pubDate>Fri, 11 Dec 2026 05:50:26 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-11-0530.mp4" length="15172135" type="video/mp4"/>
-   <itunes:duration>597</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-11-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
