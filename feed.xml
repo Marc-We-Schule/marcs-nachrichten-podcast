@@ -12,6 +12,35 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 25. Dezember</title>
+   <description>Waffenruhe in der Ukraine hält größtenteils, Trump will bald über Kuba entscheiden, Papst Leo ruft zum Frieden auf, noch ein Mensch in Jülich vermisst, neue Schätzung zu den Erdbeben in Venezuela.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:46 Ukraine: Die Waffenruhe hält größtenteils
+02:36 Kuba: Trump will bald über Militäreinsatz entscheiden
+03:41 Papst Leo: Friede von Weihnachten
+04:10 Jülich: Noch ein Mensch vermisst
+04:42 Serbien: Trump kündigt Erkenntnisse an
+05:14 Venezuela: Viel mehr Tote bei Erdbeben als bekannt?
+05:52 Kongo und Peru: Folgen des Hochwassers
+06:33 Spanien: König Felipe warnt vor Spaltung
+07:16 Wetter: Sturm in den USA, Lawinengefahr in den Alpen
+07:58 KI: Chatbots geben bei Widerspruch zu schnell nach
+09:13 Krankenhäuser: Mindestens siebenundachtzig Brände
+09:43 Israel: Eisenkot spricht mit US-Demokraten
+10:13 Irak und Jemen: Milizen unter Druck und im Vormarsch
+10:45 Kurz gemeldet: Deutschland
+11:38 Kurz gemeldet: Welt
+12:56 Ausblick auf heute</description>
+   <content:encoded><![CDATA[<p>Waffenruhe in der Ukraine hält größtenteils, Trump will bald über Kuba entscheiden, Papst Leo ruft zum Frieden auf, noch ein Mensch in Jülich vermisst, neue Schätzung zu den Erdbeben in Venezuela.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:46 Ukraine: Die Waffenruhe hält größtenteils<br>02:36 Kuba: Trump will bald über Militäreinsatz entscheiden<br>03:41 Papst Leo: Friede von Weihnachten<br>04:10 Jülich: Noch ein Mensch vermisst<br>04:42 Serbien: Trump kündigt Erkenntnisse an<br>05:14 Venezuela: Viel mehr Tote bei Erdbeben als bekannt?<br>05:52 Kongo und Peru: Folgen des Hochwassers<br>06:33 Spanien: König Felipe warnt vor Spaltung<br>07:16 Wetter: Sturm in den USA, Lawinengefahr in den Alpen<br>07:58 KI: Chatbots geben bei Widerspruch zu schnell nach<br>09:13 Krankenhäuser: Mindestens siebenundachtzig Brände<br>09:43 Israel: Eisenkot spricht mit US-Demokraten<br>10:13 Irak und Jemen: Milizen unter Druck und im Vormarsch<br>10:45 Kurz gemeldet: Deutschland<br>11:38 Kurz gemeldet: Welt<br>12:56 Ausblick auf heute</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-25-0530</guid>
+   <pubDate>Fri, 25 Dec 2026 05:40:09 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-25-0530.m4a" length="7087118" type="audio/x-m4a"/>
+   <itunes:duration>816</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-25-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe 24. Dezember</title>
    <description>Die Waffenruhe in der Ukraine hält weitgehend, Trump will das Chipgesetz unterschreiben, Anschlag in Pakistan, Kamerabrillen-Verbot für Meta, Explosion in Jülich; dazu der Rückblick auf 24 Stunden.
 
