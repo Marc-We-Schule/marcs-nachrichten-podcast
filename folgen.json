@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-25-2000",
+  "titel": "Abendausgabe 25. Dezember",
+  "beschreibung": "Russischer Marschflugkörper über Finnland abgeschossen, Waffenruhe in der Ukraine läuft aus, kaum Hoffnung in Jülich, Appelle von Papst Leo und König Charles, China droht wegen Chipgesetz; dazu der Rückblick auf 24 Stunden.",
+  "dauer": 1372,
+  "groesse": 11988559,
+  "datum": "2026-12-25T20:10:07+01:00"
+ },
+ {
   "id": "2026-12-25-0530",
   "titel": "Morgenausgabe 25. Dezember",
   "beschreibung": "Waffenruhe in der Ukraine hält größtenteils, Trump will bald über Kuba entscheiden, Papst Leo ruft zum Frieden auf, noch ein Mensch in Jülich vermisst, neue Schätzung zu den Erdbeben in Venezuela.",
@@ -646,13 +654,5 @@
   "dauer": 410,
   "groesse": 3277771,
   "datum": "2026-11-26T05:48:02+01:00"
- },
- {
-  "id": "2026-11-25-0530",
-  "titel": "Mittwoch, 25. November, 5:30 Uhr",
-  "beschreibung": "Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Gewalt gegen Frauen, Haushalt, Nvidia, Börsen in Asien, Salomonen, Ukraine, Nahost. Kapitel je Thema.",
-  "dauer": 614,
-  "groesse": 4961468,
-  "datum": "2026-11-25T05:49:39+01:00"
  }
 ]

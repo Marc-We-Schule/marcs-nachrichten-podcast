@@ -12,6 +12,44 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe 25. Dezember</title>
+   <description>Russischer Marschflugkörper über Finnland abgeschossen, Waffenruhe in der Ukraine läuft aus, kaum Hoffnung in Jülich, Appelle von Papst Leo und König Charles, China droht wegen Chipgesetz; dazu der Rückblick auf 24 Stunden.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+02:29 Finnland: Russischer Marschflugkörper abgeschossen
+04:04 Ukraine: Die Waffenruhe läuft aus
+05:21 Jülich und Bockau: Explosionen in Wohnhäusern
+06:23 Papst Leo und König Charles: Appelle zu Weihnachten
+07:18 USA und China: Streit um Chips spitzt sich zu
+08:10 Kuba: China stellt sich gegen die USA
+08:56 Serbien: Trump zweifelt an russischer Sabotage
+09:43 Israel: Eisenkot trifft Netanjahu
+10:48 Golf und Jemen: Drohnen und ein Angriff auf einen Hafen
+11:39 Sudan: Kämpfe an der Grenze zu Äthiopien
+12:15 Nigeria: Neunzehn Tote in einem Gedränge
+12:42 Südamerika: Rekordhochwasser in Paraguay
+13:19 Bangladesch: Sheikh Hasina will am Montag zurück
+13:51 Hackerangriffe: Daten von Hunderttausenden betroffen
+14:32 Berlin: Ringen um Rot-Grün-Rot
+15:10 Bundespolitik: Kritik aus der Union an der Koalition
+15:55 Wetter: Stromausfälle in den USA, Lawinen in den Alpen
+16:23 Kurz gemeldet: Deutschland
+17:39 Kurz gemeldet: Welt
+19:06 Rückblick: Studie zu den Erdbeben in Venezuela
+19:38 Rückblick: Spaniens König warnt vor Spaltung
+20:06 Rückblick: KI bei medizinischen Fragen
+20:34 Rückblick: Brände in Krankenhäusern
+20:56 Rückblick: Weitere Meldungen
+22:06 Ausblick auf morgen</description>
+   <content:encoded><![CDATA[<p>Russischer Marschflugkörper über Finnland abgeschossen, Waffenruhe in der Ukraine läuft aus, kaum Hoffnung in Jülich, Appelle von Papst Leo und König Charles, China droht wegen Chipgesetz; dazu der Rückblick auf 24 Stunden.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>02:29 Finnland: Russischer Marschflugkörper abgeschossen<br>04:04 Ukraine: Die Waffenruhe läuft aus<br>05:21 Jülich und Bockau: Explosionen in Wohnhäusern<br>06:23 Papst Leo und König Charles: Appelle zu Weihnachten<br>07:18 USA und China: Streit um Chips spitzt sich zu<br>08:10 Kuba: China stellt sich gegen die USA<br>08:56 Serbien: Trump zweifelt an russischer Sabotage<br>09:43 Israel: Eisenkot trifft Netanjahu<br>10:48 Golf und Jemen: Drohnen und ein Angriff auf einen Hafen<br>11:39 Sudan: Kämpfe an der Grenze zu Äthiopien<br>12:15 Nigeria: Neunzehn Tote in einem Gedränge<br>12:42 Südamerika: Rekordhochwasser in Paraguay<br>13:19 Bangladesch: Sheikh Hasina will am Montag zurück<br>13:51 Hackerangriffe: Daten von Hunderttausenden betroffen<br>14:32 Berlin: Ringen um Rot-Grün-Rot<br>15:10 Bundespolitik: Kritik aus der Union an der Koalition<br>15:55 Wetter: Stromausfälle in den USA, Lawinen in den Alpen<br>16:23 Kurz gemeldet: Deutschland<br>17:39 Kurz gemeldet: Welt<br>19:06 Rückblick: Studie zu den Erdbeben in Venezuela<br>19:38 Rückblick: Spaniens König warnt vor Spaltung<br>20:06 Rückblick: KI bei medizinischen Fragen<br>20:34 Rückblick: Brände in Krankenhäusern<br>20:56 Rückblick: Weitere Meldungen<br>22:06 Ausblick auf morgen</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-25-2000</guid>
+   <pubDate>Fri, 25 Dec 2026 20:10:07 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-25-2000.m4a" length="11988559" type="audio/x-m4a"/>
+   <itunes:duration>1372</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-25-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 25. Dezember</title>
    <description>Waffenruhe in der Ukraine hält größtenteils, Trump will bald über Kuba entscheiden, Papst Leo ruft zum Frieden auf, noch ein Mensch in Jülich vermisst, neue Schätzung zu den Erdbeben in Venezuela.
 
@@ -2035,33 +2073,6 @@ Kapitel:
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-26-0530.m4a" length="3277771" type="audio/x-m4a"/>
    <itunes:duration>410</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-26-0530.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Mittwoch, 25. November, 5:30 Uhr</title>
-   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Gewalt gegen Frauen, Haushalt, Nvidia, Börsen in Asien, Salomonen, Ukraine, Nahost. Kapitel je Thema.
-
-Kapitel:
-00:00 Begrüßung
-00:15 Mitternacht: Gewalt gegen Frauen
-01:14 Mitternacht: Haushalt, Tarife, Wirtschaft
-02:14 Mitternacht: Weitere Meldungen aus Deutschland
-02:55 Mitternacht: Russland und Ukraine
-03:52 Mitternacht: Europa
-04:26 Mitternacht: Nvidia
-05:07 Mitternacht: Nahost
-05:46 Mitternacht: Amerika, Asien, Afrika
-06:37 Neu: Börsen in Asien
-07:05 Neu: Salomonen und Australien
-07:33 Neu: Ukraine-Krieg
-08:06 Neu: Nahost
-08:31 Neu: Amerika
-09:25 Neu: Asien, Pazifik und Ausblick</description>
-   <content:encoded><![CDATA[<p>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Gewalt gegen Frauen, Haushalt, Nvidia, Börsen in Asien, Salomonen, Ukraine, Nahost. Kapitel je Thema.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:15 Mitternacht: Gewalt gegen Frauen<br>01:14 Mitternacht: Haushalt, Tarife, Wirtschaft<br>02:14 Mitternacht: Weitere Meldungen aus Deutschland<br>02:55 Mitternacht: Russland und Ukraine<br>03:52 Mitternacht: Europa<br>04:26 Mitternacht: Nvidia<br>05:07 Mitternacht: Nahost<br>05:46 Mitternacht: Amerika, Asien, Afrika<br>06:37 Neu: Börsen in Asien<br>07:05 Neu: Salomonen und Australien<br>07:33 Neu: Ukraine-Krieg<br>08:06 Neu: Nahost<br>08:31 Neu: Amerika<br>09:25 Neu: Asien, Pazifik und Ausblick</p>]]></content:encoded>
-   <guid isPermaLink="false">marcs-nachrichten-2026-11-25-0530</guid>
-   <pubDate>Wed, 25 Nov 2026 05:49:39 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-25-0530.m4a" length="4961468" type="audio/x-m4a"/>
-   <itunes:duration>614</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-25-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
