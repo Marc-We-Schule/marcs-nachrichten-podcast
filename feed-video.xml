@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 25. Dezember (Video)</title>
+   <description>Waffenruhe in der Ukraine hält größtenteils, Trump will bald über Kuba entscheiden, Papst Leo ruft zum Frieden auf, noch ein Mensch in Jülich vermisst, neue Schätzung zu den Erdbeben in Venezuela.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-25-0530</guid>
+   <pubDate>Fri, 25 Dec 2026 05:40:09 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-25-0530.mp4" length="20610657" type="video/mp4"/>
+   <itunes:duration>822</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-25-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe 24. Dezember (Video)</title>
    <description>Die Waffenruhe in der Ukraine hält weitgehend, Trump will das Chipgesetz unterschreiben, Anschlag in Pakistan, Kamerabrillen-Verbot für Meta, Explosion in Jülich; dazu der Rückblick auf 24 Stunden.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-24-2000</guid>
