@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-26-0530",
+  "titel": "Morgenausgabe 26. Dezember",
+  "beschreibung": "Raketen auf Kiew nach dem Ende der Waffenruhe, neuer Luftraum-Vorfall in Finnland, Erdrutsche in Ecuador und Peru, US-Kriegsschiff vor Kuba, Wahlfavorit in Serbien, Krise der deutschen Industrie.",
+  "dauer": 809,
+  "groesse": 20202684,
+  "datum": "2026-12-26T05:39:50+01:00"
+ },
+ {
   "id": "2026-12-25-2000",
   "titel": "Abendausgabe 25. Dezember",
   "beschreibung": "Russischer Marschflugkörper über Finnland abgeschossen, Waffenruhe in der Ukraine läuft aus, kaum Hoffnung in Jülich, Appelle von Papst Leo und König Charles, China droht wegen Chipgesetz; dazu der Rückblick auf 24 Stunden.",
@@ -310,13 +318,5 @@
   "dauer": 350,
   "groesse": 8688757,
   "datum": "2026-12-12T11:03:03+01:00"
- },
- {
-  "id": "2026-12-12-0530",
-  "titel": "Nachrichten 12.12.2026, 5:30",
-  "beschreibung": "Morgenausgabe: Feuerpausen und großer Gefangenenaustausch in der Ukraine, US-Stillstand abgewendet, Angriff auf Moschee in Milwaukee, AfD-Regierung will Verfassungsschutz-Akten, Datenklau bei Fluggesellschaften, Lieberman gegen Siedlergewalt, älteste Frau der Welt gestorben, Joshua schlägt Fury. KI-Stimme.",
-  "dauer": 404,
-  "groesse": 9912596,
-  "datum": "2026-12-12T05:38:23+01:00"
  }
 ]

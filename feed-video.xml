@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 26. Dezember (Video)</title>
+   <description>Raketen auf Kiew nach dem Ende der Waffenruhe, neuer Luftraum-Vorfall in Finnland, Erdrutsche in Ecuador und Peru, US-Kriegsschiff vor Kuba, Wahlfavorit in Serbien, Krise der deutschen Industrie.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-26-0530</guid>
+   <pubDate>Sat, 26 Dec 2026 05:39:50 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-26-0530.mp4" length="20202684" type="video/mp4"/>
+   <itunes:duration>809</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-26-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe 25. Dezember (Video)</title>
    <description>Russischer Marschflugkörper über Finnland abgeschossen, Waffenruhe in der Ukraine läuft aus, kaum Hoffnung in Jülich, Appelle von Papst Leo und König Charles, China droht wegen Chipgesetz; dazu der Rückblick auf 24 Stunden.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-25-2000</guid>
@@ -361,15 +370,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-12-1100.mp4" length="8688757" type="video/mp4"/>
    <itunes:duration>350</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-12-1100.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 12.12.2026, 5:30 (Video)</title>
-   <description>Morgenausgabe: Feuerpausen und großer Gefangenenaustausch in der Ukraine, US-Stillstand abgewendet, Angriff auf Moschee in Milwaukee, AfD-Regierung will Verfassungsschutz-Akten, Datenklau bei Fluggesellschaften, Lieberman gegen Siedlergewalt, älteste Frau der Welt gestorben, Joshua schlägt Fury. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-12-0530</guid>
-   <pubDate>Sat, 12 Dec 2026 05:38:23 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-12-0530.mp4" length="9912596" type="video/mp4"/>
-   <itunes:duration>404</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-12-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
