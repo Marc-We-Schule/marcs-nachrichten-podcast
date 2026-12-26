@@ -27,6 +27,11 @@ audio,video{width:100%;margin-top:6px;border-radius:10px;background:#000}
 .kap span{color:var(--mut);margin-right:8px;font-variant-numeric:tabular-nums}
 details summary{cursor:pointer;font-weight:600}
 .fehler{color:var(--acc)}
+.suche input{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+.treffer{list-style:none;margin:8px 0 0;padding:0;font-size:14px}
+.treffer li{padding:9px 4px;border-top:1px solid var(--line);cursor:pointer}.treffer li:hover{background:var(--bg)}
+.treffer small{display:block;color:var(--mut)}
+.quellen{margin-top:8px;font-size:14px}.quellen div{padding:2px 0}
 </style>
 </head>
 <body>
@@ -40,6 +45,12 @@ details summary{cursor:pointer;font-weight:600}
   <p class="mut"><b>iPhone (Apple Podcasts):</b> Mediathek → „…“ → „Sendung per URL folgen“ → Adresse einfügen.<br>
   <b>Android:</b> zum Beispiel die App AntennaPod (kostenlos): Menü → „+ Add Podcast“ → „Add by RSS address“ → Adresse einfügen. Pocket Casts und Podcast Addict gehen auch.</p>
  </details>
+</div>
+<div class="card suche">
+ <h2>Suche in allen Folgen</h2>
+ <input id="suchfeld" type="search" placeholder="Zum Beispiel Kuba, Ebola oder Haushalt" autocomplete="off" aria-label="Suche in allen Folgen">
+ <p class="mut" id="suchstatus"></p>
+ <ul class="treffer" id="treffer"></ul>
 </div>
 <div id="liste"><p class="mut">Folgen werden geladen …</p></div>
 <noscript><p>Ohne JavaScript: Die Audiodateien liegen im Ordner <a href="folgen/">folgen</a>.</p></noscript>
@@ -58,9 +69,12 @@ function pauseAlle(ausser){document.querySelectorAll("audio,video").forEach(p=>{
 function baue(f,hatVideo){
  const c=document.createElement("div");c.className="card";
  const brenn=/brennpunkt/.test(f.id);
- c.innerHTML=`<h2></h2><div class="mut"></div><p></p><div class="seg"><button data-m="audio">🎧 Audio</button><button data-m="video">🎬 Video</button></div><div class="player"></div><ul class="kap"></ul>`;
+ c.innerHTML=`<h2></h2><div class="mut"></div><p></p><div class="seg"><button data-m="audio">🎧 Audio</button><button data-m="video">🎬 Video</button></div><div class="player"></div><ul class="kap"></ul><details class="quellen" hidden><summary>Quellen dieser Ausgabe</summary></details>`;
+ c.dataset.id=f.id;
  $("h2",c).textContent=f.titel;if(brenn){const b=document.createElement("span");b.className="badge";b.textContent="Brennpunkt";$("h2",c).appendChild(b)}
  $(".mut",c).textContent=datum(f.datum)+" · "+zeit(f.dauer);$("p",c).textContent=f.beschreibung;
+ // Quellen (Medien, aus denen die Ausgabe berichtet) als Aufklappfeld; fehlt das Feld, bleibt es versteckt
+ if(f.quellen&&f.quellen.length){const q=$(".quellen",c);q.hidden=false;f.quellen.forEach(z=>{const d=document.createElement("div");d.textContent=z;q.appendChild(d)})}
  const vb=$('[data-m="video"]',c);if(!hatVideo){vb.disabled=true;vb.title="Zu dieser Folge gibt es kein Video"}
  let kapitel=null,player=null;
  async function zeigeKap(){if(kapitel===null){try{kapitel=(await lade("folgen/"+f.id+".chapters.json")).chapters||[]}catch(e){kapitel=[]}}
@@ -75,11 +89,45 @@ function baue(f,hatVideo){
   player.addEventListener("loadedmetadata",()=>{if(zeitpunkt)try{player.currentTime=Math.min(zeitpunkt,player.duration||zeitpunkt)}catch(e){}if(spielen)player.play()},{once:true});
   t.appendChild(player);zeigeKap()}
  c.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>setze(b.dataset.m,!!player&&!player.paused));
- c.setze=setze;return c}
+ c.setze=setze;
+ // Wird von der Suche benutzt: Folge öffnen, an die Kapitelzeit springen und abspielen
+ c.springe=(t)=>{if(!player)setze(wahl==="video"&&!vb.disabled?"video":"audio",false);
+  const p=player;const los=()=>{p.currentTime=t;p.play().catch(()=>{})};
+  if(p.readyState>=1)los();else p.addEventListener("loadedmetadata",los,{once:true})};
+ return c}
+// ---- Suche ----
+// Kapitel aller Folgen werden beim ersten Tippen geladen (eine kleine JSON-Datei je Folge) und gemerkt.
+let alleFolgen=[],kapitelCache=null;
+async function ladeKapitel(){
+ if(kapitelCache)return kapitelCache;
+ kapitelCache=Promise.all(alleFolgen.map(async f=>{try{return [f,(await lade("folgen/"+f.id+".chapters.json")).chapters||[]]}catch(e){return [f,[]]}}));
+ return kapitelCache}
+function norm(t){return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}  // ohne Groß/Klein und Akzente
+let suchTimer=null,suchNr=0;
+function sucheStarten(){clearTimeout(suchTimer);suchTimer=setTimeout(sucheAusfuehren,200)}
+async function sucheAusfuehren(){
+ const nr=++suchNr,q=norm($("#suchfeld").value.trim()),ul=$("#treffer"),st=$("#suchstatus");
+ ul.innerHTML="";
+ if(q.length<2){st.textContent="";return}
+ st.textContent="Suche läuft …";
+ const daten=await ladeKapitel();if(nr!==suchNr)return;  // veraltete Suche verwerfen
+ const treffer=[];
+ for(const [f,kap] of daten){
+  // 1) Kapitel, deren Überschrift den Suchbegriff enthält (mit Sprungzeit)
+  for(const k of kap){const t=k.title.replace(/^\d+\.\s*/,"");if(norm(t).includes(q))treffer.push({f,t,zeit:k.startTime})}
+  // 2) sonst Folge, deren Titel, Beschreibung oder Quellen ihn enthalten (ohne Sprungzeit)
+  if(!kap.some(k=>norm(k.title).includes(q))&&norm(f.titel+" "+f.beschreibung+" "+(f.quellen||[]).join(" ")).includes(q))treffer.push({f,t:f.titel,zeit:null})}
+ st.textContent=treffer.length?treffer.length+" Treffer"+(treffer.length>40?" (die ersten 40)":""):"Nichts gefunden (es gibt nur Folgen der letzten 30 Tage).";
+ treffer.slice(0,40).forEach(h=>{const li=document.createElement("li");li.textContent=h.t;
+  const sm=document.createElement("small");sm.textContent=h.f.titel+(h.zeit!==null?" · ab "+zeit(h.zeit):"");li.appendChild(sm);
+  li.onclick=()=>{const c=document.querySelector('.card[data-id="'+h.f.id+'"]');if(!c)return;
+   c.scrollIntoView({behavior:"smooth",block:"start"});if(h.zeit!==null)c.springe(h.zeit)};
+  ul.appendChild(li)})}
+$("#suchfeld").addEventListener("input",sucheStarten);
 (async()=>{
  const L=$("#liste");
  try{
-  const folgen=await lade("folgen.json");let videos=[];try{videos=await lade("videos.json")}catch(e){}
+  const folgen=await lade("folgen.json");alleFolgen=folgen;let videos=[];try{videos=await lade("videos.json")}catch(e){}
   const hat=new Set(videos.map(v=>v.id));L.innerHTML="";
   if(!folgen.length){L.innerHTML='<p class="mut">Noch keine Folgen.</p>';return}
   folgen.forEach((f,i)=>{const c=baue(f,hat.has(f.id));L.appendChild(c);

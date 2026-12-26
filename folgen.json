@@ -5,7 +5,19 @@
   "beschreibung": "Alles Wichtige vom 17. bis 26. Dezember in einer Folge, nach Themen geordnet: Ukraine, Russland und die NATO, Nahost, Kuba, USA und China, KI, AfD, neue Gesetze, Europa, Ebola, El Niño und mehr. Mit Einschätzung, Korrekturen und Ausblick.",
   "dauer": 3671,
   "groesse": 32211735,
-  "datum": "2026-12-27T00:26:48+01:00"
+  "datum": "2026-12-27T00:26:48+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, FAZ, Tagesspiegel, Spiegel, Deutschlandfunk",
+   "Österreich: ORF, Der Standard",
+   "Schweiz: SRF, NZZ",
+   "Großbritannien: BBC",
+   "Irland: RTÉ",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "Südkorea: Yonhap"
+  ]
  },
  {
   "id": "2026-12-26-2000",
@@ -13,7 +25,19 @@
   "beschreibung": "Ukraine nach der Waffenruhe, Polen fängt russisches Flugzeug ab, Kuba, Israel, Irak, Ebola, Rückführung nach Syrien und mehr. Dazu der Rückblick auf 24 Stunden.",
   "dauer": 1459,
   "groesse": 12708657,
-  "datum": "2026-12-26T20:12:39+01:00"
+  "datum": "2026-12-26T20:12:39+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, FAZ, Tagesspiegel, Spiegel, taz, Deutschlandfunk",
+   "Österreich: ORF, Der Standard",
+   "Schweiz: SRF, NZZ",
+   "Großbritannien: BBC",
+   "Irland: RTÉ",
+   "Frankreich: RFI, Le Figaro",
+   "Ukraine: Kyiv Independent",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "USA: PBS NewsHour"
+  ]
  },
  {
   "id": "2026-12-26-0530",
@@ -21,7 +45,22 @@
   "beschreibung": "Raketen auf Kiew nach dem Ende der Waffenruhe, neuer Luftraum-Vorfall in Finnland, Erdrutsche in Ecuador und Peru, US-Kriegsschiff vor Kuba, Wahlfavorit in Serbien, Krise der deutschen Industrie.",
   "dauer": 803,
   "groesse": 6996306,
-  "datum": "2026-12-26T05:39:50+01:00"
+  "datum": "2026-12-26T05:39:50+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, Tagesspiegel, FAZ, Deutschlandfunk",
+   "Österreich: ORF",
+   "Schweiz: NZZ",
+   "Großbritannien: BBC",
+   "Irland: RTÉ",
+   "Frankreich: Le Figaro, Le Monde",
+   "Ukraine: Kyiv Independent",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "Indien: The Hindu",
+   "Südkorea: Yonhap",
+   "Japan: Japan Times",
+   "Australien: ABC"
+  ]
  },
  {
   "id": "2026-12-25-2000",
@@ -29,7 +68,24 @@
   "beschreibung": "Russischer Marschflugkörper über Finnland abgeschossen, Waffenruhe in der Ukraine läuft aus, kaum Hoffnung in Jülich, Appelle von Papst Leo und König Charles, China droht wegen Chipgesetz; dazu der Rückblick auf 24 Stunden.",
   "dauer": 1372,
   "groesse": 11988559,
-  "datum": "2026-12-25T20:10:07+01:00"
+  "datum": "2026-12-25T20:10:07+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, FAZ, Tagesspiegel, Spiegel, Deutschlandfunk",
+   "Österreich: ORF, Der Standard",
+   "Schweiz: SRF, NZZ",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Frankreich: France 24, RFI",
+   "Ukraine: Kyiv Independent, Ukrainska Pravda",
+   "Russland (Exil): Meduza",
+   "Bosnien: Balkan Insight",
+   "Singapur: Straits Times",
+   "Hongkong: SCMP",
+   "Katar: Al Jazeera",
+   "Indien: The Hindu",
+   "Südkorea: Yonhap",
+   "Japan: Japan Times"
+  ]
  },
  {
   "id": "2026-12-25-0530",
@@ -37,7 +93,20 @@
   "beschreibung": "Waffenruhe in der Ukraine hält größtenteils, Trump will bald über Kuba entscheiden, Papst Leo ruft zum Frieden auf, noch ein Mensch in Jülich vermisst, neue Schätzung zu den Erdbeben in Venezuela.",
   "dauer": 816,
   "groesse": 7087118,
-  "datum": "2026-12-25T05:40:09+01:00"
+  "datum": "2026-12-25T05:40:09+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, FAZ, Tagesspiegel, Süddeutsche, Deutschlandfunk, Volksstimme/dpa, t-online",
+   "Österreich: ORF",
+   "Schweiz: SRF",
+   "Großbritannien: BBC",
+   "Frankreich: RFI",
+   "Singapur: Straits Times",
+   "Hongkong: SCMP",
+   "Katar: Al Jazeera",
+   "Südkorea: Yonhap",
+   "Japan: Japan Times",
+   "Kongo: Africanews"
+  ]
  },
  {
   "id": "2026-12-24-2000",
@@ -45,7 +114,21 @@
   "beschreibung": "Die Waffenruhe in der Ukraine hält weitgehend, Trump will das Chipgesetz unterschreiben, Anschlag in Pakistan, Kamerabrillen-Verbot für Meta, Explosion in Jülich; dazu der Rückblick auf 24 Stunden.",
   "dauer": 1616,
   "groesse": 14105573,
-  "datum": "2026-12-24T20:12:08+01:00"
+  "datum": "2026-12-24T20:12:08+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, FAZ, Deutschlandfunk, DW, taz",
+   "Österreich: ORF, Der Standard",
+   "Schweiz: SRF, NZZ",
+   "Großbritannien: BBC",
+   "Irland: RTÉ",
+   "Frankreich: Le Figaro, France 24",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews",
+   "Indien: The Hindu",
+   "Russland (Exil): Meduza",
+   "Südkorea: Yonhap"
+  ]
  },
  {
   "id": "2026-12-24-0530",
@@ -53,7 +136,20 @@
   "beschreibung": "Die Feuerpause in der Ukraine hat begonnen, USA und China verlängern die Zollpause, Pollard führt vorläufig die UN, Steinmeiers letzte Weihnachtsansprache, Bergleute in Bolivien gerettet.",
   "dauer": 734,
   "groesse": 6384120,
-  "datum": "2026-12-24T05:39:55+01:00"
+  "datum": "2026-12-24T05:39:55+01:00",
+  "quellen": [
+   "Deutschland: Spiegel, Tagesspiegel, Tagesschau, FAZ, Deutschlandfunk",
+   "Österreich: ORF, Der Standard",
+   "Schweiz: SRF",
+   "Großbritannien: BBC",
+   "Irland: RTÉ",
+   "Frankreich: France 24",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent",
+   "Südkorea: Yonhap"
+  ]
  },
  {
   "id": "2026-12-23-2000",
@@ -61,7 +157,16 @@
   "beschreibung": "Viele Tote vor der Feuerpause in der Ukraine, Flugobjekt über Finnland abgeschossen, FDP gegen die Brandmauer, Blockaden in Beirut, Frankreich wählt früher; dazu der Rückblick auf 24 Stunden.",
   "dauer": 1119,
   "groesse": 9766802,
-  "datum": "2026-12-23T20:08:28+01:00"
+  "datum": "2026-12-23T20:08:28+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, FAZ, Deutschlandfunk, DW",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "Singapur: Straits Times",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent",
+   "Russland (Exil): Meduza"
+  ]
  },
  {
   "id": "2026-12-23-0530",
@@ -69,7 +174,19 @@
   "beschreibung": "Angriffe auf Kiew vor der Feuerpause heute Abend, Trump und Eisenkot ohne Iran-Plan, Clint Eastwood gestorben, Drohnenverdacht in Serbien, Mordanklagen in Beirut.",
   "dauer": 756,
   "groesse": 6602001,
-  "datum": "2026-12-23T05:39:29+01:00"
+  "datum": "2026-12-23T05:39:29+01:00",
+  "quellen": [
+   "Deutschland: Tagesspiegel, FAZ, Spiegel, Tagesschau, Deutschlandfunk",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "Irland: RTÉ",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent",
+   "Südkorea: Yonhap",
+   "Japan: Japan Times"
+  ]
  },
  {
   "id": "2026-12-22-2000",
@@ -77,7 +194,17 @@
   "beschreibung": "Anschlag auf Drohnenzulieferer in Südbaden vereitelt, Kritik an Merz, Brückenangriffe vor der Feuerpause in der Ukraine, Eisenkot bei Trump, Jemen, Serbien; dazu der Rückblick auf 24 Stunden.",
   "dauer": 1342,
   "groesse": 11731964,
-  "datum": "2026-12-22T20:09:00+01:00"
+  "datum": "2026-12-22T20:09:00+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, Tagesspiegel, FAZ, Deutschlandfunk",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent",
+   "USA: New York Times"
+  ]
  },
  {
   "id": "2026-12-22-0530",
@@ -85,7 +212,15 @@
   "beschreibung": "Erstmals eine Frau an der UN-Spitze, Merz gegen AfD-Arbeitsgruppe, Iran greift Kuwait an, Eisenkot bei Trump, strengere US-Regeln für KI-Chips.",
   "dauer": 652,
   "groesse": 5661070,
-  "datum": "2026-12-22T05:39:32+01:00"
+  "datum": "2026-12-22T05:39:32+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, FAZ, Deutschlandfunk",
+   "Großbritannien: BBC",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent"
+  ]
  },
  {
   "id": "2026-12-21-2000",
@@ -93,7 +228,18 @@
   "beschreibung": "Serbiens Ex-Regierungschef festgenommen, Macron im Libanon, Eisenkot vor Trump-Treffen, keine Einigung bei AfD-Prüfung, Angriff an Schule in Mühlhausen; dazu der Rückblick auf 24 Stunden.",
   "dauer": 913,
   "groesse": 7964538,
-  "datum": "2026-12-21T20:08:37+01:00"
+  "datum": "2026-12-21T20:08:37+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Deutschlandfunk, FAZ, Tagesspiegel, Spiegel",
+   "Frankreich: Le Figaro, RFI, franceinfo",
+   "Großbritannien: BBC",
+   "Schweiz: SRF",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews",
+   "Ukraine: Ukrainska Pravda",
+   "Hongkong: SCMP"
+  ]
  },
  {
   "id": "2026-12-21-1100",
@@ -101,7 +247,16 @@
   "beschreibung": "Polen verhindert Brandanschlag, EU-Ermittler in Serbien, Barrot in Gaza, Festnahmen wegen Beiruter Hafenexplosion, SPD-Vorschlag zur AfD-Prüfung.",
   "dauer": 357,
   "groesse": 3061553,
-  "datum": "2026-12-21T11:11:28+01:00"
+  "datum": "2026-12-21T11:11:28+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel",
+   "Großbritannien: BBC",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent",
+   "Frankreich: France 24"
+  ]
  },
  {
   "id": "2026-12-21-0530",
@@ -109,7 +264,15 @@
   "beschreibung": "Neu seit gestern 20 Uhr: Weidels China-Kontakt, Ruf nach Lagezentrum gegen Sabotage, Rückendeckung für Dobrindt, Israels Frist für die Hamas, Libanon nach den Schüssen, Schiffe in Hormus getroffen, Trumps Friedhof, OpenAI stoppt KI-Experiment. Ausblick auf Montag.",
   "dauer": 417,
   "groesse": 3620218,
-  "datum": "2026-12-21T05:38:16+01:00"
+  "datum": "2026-12-21T05:38:16+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, Deutschlandfunk",
+   "Großbritannien: BBC",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Ukraine: Kyiv Independent",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-20-2000",
@@ -117,7 +280,15 @@
   "beschreibung": "Teil 1: neu seit 11 Uhr – Bahnverkehr zur Krim gestoppt, Hisbollah-Großdemonstration in Beirut, Anschlagspläne in Frankreich, Tanker vor Basra, Israel und Gaza-Milizen, Chip-Gesetze in den USA, Handball-EM-Finale verloren. Teil 2: Rückblick auf 24 Stunden. Ausblick.",
   "dauer": 557,
   "groesse": 4843677,
-  "datum": "2026-12-20T20:05:42+01:00"
+  "datum": "2026-12-20T20:05:42+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-20-wochenrueckblick",
@@ -125,7 +296,16 @@
   "beschreibung": "Die Woche: AfD-Prüfung und Streit um den Weg, Gefangenenaustausch und Rücktrittsangebot in der Ukraine, Russland unter Verdacht, Epstein-Gesetz, Nvidia-Skandal, Israels neue Regierung unter Druck, Golf, Deutschland und Europa. Dazu: Was war wichtig, was nur laut, Korrekturen, Quellenbilanz und Ausblick.",
   "dauer": 1034,
   "groesse": 9032986,
-  "datum": "2026-12-20T16:13:57+01:00"
+  "datum": "2026-12-20T16:13:57+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, FAZ, Deutschlandfunk, DW",
+   "Österreich: Der Standard, ORF",
+   "Großbritannien: BBC",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Ukraine: Kyiv Independent",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-20-1100",
@@ -133,7 +313,14 @@
   "beschreibung": "Neu seit 5:30: Großangriff auf die Krim-Brücke, Eisenkot will Gewalt nicht nachgeben, Berliner Gefährder bleibt in Gewahrsam, Huthi-Drohne trifft Dschidda, neun Hinrichtungen in Jordanien. Ausblick auf den Rest des Tages.",
   "dauer": 287,
   "groesse": 2500323,
-  "datum": "2026-12-20T11:08:33+01:00"
+  "datum": "2026-12-20T11:08:33+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, Deutschlandfunk",
+   "Österreich: Der Standard, ORF",
+   "Großbritannien: BBC",
+   "Singapur: Straits Times",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-20-0530",
@@ -141,7 +328,15 @@
   "beschreibung": "Neu seit gestern 20 Uhr: Netanjahu ruft zum Regierungssturz auf, 73.000 Demonstranten und über 600 Festnahmen in Frankreich, mehrere Verdachtsfälle gegen Weihnachtsmärkte, Streit um AfD-Prüfung, Kuba warnt die USA, Serbien bittet um Hilfe. Ausblick auf Sonntag.",
   "dauer": 437,
   "groesse": 3775401,
-  "datum": "2026-12-20T05:37:53+01:00"
+  "datum": "2026-12-20T05:37:53+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, Deutschlandfunk",
+   "Großbritannien: BBC",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Ukraine: Kyiv Independent",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-19-2000",
@@ -149,7 +344,15 @@
   "beschreibung": "Teil 1: neu seit 11 Uhr – Steinmeier beklagt Staatsversagen nach Breitscheidplatz-Anschlag, Islamist in Berlin festgenommen, Rumänien und USA verdächtigen Russland, Proteste in Frankreich, neue Spitzen bei Freien Wählern und SPD. Teil 2: Rückblick auf 24 Stunden. Ausblick auf Sonntag.",
   "dauer": 620,
   "groesse": 5349219,
-  "datum": "2026-12-19T20:06:23+01:00"
+  "datum": "2026-12-19T20:06:23+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, DW",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-19-1100",
@@ -157,7 +360,15 @@
   "beschreibung": "Neu seit 5:30: Großer israelischer Militäreinsatz im Westjordanland, Rumänien beschuldigt Russland, Oklahoma klagt wegen Epstein-Akten, Merz zum Breitscheidplatz-Jahrestag, Siegmund will an AfD-Arbeitsgruppe teilnehmen. Ausblick auf den Rest des Tages.",
   "dauer": 320,
   "groesse": 2774287,
-  "datum": "2026-12-19T11:08:12+01:00"
+  "datum": "2026-12-19T11:08:12+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, Deutschlandfunk",
+   "Österreich: Der Standard",
+   "Großbritannien: BBC",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-19-0530",
@@ -165,7 +376,14 @@
   "beschreibung": "Neu seit gestern 20 Uhr: 35 Jahre Haft für Mangione, Dobrindt bremst AfD-Arbeitsgruppe, ICE-Unfall in Brandenburg, zehn Jahre Breitscheidplatz, Trump droht Südkorea, Drohnen treffen Schiffe vor Rumänien, Frankreichs Haushalt. Ausblick auf Samstag.",
   "dauer": 580,
   "groesse": 5039882,
-  "datum": "2026-12-19T05:40:18+01:00"
+  "datum": "2026-12-19T05:40:18+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, Deutschlandfunk",
+   "Großbritannien: BBC",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Ukraine: Kyiv Independent"
+  ]
  },
  {
   "id": "2026-12-18-2000",
@@ -173,7 +391,15 @@
   "beschreibung": "Teil 1: neu seit 11 Uhr – Bundesrat beschließt Prüfung eines AfD-Verbots, Aigner nominiert, Iran-Diplomatie in Berlin, Erdbeben vor Japan, Saluschnyj tritt zurück, Handballerinnen im EM-Finale. Teil 2: Rückblick auf 24 Stunden. Ausblick auf Samstag.",
   "dauer": 738,
   "groesse": 6413977,
-  "datum": "2026-12-18T20:08:32+01:00"
+  "datum": "2026-12-18T20:08:32+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-18-1100",
@@ -181,7 +407,14 @@
   "beschreibung": "Zwischenstand: Bundesrat zur AfD-Prüfung, Spritpreisdeckel, Linke-Kandidatin fürs Präsidentenamt, Krim-Brücke, nach dem Epstein-Gesetz, Japans Zinsen, Proteste in Israel, Kurzmeldungen. KI-Stimme.",
   "dauer": 323,
   "groesse": 2805030,
-  "datum": "2026-12-18T11:08:19+01:00"
+  "datum": "2026-12-18T11:08:19+01:00",
+  "quellen": [
+   "Deutschland: Tagesspiegel, Tagesschau, Spiegel, Deutschlandfunk",
+   "Großbritannien: BBC",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-18-0530",
@@ -189,7 +422,14 @@
   "beschreibung": "Morgenausgabe: Epstein-Gesetz in Kraft, Streit um Nvidia in Trumps Regierung, USA mit Abwanderung, Proteste in Israel, Krim-Brücke, Bundesrat zur AfD-Prüfung, Reserve, Rente, Verbrenner vertagt, Kurzmeldungen. KI-Stimme.",
   "dauer": 379,
   "groesse": 3285211,
-  "datum": "2026-12-18T05:37:47+01:00"
+  "datum": "2026-12-18T05:37:47+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera"
+  ]
  },
  {
   "id": "2026-12-17-2000",
@@ -197,7 +437,14 @@
   "beschreibung": "Abendausgabe: Kongress überstimmt Trumps Epstein-Veto, EZB erhöht Zinsen, Rekordstrafe für TikTok, Burnham will Oberhaus abschaffen, Ukraine und Sanktionen, Tanker im Golf, Lutnick zu Nvidia, Raketen aus Israel, Grippewelle, Rückblick auf 24 Stunden. KI-Stimme.",
   "dauer": 540,
   "groesse": 4699519,
-  "datum": "2026-12-17T20:05:39+01:00"
+  "datum": "2026-12-17T20:05:39+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, Tagesspiegel, Deutschlandfunk",
+   "Großbritannien: BBC",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-17-1100",
@@ -205,7 +452,15 @@
   "beschreibung": "Zwischenstand: Trumps Veto gegen Epstein-Gesetz, Bewährung für Scheuer, Schwesig hinter der Koalition, Mietrecht, Angriffe auf Saporischschja, Ölpreis, Pflege, KI-Training vor dem EuGH, Kurzmeldungen. KI-Stimme.",
   "dauer": 344,
   "groesse": 3000103,
-  "datum": "2026-12-17T11:08:01+01:00"
+  "datum": "2026-12-17T11:08:01+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel",
+   "Großbritannien: BBC",
+   "Österreich: ORF",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-17-0530",
@@ -213,7 +468,14 @@
   "beschreibung": "Morgenausgabe: Heil als SPD-Co-Chef nominiert, EU-Gipfel ernennt neuen EZB-Chef, Selenskyj nennt Trump-Aussage Unsinn, vier UN-Soldaten tot, Google zahlt eine Milliarde, Kanada beschuldigt Iran, Le Pen scheitert, Guterres-Nachfolge offen, BAMF und Syrer, Kurzmeldungen. KI-Stimme.",
   "dauer": 411,
   "groesse": 3568950,
-  "datum": "2026-12-17T05:38:18+01:00"
+  "datum": "2026-12-17T05:38:18+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel",
+   "Ukraine: Kyiv Independent",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-16-2000",
@@ -221,7 +483,15 @@
   "beschreibung": "Abendausgabe: Landtag Sachsen-Anhalt für Kündigung der Rundfunkverträge, Schwesig will Heil, Gefangenenaustausch beendet, Macron widerspricht Trump, UN-Soldaten in Syrien getötet, Abkommen EU–Indien, Tanker im Golf, Klage gegen KI-Firmen, Rückblick auf 24 Stunden. KI-Stimme.",
   "dauer": 600,
   "groesse": 5234874,
-  "datum": "2026-12-16T20:07:07+01:00"
+  "datum": "2026-12-16T20:07:07+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-16-1100",
@@ -229,7 +499,14 @@
   "beschreibung": "Zwischenstand: mehr Tote nach Angriffen auf die Ukraine, Austausch geht weiter, USA und China bei Chips, Nvidia-Ermittlungen, Abkommen EU–Indien, Rundfunkverträge in Magdeburg, SPD, Breuer, Nordkorea, Kurzmeldungen. KI-Stimme.",
   "dauer": 404,
   "groesse": 3542886,
-  "datum": "2026-12-16T11:06:56+01:00"
+  "datum": "2026-12-16T11:06:56+01:00",
+  "quellen": [
+   "Deutschland: Spiegel, Tagesschau, Tagesspiegel",
+   "Österreich: Der Standard",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-16-0530",
@@ -237,7 +514,14 @@
   "beschreibung": "Morgenausgabe: G20-Erklärung ohne Klima und Ukraine, Selenskyj bietet Rücktritt an, Angriff auf Kiew, Anklage im Fall Pretti, Nvidia und Comey, Rigaer Straße, Energieverbrauch, Handball-Halbfinale, Kurzmeldungen. KI-Stimme.",
   "dauer": 466,
   "groesse": 4038097,
-  "datum": "2026-12-16T05:39:36+01:00"
+  "datum": "2026-12-16T05:39:36+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, FAZ",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera"
+  ]
  },
  {
   "id": "2026-12-15-2000",
@@ -245,7 +529,17 @@
   "beschreibung": "Abendausgabe: Siegmunds Remigrationsstelle, größter Gefangenenaustausch, G20-Streit um KI, EU-Parlament zu Verbrenner und EZB, Gesundheitsreform-Vorschläge, BGH zu Corona-Masken, Rigaer 94, Rückblick auf 24 Stunden. KI-Stimme.",
   "dauer": 624,
   "groesse": 5405102,
-  "datum": "2026-12-15T20:09:08+01:00"
+  "datum": "2026-12-15T20:09:08+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, FAZ, Spiegel, Deutschlandfunk",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "Singapur: Straits Times",
+   "Frankreich: Le Figaro",
+   "Österreich: ORF",
+   "Katar: Al Jazeera",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-15-1100",
@@ -253,7 +547,14 @@
   "beschreibung": "Zwischenstand: Siegmunds erste Regierungserklärung, Räumung Rigaer Straße, größter Gefangenenaustausch, Busfahrer in U-Haft, Trump beim G20-Dinner, Iran gegen Blockade, Venezuela, Nvidia, JFK. KI-Stimme.",
   "dauer": 364,
   "groesse": 3150186,
-  "datum": "2026-12-15T11:03:48+01:00"
+  "datum": "2026-12-15T11:03:48+01:00",
+  "quellen": [
+   "Deutschland: Tagesspiegel, Tagesschau, FAZ, Spiegel, Deutschlandfunk",
+   "Großbritannien: BBC",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-15-0530",
@@ -261,7 +562,15 @@
   "beschreibung": "Morgenausgabe: G20 – Europäer gegen Putin, Trump relativiert; Handelsabkommen mit Indien und Vietnam; Israel greift im Libanon an, Marokko schickt Botschafterin; Iran droht; Comey; Siegmunds Regierungserklärung, Rigaer Straße, Saturn. KI-Stimme.",
   "dauer": 424,
   "groesse": 3697746,
-  "datum": "2026-12-15T05:39:41+01:00"
+  "datum": "2026-12-15T05:39:41+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, Tagesspiegel",
+   "Großbritannien: BBC",
+   "USA: PBS NewsHour",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Japan: Japan Times"
+  ]
  },
  {
   "id": "2026-12-14-2000",
@@ -269,7 +578,16 @@
   "beschreibung": "Abendausgabe: Putin beim G20 per Video, Feuerpausen bestätigt, EU-Sanktionen und Schröder, BSW stützt AfD-Antrag, Eisenkot, Kolumbien, neue Euro-Scheine, Musterungszentrum, Mietrecht. Dazu Rückblick auf 24 Stunden. KI-Stimme.",
   "dauer": 596,
   "groesse": 5159295,
-  "datum": "2026-12-14T20:06:21+01:00"
+  "datum": "2026-12-14T20:06:21+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, FAZ",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "USA: PBS NewsHour",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-14-1100",
@@ -277,7 +595,17 @@
   "beschreibung": "Zwischenstand: 61 Tote nach Erdbeben in China, Israel beschließt Untersuchung zum 7. Oktober, EU-Sanktionspaket mit Sportverbot, Burnham wirft Russland Cyberangriff vor, Kuwait, Meta- und Microsoft-Störungen, Heil, Ifo, Mietrecht. KI-Stimme.",
   "dauer": 464,
   "groesse": 3986223,
-  "datum": "2026-12-14T11:04:17+01:00"
+  "datum": "2026-12-14T11:04:17+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, FAZ, Deutschlandfunk",
+   "Schweiz: NZZ",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Indien: The Hindu",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-14-0530",
@@ -285,7 +613,19 @@
   "beschreibung": "Morgenausgabe: Erdbeben in China, G20-Gipfel in Miami mit Putin per Video, Eisenkot bei Trump, Iran und Kuwait, Ermittlungen nach Busunglück, SPD-Arbeitnehmer für Heil, Bondi-Gedenken. KI-Stimme.",
   "dauer": 472,
   "groesse": 4101757,
-  "datum": "2026-12-14T05:39:01+01:00"
+  "datum": "2026-12-14T05:39:01+01:00",
+  "quellen": [
+   "Deutschland: Tagesspiegel, Tagesschau, Spiegel",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "USA: PBS NewsHour",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Indien: The Hindu",
+   "Japan: Japan Times",
+   "Ukraine: Kyiv Independent",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-13-2000",
@@ -293,7 +633,17 @@
   "beschreibung": "Abendausgabe: Zweiter Toter beim Busunglück auf der A24, 14 Tote in Serbien, Israel plant Untersuchung zum 7. Oktober, Tanker auf Minen in Hormus, Selenskyj gegen Russland beim G20, AfD-Streit, Mélenchon, neue Kardinäle. Dazu Rückblick auf 24 Stunden. KI-Stimme.",
   "dauer": 703,
   "groesse": 6104733,
-  "datum": "2026-12-13T20:06:56+01:00"
+  "datum": "2026-12-13T20:06:56+01:00",
+  "quellen": [
+   "Deutschland: FAZ, Tagesschau, Spiegel, Tagesspiegel",
+   "Schweiz: NZZ, SRF",
+   "Österreich: ORF",
+   "Singapur: Straits Times",
+   "USA: PBS NewsHour",
+   "Katar: Al Jazeera",
+   "Ukraine: Kyiv Independent",
+   "EU: Euronews"
+  ]
  },
  {
   "id": "2026-12-13-wochenrueckblick",
@@ -301,7 +651,10 @@
   "beschreibung": "Wochenrückblick 7. bis 13. Dezember: erste AfD-Regierung in Sachsen-Anhalt und die Folgen, SPD-Führungswechsel, Machtwechsel in Israel, Feuerpausen-Angebot für die Ukraine, US-Haushalt und Zinsen, Explosionen in Serbien, KI, Organspende und Pflege. Dazu: wichtig oder laut, Korrekturen, Quellenbilanz, Ausblick. KI-Stimme.",
   "dauer": 1174,
   "groesse": 10341388,
-  "datum": "2026-12-13T16:17:09+01:00"
+  "datum": "2026-12-13T16:17:09+01:00",
+  "quellen": [
+   "Grundlage: 20 Archiv-Einträge der Woche, Brennpunkt vom 8.12."
+  ]
  },
  {
   "id": "2026-12-13-1100",
@@ -309,7 +662,12 @@
   "beschreibung": "Zwischenstand: Flixbus-Unglück auf der A24, tödliche Schüsse in Berlin-Charlottenburg, Siegmund will Konferenz Mitteldeutschland, Sarmat-Rakete und Stromausfälle in der Ukraine, Opfer in Serbien, Stichwahlen und Golfplatz in den USA. KI-Stimme.",
   "dauer": 393,
   "groesse": 3400564,
-  "datum": "2026-12-13T11:07:56+01:00"
+  "datum": "2026-12-13T11:07:56+01:00",
+  "quellen": [
+   "Deutschland: Tagesspiegel, Tagesschau, Spiegel, FAZ, Deutschlandfunk",
+   "Österreich: ORF",
+   "Ukraine: Kyiv Independent"
+  ]
  },
  {
   "id": "2026-12-13-0530",
@@ -317,7 +675,13 @@
   "beschreibung": "Morgenausgabe: Zusammenstöße in Tel Aviv, Staatstrauer in Serbien, Burkhard Jung für die SPD-Spitze?, Trump unterschreibt Haushalt, Putin nur virtuell beim G20, Freihandel Kanada-Indien, Ortega im Krankenhaus. KI-Stimme.",
   "dauer": 289,
   "groesse": 2483573,
-  "datum": "2026-12-13T05:38:04+01:00"
+  "datum": "2026-12-13T05:38:04+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Deutschlandfunk",
+   "Österreich: ORF",
+   "Katar: Al Jazeera",
+   "Ukraine: Kyiv Independent"
+  ]
  },
  {
   "id": "2026-12-12-2000",
@@ -325,7 +689,14 @@
   "beschreibung": "Abendausgabe: Elf Tote nach Explosionen in Serbien, 130.000 bei Demos gegen die AfD, Schwesig nominiert, belgische Regierung zurückgetreten, Trump drängt Selenskyj nach Moskau, Prosor nach Washington, Puigdemont; Rückblick auf 24 Stunden. KI-Stimme.",
   "dauer": 435,
   "groesse": 3734902,
-  "datum": "2026-12-12T20:05:44+01:00"
+  "datum": "2026-12-12T20:05:44+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, Deutschlandfunk",
+   "Österreich: ORF",
+   "EU: Euronews",
+   "Katar: Al Jazeera",
+   "Ukraine: Kyiv Independent"
+  ]
  },
  {
   "id": "2026-12-12-1100",
@@ -333,7 +704,13 @@
   "beschreibung": "Zwischenstand: Explosion in Sprengstofffabrik bei Belgrad, Demonstrationen gegen AfD-Regierung, SPD-Führung, Trumps Atomdeal mit Saudi-Arabien, Puigdemont zurück, Emissionshandel, Ukraine. KI-Stimme.",
   "dauer": 344,
   "groesse": 2933370,
-  "datum": "2026-12-12T11:03:03+01:00"
+  "datum": "2026-12-12T11:03:03+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel, Deutschlandfunk",
+   "Österreich: ORF",
+   "Katar: Al Jazeera",
+   "Ukraine: Kyiv Independent"
+  ]
  },
  {
   "id": "2026-12-12-0530",
@@ -341,7 +718,15 @@
   "beschreibung": "Morgenausgabe: Feuerpausen und großer Gefangenenaustausch in der Ukraine, US-Stillstand abgewendet, Angriff auf Moschee in Milwaukee, AfD-Regierung will Verfassungsschutz-Akten, Datenklau bei Fluggesellschaften, Lieberman gegen Siedlergewalt, älteste Frau der Welt gestorben, Joshua schlägt Fury. KI-Stimme.",
   "dauer": 398,
   "groesse": 3418980,
-  "datum": "2026-12-12T05:38:23+01:00"
+  "datum": "2026-12-12T05:38:23+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, MDR, Spiegel, FAZ, Deutschlandfunk",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "Katar: Al Jazeera",
+   "USA: PBS NewsHour",
+   "Ukraine: Kyiv Independent"
+  ]
  },
  {
   "id": "2026-12-11-2000",
@@ -349,7 +734,16 @@
   "beschreibung": "Abendausgabe: Klingbeil gibt SPD-Vorsitz ab, Autobombe in Kiew, Feuerpausen-Zusage Putins, EU-Sanktionen, Pflegereform und Spritpreisdeckel beschlossen, Merz lädt Eisenkot ein, Köln, Passdaten-Leck, US-Haushalt; Rückblick auf 24 Stunden. KI-Stimme.",
   "dauer": 705,
   "groesse": 6029234,
-  "datum": "2026-12-11T20:06:39+01:00"
+  "datum": "2026-12-11T20:06:39+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Katar: Al Jazeera",
+   "Ukraine: Kyiv Independent",
+   "Singapur: Straits Times"
+  ]
  },
  {
   "id": "2026-12-11-1100",
@@ -357,7 +751,15 @@
   "beschreibung": "Zwischenstand: CDU für Mohring-Ausschluss, Siegmund spottet über MPK, Hubig zu AfD-Verbot, Pflegereform, Kurssturz und gestopptes Rechenzentrum für Anthropic, Netanjahu ruft zu Protest, Explosion in Kiew, Wort des Jahres, Zyklon auf den Malediven. KI-Stimme.",
   "dauer": 495,
   "groesse": 4284943,
-  "datum": "2026-12-11T11:04:38+01:00"
+  "datum": "2026-12-11T11:04:38+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, Tagesspiegel, taz",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Katar: Al Jazeera",
+   "Ukraine: Kyiv Independent"
+  ]
  },
  {
   "id": "2026-12-11-0530",
@@ -365,7 +767,14 @@
   "beschreibung": "Morgenausgabe: Eisenkot löst Netanjahu ab, von der Leyen ohne dritte Amtszeit, US-Haus gegen Iran-Krieg und Haushaltsfrist, Anthropic sieht höhere KI-Risiken, Nvidia und Wall Street, SPD-Vorsitz, Ukraine, Fluglärm und Pflege, Rushdie, Don McLean, Sport. KI-Stimme.",
   "dauer": 591,
   "groesse": 5081020,
-  "datum": "2026-12-11T05:50:26+01:00"
+  "datum": "2026-12-11T05:50:26+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Deutschlandfunk",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "Katar: Al Jazeera",
+   "Ukraine: Kyiv Independent"
+  ]
  },
  {
   "id": "2026-12-10-2000",
@@ -373,7 +782,17 @@
   "beschreibung": "Abendausgabe: Israel stimmt über Eisenkot ab, erste MPK mit Siegmund, Haushaltssperre und Rundfunk in Sachsen-Anhalt, Time-Person des Jahres Amodei (Anthropic), Nobelpreise, US-Inflation und Zölle, Ökostrom und Baurecht, Wirecard, Putin, Libanon; Rückblick auf 24 Stunden. KI-Stimme.",
   "dauer": 915,
   "groesse": 7893591,
-  "datum": "2026-12-10T20:11:04+01:00"
+  "datum": "2026-12-10T20:11:04+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel, Deutschlandfunk, taz",
+   "Österreich: ORF, Der Standard",
+   "Schweiz: SRF",
+   "EU: Euronews",
+   "Katar: Al Jazeera",
+   "USA: PBS NewsHour, New York Times",
+   "Indien: The Hindu",
+   "Kanada: Globe and Mail"
+  ]
  },
  {
   "id": "2026-12-10-1100",
@@ -381,7 +800,14 @@
   "beschreibung": "Zwischenstand: Eisenkots Kabinett, Siegmund bei der Ministerpräsidentenkonferenz, Mohring, Inflation 2,6 Prozent, Trump gegen die Notenbank, Passdaten-Lücke, Organspende, EU-Truppenverlegung, Kaliningrad, Nigeria, Nordkorea, China. KI-Stimme.",
   "dauer": 411,
   "groesse": 3532961,
-  "datum": "2026-12-10T11:04:03+01:00"
+  "datum": "2026-12-10T11:04:03+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, FAZ, Deutschlandfunk",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Katar: Al Jazeera"
+  ]
  },
  {
   "id": "2026-12-10-0530",
@@ -389,7 +815,15 @@
   "beschreibung": "Morgenausgabe: Widerspruchslösung bei der Organspende, Siegmund bei der Ministerpräsidentenkonferenz, Abstimmung in Israel, US-Zinsen, Nvidia, FBI-Chef in Moskau, digitaler Euro, Kolumbien, Jemen, Libanon, Rekord-November, Champions League. KI-Stimme.",
   "dauer": 513,
   "groesse": 4426966,
-  "datum": "2026-12-10T05:49:23+01:00"
+  "datum": "2026-12-10T05:49:23+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, Deutschlandfunk",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Katar: Al Jazeera",
+   "Ukraine: Kyiv Independent"
+  ]
  },
  {
   "id": "2026-12-09-2000",
@@ -397,7 +831,16 @@
   "beschreibung": "Abendausgabe: Merz unter Druck im Bundestag, AfD-Regierung will Rundfunkverträge kündigen, Schwesig kandidiert für SPD-Vorsitz, Eisenkot einigt sich mit Ultraorthodoxen, US-Haushalt, neue Bundeswehr-Struktur, DIW, Jemen, Ukraine; Rückblick auf 24 Stunden. KI-Stimme.",
   "dauer": 646,
   "groesse": 5577169,
-  "datum": "2026-12-09T20:07:47+01:00"
+  "datum": "2026-12-09T20:07:47+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Deutschlandfunk, Spiegel, Tagesspiegel",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Ukraine: Kyiv Independent"
+  ]
  },
  {
   "id": "2026-12-09-1100",
@@ -405,7 +848,16 @@
   "beschreibung": "Zwischenstand: Siegmund nennt Migration als erstes Thema, Debatte um AfD-Verbot, Israel stimmt morgen ab, neuer Schweizer Bundesrat Chiesa, Exporte und VW, Trump und die Notenbank, Iran, Libanon, Nordkorea, Afghanistan, Indien, Sydney, Pressefreiheit, Handball. KI-Stimme.",
   "dauer": 483,
   "groesse": 4163090,
-  "datum": "2026-12-09T11:04:00+01:00"
+  "datum": "2026-12-09T11:04:00+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Deutschlandfunk, Tagesspiegel, FAZ, Spiegel",
+   "Österreich: ORF",
+   "Schweiz: SRF",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times"
+  ]
  },
  {
   "id": "2026-12-09-0530",
@@ -413,7 +865,16 @@
   "beschreibung": "Morgenausgabe: Erste Sitzung der AfD-Regierung in Sachsen-Anhalt und bundesweite Proteste, Mohring-Ausschluss, Huthi-Angriff auf Riad, Israel, US-Haushalt, Iran, Afghanistan, Anthropic und Verschlüsselung, Ukraine-Gespräche, Kriegsdienstverweigerer, Champions League. KI-Stimme.",
   "dauer": 584,
   "groesse": 5051440,
-  "datum": "2026-12-09T05:48:59+01:00"
+  "datum": "2026-12-09T05:48:59+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Deutschlandfunk, Spiegel",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera",
+   "EU: Euronews",
+   "Indien: The Hindu",
+   "Ukraine: Kyiv Independent",
+   "Argentinien: Infobae"
+  ]
  },
  {
   "id": "2026-12-08-2000",
@@ -421,7 +882,19 @@
   "beschreibung": "Abendausgabe: Sachsen-Anhalt hat eine AfD-Regierung, Reaktionen aus dem In- und Ausland, Israel, US-Haushaltsstreit, Nvidia, Iran, Frankreich, Ukraine, Bundesverfassungsgericht, Firmenpleiten, KI, Nigeria; Rückblick auf 24 Stunden. KI-Stimme.",
   "dauer": 990,
   "groesse": 8639438,
-  "datum": "2026-12-08T22:27:29+01:00"
+  "datum": "2026-12-08T22:27:29+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Deutschlandfunk, taz",
+   "Österreich: ORF",
+   "Schweiz: SRF, NZZ",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Ukraine: Kyiv Independent",
+   "Argentinien: Infobae",
+   "USA: New York Times (nur Kurztext)"
+  ]
  },
  {
   "id": "2026-12-08-1340-brennpunkt",
@@ -437,7 +910,15 @@
   "beschreibung": "Sachsen-Anhalt: Siegmund scheitert im ersten Wahlgang um eine Stimme; Katar beschuldigt Iran; Pentagon-Plan; Cyberangriffe; Pakistan; KI; Welt.",
   "dauer": 296,
   "groesse": 2524203,
-  "datum": "2026-12-08T11:03:37+01:00"
+  "datum": "2026-12-08T11:03:37+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, FAZ",
+   "Österreich: ORF, Der Standard",
+   "Schweiz: SRF",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Katar: Al Jazeera"
+  ]
  },
  {
   "id": "2026-12-08-0530",
@@ -445,7 +926,16 @@
   "beschreibung": "Sachsen-Anhalt wählt heute; Trump droht mit Truppenabzug; Rente verschoben; Cyberangriffe; Nvidia; britisches Social-Media-Verbot; Welt; Wirtschaft und Wissenschaft.",
   "dauer": 348,
   "groesse": 2973054,
-  "datum": "2026-12-08T05:48:50+01:00"
+  "datum": "2026-12-08T05:48:50+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel",
+   "Schweiz: SRF",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent",
+   "USA: PBS",
+   "Katar: Al Jazeera",
+   "Japan: Japan Times"
+  ]
  },
  {
   "id": "2026-12-07-2000",
@@ -453,7 +943,14 @@
   "beschreibung": "Teil 1: SPD und Grüne stützen Zieschang; Audi streicht Stellen; Rente; Israel; Ukraine; Jemen; Nvidia und Tesla; Urteile und Umfrage; Welt. Teil 2: Rückblick auf 24 Stunden.",
   "dauer": 495,
   "groesse": 4251514,
-  "datum": "2026-12-07T20:06:32+01:00"
+  "datum": "2026-12-07T20:06:32+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, DW",
+   "Österreich: Der Standard",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Katar: Al Jazeera"
+  ]
  },
  {
   "id": "2026-12-07-1100",
@@ -461,7 +958,19 @@
   "beschreibung": "Sachsen-Anhalt: Nein-Stimme im dritten Wahlgang; Israel: Abstimmung frühestens Donnerstag; BND hilft Ukraine bei Zielen; Amodei für KI-Pause mit China; Cyberangriffe; Gastanker; Steinmeier; Selenskyj; Welt.",
   "dauer": 354,
   "groesse": 3029316,
-  "datum": "2026-12-07T11:04:20+01:00"
+  "datum": "2026-12-07T11:04:20+01:00",
+  "quellen": [
+   "Deutschland: Spiegel, FAZ",
+   "Österreich: ORF, Der Standard",
+   "Schweiz: NZZ",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent",
+   "Katar: Al Jazeera",
+   "Pakistan: Dawn",
+   "Singapur: Straits Times",
+   "Japan: Japan Times"
+  ]
  },
  {
   "id": "2026-12-07-0530",
@@ -469,7 +978,17 @@
   "beschreibung": "Eisenkot meldet Regierung; USA schossen eigenen Jet ab; CDU nominiert Zieschang; NSA erwägt Regeln für KI-Kryptografie; Nordzypern; Nigeria und Pakistan; Kallas und EU-Friedensrahmen; Börse, Sipri, Zinsen; Tornados und mehr; Handball.",
   "dauer": 447,
   "groesse": 3864244,
-  "datum": "2026-12-07T05:50:20+01:00"
+  "datum": "2026-12-07T05:50:20+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Deutschlandfunk (Kurztext)",
+   "Österreich: ORF, Der Standard",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "USA: PBS",
+   "Katar: Al Jazeera",
+   "Pakistan: Dawn",
+   "Japan: Japan Times"
+  ]
  },
  {
   "id": "2026-12-06-2000",
@@ -477,7 +996,17 @@
   "beschreibung": "Teil 1: Sachsen-Anhalt, CDU will eigenen Kandidaten; Eisenkot vor dem Ziel; Drohne trifft Turm in Riad; Selenskyj in London; Nigeria; Gambia; Le Pen und Feijóo; Steinmeier in Israel; weitere Meldungen; Sport. Teil 2: Rückblick auf 24 Stunden.",
   "dauer": 620,
   "groesse": 5346326,
-  "datum": "2026-12-06T20:07:50+01:00"
+  "datum": "2026-12-06T20:07:50+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel (Rückblick)",
+   "Österreich: ORF, Der Standard",
+   "Schweiz: NZZ",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "USA: PBS",
+   "Singapur: Straits Times",
+   "Katar: Al Jazeera"
+  ]
  },
  {
   "id": "2026-12-06-wochenrueckblick",
@@ -485,7 +1014,10 @@
   "beschreibung": "Die Woche: Angriffe auf die Ukraine, Eisenkot gegen Netanjahu, Iran-Krieg, Nvidia-Affäre, Verschlüsselung und Bitcoin, Sachsen-Anhalt vor der Wahl, Rente und Autowerke, Grüne und BSW, Europa, USA, Unglücke, Abschiede; was wichtig war und was nur laut, Korrekturen, Quellenbilanz, Ausblick.",
   "dauer": 923,
   "groesse": 8032948,
-  "datum": "2026-12-06T16:10:27+01:00"
+  "datum": "2026-12-06T16:10:27+01:00",
+  "quellen": [
+   "Grundlage: 23 Archiv-Einträge der Woche"
+  ]
  },
  {
   "id": "2026-12-06-1100",
@@ -493,7 +1025,18 @@
   "beschreibung": "Israel tötet Hamas-Militärchef; Verschlüsselungs-Warnung und Bitcoin-Einbruch; Eisenkots Frist; fünf Tote in Saporischschja; Wadephul in Pakistan; Sachsen-Anhalt; Libanon; Meloni und Le Pen, Nordzypern; Bondi; weitere Meldungen und Sport.",
   "dauer": 432,
   "groesse": 3688353,
-  "datum": "2026-12-06T11:04:16+01:00"
+  "datum": "2026-12-06T11:04:16+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel, Deutschlandfunk (Kurztext)",
+   "Österreich: ORF",
+   "Schweiz: SRF",
+   "Großbritannien: BBC",
+   "Irland: RTÉ",
+   "EU: Euronews",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Japan: Japan Times"
+  ]
  },
  {
   "id": "2026-12-06-0530",
@@ -501,7 +1044,19 @@
   "beschreibung": "Fort-Hood-Attentäter hingerichtet; Pakistan: Geiselnahme an Mine beendet; Israel: Eisenkots Frist endet heute; CIA-Chef zu Putin, Iran und Nvidia; Tanker und Huthi-Rakete; Sachsen-Anhalt vor der Wahl; Feuerpause in Saporischschja; Grüne, BSW, New York, Kurzmeldungen, Sport.",
   "dauer": 609,
   "groesse": 5257139,
-  "datum": "2026-12-06T05:52:53+01:00"
+  "datum": "2026-12-06T05:52:53+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel, taz, Deutschlandfunk (Kurztext)",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "Irland: Irish Times",
+   "Ukraine: Kyiv Independent",
+   "Katar: Al Jazeera",
+   "Pakistan: Dawn",
+   "Indien: The Hindu",
+   "Singapur: Straits Times",
+   "Japan: Japan Times"
+  ]
  },
  {
   "id": "2026-12-05-2000",
@@ -509,7 +1064,15 @@
   "beschreibung": "Teil 1: Pakistan, acht Tote an Mine; Grüne bestätigen Spitze, Basis setzt Vermögensteuer durch; Mercedes behält Werke; neuer CDU-Chef in Sachsen-Anhalt; Ukraine; OpenAI und Anthropic; Nahost; Nigeria, Gambia, Venezuela; DOSB. Teil 2: Rückblick. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md",
   "dauer": 415,
   "groesse": 3573237,
-  "datum": "2026-12-05T20:06:26+01:00"
+  "datum": "2026-12-05T20:06:26+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "USA: PBS NewsHour",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times"
+  ]
  },
  {
   "id": "2026-12-05-1100",
@@ -517,7 +1080,16 @@
   "beschreibung": "Pakistan: Tote und Geiseln an Mine; Hormus: Iran spricht von Eigenbeschuss; Kiew am Trauertag; Grüne kippen Satzung; BSW verliert Spender; Rente; Gambia wählt; KI-Warnungen; Jemen, Korea, Stallone. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md",
   "dauer": 304,
   "groesse": 2588540,
-  "datum": "2026-12-05T11:03:32+01:00"
+  "datum": "2026-12-05T11:03:32+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel",
+   "Österreich: Der Standard",
+   "Großbritannien: BBC",
+   "Katar: Al Jazeera",
+   "Indien: The Hindu",
+   "Singapur: Straits Times",
+   "Südkorea: Yonhap"
+  ]
  },
  {
   "id": "2026-12-05-0530",
@@ -525,7 +1097,17 @@
   "beschreibung": "Nvidia verschiebt Quartalsbericht; Fort-Hood-Hinrichtung heute; F-16 bei Hormus abgestürzt; Raketen auf Kiew; Ralph Siegel gestorben; Tunnelbrand in China; Geiseln in Pakistan; Deutschland, USA, Asien, Sport. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md",
   "dauer": 363,
   "groesse": 3093563,
-  "datum": "2026-12-05T05:48:39+01:00"
+  "datum": "2026-12-05T05:48:39+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "Katar: Al Jazeera",
+   "Indien: The Hindu",
+   "Singapur: Straits Times",
+   "Japan: Japan Times"
+  ]
  },
  {
   "id": "2026-12-04-2000",
@@ -533,7 +1115,17 @@
   "beschreibung": "Teil 1: US-Arbeitsmarkt schrumpft, Nvidia fällt; Sarow: Pulverladung explodiert; Eisenkot will Regierung nächste Woche; Schattenflotte; Kiew, Breuer, G20; Sachsen-Anhalt; Grüne; Bolton, Lagarde; Cannabis; Michael Caine gestorben. Teil 2: Rückblick. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md",
   "dauer": 482,
   "groesse": 4113780,
-  "datum": "2026-12-04T20:07:40+01:00"
+  "datum": "2026-12-04T20:07:40+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, Tagesspiegel, taz",
+   "Schweiz: NZZ",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent",
+   "USA: PBS NewsHour",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times"
+  ]
  },
  {
   "id": "2026-12-04-1100",
@@ -541,7 +1133,17 @@
   "beschreibung": "Russland: fünf Tote im Atomforschungszentrum Sarow; Papua: mindestens 62 Tote; Trump rückt von Huang ab; Eisenkot optimistisch; CDU gegen Grimm-Benne; Grünen-Parteitag; Kfz-Steuer, Wohnungsbau, Ultranet, Hacker; Yoon-Strafe verkürzt; Europa und Welt. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md",
   "dauer": 403,
   "groesse": 3477762,
-  "datum": "2026-12-04T11:04:18+01:00"
+  "datum": "2026-12-04T11:04:18+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel, taz",
+   "Österreich: ORF",
+   "Schweiz: NZZ",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Südkorea: Yonhap"
+  ]
  },
  {
   "id": "2026-12-04-0530",
@@ -549,7 +1151,22 @@
   "beschreibung": "Israel: Eisenkot kurz vor Regierung; Nvidia: Huang entschuldigt sich, Trump will Ende der Ermittlungen; Ukraine: schnellere IRIS-T-Lieferung, Kreml droht Polen; Estland und die Ostsee; González zurück in Venezuela; AfD leitet Verfassungsschutz-Kontrolle; Deutschland, USA, Nahost, Welt, Kurioses. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md",
   "dauer": 495,
   "groesse": 4268980,
-  "datum": "2026-12-04T05:49:36+01:00"
+  "datum": "2026-12-04T05:49:36+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "Frankreich: Le Figaro",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent",
+   "USA: PBS NewsHour",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Japan: Japan Times",
+   "Brasilien: Folha",
+   "Argentinien: Buenos Aires Times",
+   "Neuseeland: RNZ Pacific"
+  ]
  },
  {
   "id": "2026-12-03-2000",
@@ -557,7 +1174,17 @@
   "beschreibung": "Teil 1: Huang im Senat räumt Chip-Schmuggel ein; Ukraine 33 Tote, Pistorius auf Russisch; EU-Visa für Russen; Sachsen-Anhalt: Grimm-Benne gegen Siegmund; Masern- und Klimaurteil; Strompreis-Rekord; Bitcoin; Israel, Gaza, USA, Welt. Teil 2: Rückblick auf 24 Stunden. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md",
   "dauer": 802,
   "groesse": 6878931,
-  "datum": "2026-12-03T20:11:42+01:00"
+  "datum": "2026-12-03T20:11:42+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel, taz, Deutschlandfunk",
+   "Schweiz: NZZ",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "Katar: Al Jazeera",
+   "USA: PBS NewsHour",
+   "Singapur: Straits Times"
+  ]
  },
  {
   "id": "2026-12-03-1100",
@@ -565,7 +1192,24 @@
   "beschreibung": "Kiew: Einkaufszentrum getroffen, Botschafter einbestellt; NSA und Tech-Firmen warnen zur Verschlüsselung; Israel: Bennetts Abgeordnete laufen über; stärkster El Niño; Epstein-Gesetz; Bundespolizeichef in Moskau; Deutschland, Europa, Welt, Kultur. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md",
   "dauer": 777,
   "groesse": 6712217,
-  "datum": "2026-12-03T11:11:51+01:00"
+  "datum": "2026-12-03T11:11:51+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, FAZ, Spiegel, taz",
+   "Österreich: ORF",
+   "Schweiz: NZZ",
+   "Großbritannien: BBC",
+   "Frankreich: Le Figaro",
+   "Italien: Repubblica",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent",
+   "Lettland (Exil): Meduza",
+   "Katar: Al Jazeera",
+   "Indien: The Hindu",
+   "Singapur: Straits Times",
+   "Japan: Japan Times",
+   "Südkorea: Yonhap",
+   "Australien: SMH"
+  ]
  },
  {
   "id": "2026-12-03-0530",
@@ -573,7 +1217,22 @@
   "beschreibung": "Ukraine: mindestens 25 Tote am Mittwoch; Nvidia: Chefjurist widerspricht Huang; Israel: Bennett zieht rote Linie; Merkel warnt vor AfD-Ministerpräsident; November über zwei Grad wärmer; Sánchez, Fort Hood, Mauretanien, Riad, Welt, KI-Studie, Nachruf. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md",
   "dauer": 632,
   "groesse": 5460870,
-  "datum": "2026-12-03T05:49:48+01:00"
+  "datum": "2026-12-03T05:49:48+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, BR",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "Frankreich: Le Figaro, Le Monde",
+   "Ukraine: Kyiv Independent",
+   "Lettland (Exil): Meduza",
+   "USA: PBS NewsHour",
+   "Katar: Al Jazeera",
+   "Indien: The Hindu",
+   "Singapur: Straits Times",
+   "Japan: Japan Times",
+   "Argentinien: Buenos Aires Times",
+   "Neuseeland: RNZ Pacific"
+  ]
  },
  {
   "id": "2026-12-02-2000",
@@ -581,7 +1240,18 @@
   "beschreibung": "Teil 1: Kiew – deutsche Botschaft beschädigt; NATO-Streit; Spritpreisdeckel beschlossen; Epstein-Gesetz im Senat; Weltraumwaffen; Papst und Gaza; Sachsen-Anhalt; Nvidia; Welt und Europa kurz. Teil 2: Rückblick auf 24 Stunden. Neue Stimme: Brian. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md",
   "dauer": 826,
   "groesse": 7161854,
-  "datum": "2026-12-02T20:09:37+01:00"
+  "datum": "2026-12-02T20:09:37+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, DW, Deutschlandfunk (Kurztext)",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Ukraine: Kyiv Independent",
+   "Lettland (Exil): Meduza",
+   "USA: PBS NewsHour",
+   "Kanada: Globe and Mail",
+   "Katar: Al Jazeera"
+  ]
  },
  {
   "id": "2026-12-02-1100",
@@ -589,7 +1259,21 @@
   "beschreibung": "Charkiw: Tote am Busbahnhof; Nvidia: neue Vorwürfe; Spritpreisdeckel jetzt mit Autobahn; Mauretanien: mindestens 224 Tote; NATO-Treffen; Sachsen-Anhalt vor möglicher AfD-Regierung; Westjordanland, Iran, Jemen, Sudan; Asien, KI, Wirtschaft. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md",
   "dauer": 747,
   "groesse": 6076006,
-  "datum": "2026-12-02T11:05:57+01:00"
+  "datum": "2026-12-02T11:05:57+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, FAZ, Spiegel, Deutschlandfunk (Kurztext)",
+   "Österreich: Der Standard",
+   "Schweiz: SRF",
+   "Frankreich: Le Figaro, France 24 (Kurztext)",
+   "Spanien: El País",
+   "Großbritannien: BBC",
+   "EU: Euronews",
+   "Estland: ERR News",
+   "Ukraine: Kyiv Independent",
+   "USA: New York Times (Kurztext)",
+   "Katar: Al Jazeera",
+   "Indien: The Hindu"
+  ]
  },
  {
   "id": "2026-12-02-0530",
@@ -597,7 +1281,29 @@
   "beschreibung": "Warren Buffett ist tot; Bootsunglück vor Mauretanien; Nvidia-Chef Huang zwölf Stunden vor dem Kongress; Rente auf der Zielgeraden; Spritpreisdeckel im Kabinett; NATO-Treffen; Libanon, Israel, Iran; Epstein-Gesetz und Sturm in Kalifornien; Welt kompakt und Wissenschaft. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md",
   "dauer": 1167,
   "groesse": 9440454,
-  "datum": "2026-12-02T05:53:40+01:00"
+  "datum": "2026-12-02T05:53:40+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel, Deutschlandfunk (Kurztext)",
+   "Österreich: Der Standard",
+   "Schweiz: SRF (Kurztext)",
+   "Frankreich: Le Figaro, France 24 (Kurztext), RFI (Kurztext), franceinfo (Kurztext)",
+   "Schweden: Dagens Nyheter (Kurztext)",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "Lettland (Exil): Meduza",
+   "USA: PBS NewsHour",
+   "Katar: Al Jazeera",
+   "Indien: The Hindu",
+   "Singapur: Straits Times",
+   "Japan: Japan Times",
+   "Hongkong: SCMP (Kurztext)",
+   "Pakistan: Dawn (Kurztext)",
+   "Südafrika: Daily Maverick",
+   "Brasilien: Folha",
+   "Argentinien: Buenos Aires Times",
+   "Uruguay: MercoPress",
+   "Neuseeland: RNZ Pacific"
+  ]
  },
  {
   "id": "2026-12-01-2000",
@@ -605,7 +1311,15 @@
   "beschreibung": "Rentenkompromiss bei der Frührente. Fünf Tote in Kiew. Eisenkot vor Regierungsbildung in Israel. Bootsunglück vor Mauretanien. Michael Caine gestorben. Dazu der Rückblick auf 24 Stunden.",
   "dauer": 318,
   "groesse": 2565135,
-  "datum": "2026-12-01T20:05:45+01:00"
+  "datum": "2026-12-01T20:05:45+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ",
+   "Österreich: ORF, Der Standard",
+   "Großbritannien: BBC",
+   "Lettland (Exil): Meduza",
+   "USA: PBS NewsHour",
+   "Katar: Al Jazeera"
+  ]
  },
  {
   "id": "2026-12-01-1100",
@@ -613,7 +1327,17 @@
   "beschreibung": "Großangriff auf Kiew. Ford beendet Autoproduktion in Köln. Kim Jong Un in Peking. UN-Bericht zu Israel im Libanon. Sieben Länder wollen Kinder aus Gaza holen.",
   "dauer": 215,
   "groesse": 1723000,
-  "datum": "2026-12-01T11:05:21+01:00"
+  "datum": "2026-12-01T11:05:21+01:00",
+  "quellen": [
+   "Deutschland: Deutschlandfunk (Kurztext)",
+   "Schweiz: NZZ",
+   "Ukraine: Kyiv Independent",
+   "Katar: Al Jazeera",
+   "Singapur: Straits Times",
+   "Japan: Japan Times",
+   "Argentinien: Buenos Aires Times",
+   "Kanada: Globe and Mail (Kurztext)"
+  ]
  },
  {
   "id": "2026-12-01-0530",
@@ -621,7 +1345,29 @@
   "beschreibung": "Selenskyj warnt vor neuen Großangriffen. Kanada meldet KI-gestützte Cyberangriffe. Israel beginnt Rücknahme der Justizreform. Kim Jong Un auf dem Weg nach China. Russland schlägt Waffenruhe am AKW Saporischschja vor.",
   "dauer": 349,
   "groesse": 2828998,
-  "datum": "2026-12-01T05:47:59+01:00"
+  "datum": "2026-12-01T05:47:59+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel, Deutschlandfunk (Kurztext)",
+   "Österreich: Der Standard",
+   "Schweiz: SRF (Kurztext)",
+   "Frankreich: Le Figaro, France 24 (Kurztext), RFI (Kurztext), franceinfo (Kurztext)",
+   "Schweden: Dagens Nyheter (Kurztext)",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "Lettland (Exil): Meduza",
+   "USA: PBS NewsHour",
+   "Katar: Al Jazeera",
+   "Indien: The Hindu",
+   "Singapur: Straits Times",
+   "Japan: Japan Times",
+   "Hongkong: SCMP (Kurztext)",
+   "Pakistan: Dawn (Kurztext)",
+   "Südafrika: Daily Maverick",
+   "Brasilien: Folha",
+   "Argentinien: Buenos Aires Times",
+   "Uruguay: MercoPress",
+   "Neuseeland: RNZ Pacific"
+  ]
  },
  {
   "id": "2026-11-30-2000",
@@ -629,7 +1375,24 @@
   "beschreibung": "Sarkozy: fünf Jahre Haft bestätigt. Sánchez tritt als Parteichef zurück. Gaza: erste Truppensteller. Estland schließt Grenze zu Russland. Polen: Veto gegen Lockerung des Abtreibungsrechts. Dazu der Rückblick auf 24 Stunden.",
   "dauer": 567,
   "groesse": 4578779,
-  "datum": "2026-11-30T20:07:16+01:00"
+  "datum": "2026-11-30T20:07:16+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Spiegel",
+   "Frankreich: France 24, Africanews",
+   "Österreich: ORF",
+   "Großbritannien: BBC",
+   "Ukraine: Kyiv Independent",
+   "Lettland (Exil): Meduza",
+   "Estland: ERR News",
+   "Katar: Al Jazeera",
+   "Kanada: Globe and Mail",
+   "USA: PBS NewsHour",
+   "Indien: The Hindu",
+   "Pakistan: Dawn",
+   "Nigeria: Premium Times",
+   "Neuseeland: RNZ",
+   "Brasilien: Folha (nur Überschrift)"
+  ]
  },
  {
   "id": "2026-11-30-1048",

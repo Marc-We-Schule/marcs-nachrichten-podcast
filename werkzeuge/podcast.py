@@ -1,4 +1,6 @@
-# Nutzung: python3 -I podcast.py REPO [AUDIODATEI KAPITEL.json TITEL BESCHREIBUNG ID]
+# Nutzung: python3 -I podcast.py REPO [AUDIODATEI KAPITEL.json TITEL BESCHREIBUNG ID [QUELLEN]]
+# QUELLEN (optional): Zeilen getrennt durch '|', zum Beispiel 'Deutschland: Tagesschau, Spiegel|Großbritannien: BBC'.
+# Ohne QUELLEN kann quellen_aus_archiv.py die Quellen später aus dem Archiv eintragen.
 # Fügt optional eine Folge hinzu (folgen/ID.m4a, Kapitel als JSON), löscht Folgen älter als 30 Tage
 # aus dem Feed und Ordner, schreibt feed.xml neu (index.html ist eine feste Seite, siehe oben).
 import sys, os, json, shutil, subprocess, datetime, html
@@ -10,10 +12,11 @@ lp=R+'/folgen.json'; L=json.load(open(lp,encoding='utf-8')) if os.path.exists(lp
 TZ=ZoneInfo('Europe/Berlin')
 if len(sys.argv)>2:
     audio,kap,titel,beschr,fid=sys.argv[2:7]
+    quellen=[q.strip() for q in sys.argv[7].split('|') if q.strip()] if len(sys.argv)>7 else []  # optionale Quellenzeilen
     shutil.copy(audio,f'{R}/folgen/{fid}.m4a')
     shutil.copy(kap,f'{R}/folgen/{fid}.chapters.json')
     dur=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',audio]))
-    L=[x for x in L if x['id']!=fid]+[dict(id=fid,titel=titel,beschreibung=beschr,dauer=int(dur),groesse=os.path.getsize(audio),datum=datetime.datetime.now(TZ).isoformat(timespec='seconds'))]
+    L=[x for x in L if x['id']!=fid]+[dict(id=fid,titel=titel,beschreibung=beschr,dauer=int(dur),groesse=os.path.getsize(audio),datum=datetime.datetime.now(TZ).isoformat(timespec='seconds'),**({'quellen':quellen} if quellen else {}))]
 grenze=datetime.datetime.now(TZ)-datetime.timedelta(days=30)
 for x in [x for x in L if datetime.datetime.fromisoformat(x['datum'])<grenze]:
     for f in (f"{R}/folgen/{x['id']}.m4a",f"{R}/folgen/{x['id']}.chapters.json"):
@@ -30,12 +33,15 @@ def kapitel(x):
     f=f"{R}/folgen/{x['id']}.chapters.json"
     if not os.path.exists(f): return []
     return [(zm(c['startTime']),re.sub(r'^\d+\.\s*','',c['title'])) for c in json.load(open(f,encoding='utf-8')).get('chapters',[])]
+def quellenblock(x):
+    # Quellen der Ausgabe (Medien, aus denen berichtet wurde); fehlt das Feld, bleibt die Beschreibung wie bisher
+    return x.get('quellen') or []
 def text(x):
-    k=kapitel(x)
-    return x['beschreibung']+('\n\nKapitel:\n'+'\n'.join(f"{t} {n}" for t,n in k) if k else '')
+    k=kapitel(x); q=quellenblock(x)
+    return x['beschreibung']+('\n\nKapitel:\n'+'\n'.join(f"{t} {n}" for t,n in k) if k else '')+('\n\nQuellen dieser Ausgabe:\n'+'\n'.join(q) if q else '')
 def html_text(x):
-    k=kapitel(x)
-    return '<p>'+e(x['beschreibung'])+'</p>'+('<p>Kapitel:<br>'+'<br>'.join(f"{t} {e(n)}" for t,n in k)+'</p>' if k else '')
+    k=kapitel(x); q=quellenblock(x)
+    return '<p>'+e(x['beschreibung'])+'</p>'+('<p>Kapitel:<br>'+'<br>'.join(f"{t} {e(n)}" for t,n in k)+'</p>' if k else '')+('<p>Quellen dieser Ausgabe:<br>'+'<br>'.join(e(z) for z in q)+'</p>' if q else '')
 items=''.join(f"""
   <item>
    <title>{e(x['titel'])}</title>
