@@ -12,6 +12,34 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe 26. Dezember</title>
+   <description>Raketen auf Kiew nach dem Ende der Waffenruhe, neuer Luftraum-Vorfall in Finnland, Erdrutsche in Ecuador und Peru, US-Kriegsschiff vor Kuba, Wahlfavorit in Serbien, Krise der deutschen Industrie.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:42 Ukraine: Raketen auf Kiew nach dem Ende der Waffenruhe
+02:37 Finnland: Neuer Vorfall mit russischem Flugzeug
+03:27 Ecuador und Peru: Mehr Tote durch Erdrutsche
+04:12 Kuba: US-Kriegsschiff vor der Küste
+04:47 Serbien: Favorit warnt vor schnellen Vorwürfen
+05:37 Berlin: Fußfessel einer Islamistin schlägt Alarm
+06:15 Niederlande: Geiselnahme in Klinik beendet
+06:45 Irak und Iran: Bekenntnis und neue Drohungen
+07:34 Deutsche Industrie: Fünftes Minus in Folge
+08:19 Geld: Was sich im neuen Jahr ändert
+09:04 Nordzypern: Regierung will Wiedervereinigung
+09:42 Wetter: Schnee, Hitze, Feuer und Kälte
+10:32 Kurz gemeldet: Deutschland
+11:35 Kurz gemeldet: Welt
+12:44 Ausblick auf heute</description>
+   <content:encoded><![CDATA[<p>Raketen auf Kiew nach dem Ende der Waffenruhe, neuer Luftraum-Vorfall in Finnland, Erdrutsche in Ecuador und Peru, US-Kriegsschiff vor Kuba, Wahlfavorit in Serbien, Krise der deutschen Industrie.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:42 Ukraine: Raketen auf Kiew nach dem Ende der Waffenruhe<br>02:37 Finnland: Neuer Vorfall mit russischem Flugzeug<br>03:27 Ecuador und Peru: Mehr Tote durch Erdrutsche<br>04:12 Kuba: US-Kriegsschiff vor der Küste<br>04:47 Serbien: Favorit warnt vor schnellen Vorwürfen<br>05:37 Berlin: Fußfessel einer Islamistin schlägt Alarm<br>06:15 Niederlande: Geiselnahme in Klinik beendet<br>06:45 Irak und Iran: Bekenntnis und neue Drohungen<br>07:34 Deutsche Industrie: Fünftes Minus in Folge<br>08:19 Geld: Was sich im neuen Jahr ändert<br>09:04 Nordzypern: Regierung will Wiedervereinigung<br>09:42 Wetter: Schnee, Hitze, Feuer und Kälte<br>10:32 Kurz gemeldet: Deutschland<br>11:35 Kurz gemeldet: Welt<br>12:44 Ausblick auf heute</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-26-0530</guid>
+   <pubDate>Sat, 26 Dec 2026 05:39:50 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-26-0530.m4a" length="6996306" type="audio/x-m4a"/>
+   <itunes:duration>803</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-26-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe 25. Dezember</title>
    <description>Russischer Marschflugkörper über Finnland abgeschossen, Waffenruhe in der Ukraine läuft aus, kaum Hoffnung in Jülich, Appelle von Papst Leo und König Charles, China droht wegen Chipgesetz; dazu der Rückblick auf 24 Stunden.
 
