@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-26-2000",
+  "titel": "Abendausgabe 26. Dezember",
+  "beschreibung": "Ukraine nach der Waffenruhe, Polen fängt russisches Flugzeug ab, Kuba, Israel, Irak, Ebola, Rückführung nach Syrien und mehr. Dazu der Rückblick auf 24 Stunden.",
+  "dauer": 1459,
+  "groesse": 12708657,
+  "datum": "2026-12-26T20:12:39+01:00"
+ },
+ {
   "id": "2026-12-26-0530",
   "titel": "Morgenausgabe 26. Dezember",
   "beschreibung": "Raketen auf Kiew nach dem Ende der Waffenruhe, neuer Luftraum-Vorfall in Finnland, Erdrutsche in Ecuador und Peru, US-Kriegsschiff vor Kuba, Wahlfavorit in Serbien, Krise der deutschen Industrie.",
@@ -654,13 +662,5 @@
   "dauer": 401,
   "groesse": 3180914,
   "datum": "2026-11-27T05:48:56+01:00"
- },
- {
-  "id": "2026-11-26-0530",
-  "titel": "Donnerstag, 26. November, 5:30 Uhr",
-  "beschreibung": "Die Ausgabe von Mitternacht und alles Neue bis 5:45 Uhr: US-Zölle, Bundestag, Terror 18, Ukraine, Netanjahu, Nordkoreas Atompläne, Jemen. Kapitel je Thema.",
-  "dauer": 410,
-  "groesse": 3277771,
-  "datum": "2026-11-26T05:48:02+01:00"
  }
 ]

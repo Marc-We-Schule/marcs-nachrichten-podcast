@@ -12,6 +12,45 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe 26. Dezember</title>
+   <description>Ukraine nach der Waffenruhe, Polen fängt russisches Flugzeug ab, Kuba, Israel, Irak, Ebola, Rückführung nach Syrien und mehr. Dazu der Rückblick auf 24 Stunden.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+02:33 Ukraine: Schwere Angriffe nach der Waffenruhe
+04:03 Ostsee: Polen fängt russisches Flugzeug ab
+05:16 Kuba: USA verlegen Tankflugzeuge nach Florida
+06:27 Israel: Warnung vor einem Bürgerkrieg
+07:53 Irak: Miliz droht der US-Botschaft
+08:41 Golf: Tote in Riad, brennende Tanker vor Iran
+09:37 Kongo: Mehr als siebentausend Ebola-Tote
+10:22 München: Mutter und Kind nach Syrien zurückgeschickt
+11:20 Nigeria: Zweites tödliches Gedränge
+11:54 Sudan und Äthiopien: Vorwurf einer Kriegserklärung
+12:29 Tschad: Boko Haram tötet sechsundfünfzig Soldaten
+13:01 Bangladesch: Straßensperren vor Hasinas Rückkehr
+13:50 Libanon: Hisbollah blockiert den Flughafen
+14:24 Brandenburg und Berlin: Schüsse und Explosion
+15:04 Gesundheit: Was für Versicherte teurer wird
+15:59 Serbien: Präsidentenwahl am Sonntag
+16:35 Brasilien: Brand in einem Altenheim
+16:58 Kurz gemeldet: Deutschland
+18:17 Kurz gemeldet: Welt
+19:58 Rückblick: Erdrutsche in Ecuador und Peru
+20:30 Rückblick: Deutsche Industrie schrumpft weiter
+20:58 Rückblick: Hohe Preise, höherer Mindestlohn
+21:20 Rückblick: Nordzypern will verhandeln
+21:40 Rückblick: Geiselnahme in Nimwegen
+21:57 Rückblick: Weitere Meldungen
+23:12 Ausblick auf morgen</description>
+   <content:encoded><![CDATA[<p>Ukraine nach der Waffenruhe, Polen fängt russisches Flugzeug ab, Kuba, Israel, Irak, Ebola, Rückführung nach Syrien und mehr. Dazu der Rückblick auf 24 Stunden.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>02:33 Ukraine: Schwere Angriffe nach der Waffenruhe<br>04:03 Ostsee: Polen fängt russisches Flugzeug ab<br>05:16 Kuba: USA verlegen Tankflugzeuge nach Florida<br>06:27 Israel: Warnung vor einem Bürgerkrieg<br>07:53 Irak: Miliz droht der US-Botschaft<br>08:41 Golf: Tote in Riad, brennende Tanker vor Iran<br>09:37 Kongo: Mehr als siebentausend Ebola-Tote<br>10:22 München: Mutter und Kind nach Syrien zurückgeschickt<br>11:20 Nigeria: Zweites tödliches Gedränge<br>11:54 Sudan und Äthiopien: Vorwurf einer Kriegserklärung<br>12:29 Tschad: Boko Haram tötet sechsundfünfzig Soldaten<br>13:01 Bangladesch: Straßensperren vor Hasinas Rückkehr<br>13:50 Libanon: Hisbollah blockiert den Flughafen<br>14:24 Brandenburg und Berlin: Schüsse und Explosion<br>15:04 Gesundheit: Was für Versicherte teurer wird<br>15:59 Serbien: Präsidentenwahl am Sonntag<br>16:35 Brasilien: Brand in einem Altenheim<br>16:58 Kurz gemeldet: Deutschland<br>18:17 Kurz gemeldet: Welt<br>19:58 Rückblick: Erdrutsche in Ecuador und Peru<br>20:30 Rückblick: Deutsche Industrie schrumpft weiter<br>20:58 Rückblick: Hohe Preise, höherer Mindestlohn<br>21:20 Rückblick: Nordzypern will verhandeln<br>21:40 Rückblick: Geiselnahme in Nimwegen<br>21:57 Rückblick: Weitere Meldungen<br>23:12 Ausblick auf morgen</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-26-2000</guid>
+   <pubDate>Sat, 26 Dec 2026 20:12:39 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-26-2000.m4a" length="12708657" type="audio/x-m4a"/>
+   <itunes:duration>1459</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-26-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 26. Dezember</title>
    <description>Raketen auf Kiew nach dem Ende der Waffenruhe, neuer Luftraum-Vorfall in Finnland, Erdrutsche in Ecuador und Peru, US-Kriegsschiff vor Kuba, Wahlfavorit in Serbien, Krise der deutschen Industrie.
 
@@ -2077,30 +2116,6 @@ Kapitel:
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-27-0530.m4a" length="3180914" type="audio/x-m4a"/>
    <itunes:duration>401</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-27-0530.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Donnerstag, 26. November, 5:30 Uhr</title>
-   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:45 Uhr: US-Zölle, Bundestag, Terror 18, Ukraine, Netanjahu, Nordkoreas Atompläne, Jemen. Kapitel je Thema.
-
-Kapitel:
-00:00 Begrüßung
-00:15 Mitternacht: Neue US-Zölle und Börsen
-01:15 Mitternacht: Bundestag und Wirtschaft
-01:53 Mitternacht: Terror 18 und Bistum Trier
-02:32 Mitternacht: Ukraine und Europa
-03:08 Mitternacht: Nahost
-03:37 Mitternacht: Amerika und Afrika
-04:11 Neu: Nordkorea
-04:37 Neu: Jemen und Saudi-Arabien
-04:55 Neu: Ukraine-Krieg
-05:27 Neu: USA
-06:01 Neu: Weitere Meldungen und Ausblick</description>
-   <content:encoded><![CDATA[<p>Die Ausgabe von Mitternacht und alles Neue bis 5:45 Uhr: US-Zölle, Bundestag, Terror 18, Ukraine, Netanjahu, Nordkoreas Atompläne, Jemen. Kapitel je Thema.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:15 Mitternacht: Neue US-Zölle und Börsen<br>01:15 Mitternacht: Bundestag und Wirtschaft<br>01:53 Mitternacht: Terror 18 und Bistum Trier<br>02:32 Mitternacht: Ukraine und Europa<br>03:08 Mitternacht: Nahost<br>03:37 Mitternacht: Amerika und Afrika<br>04:11 Neu: Nordkorea<br>04:37 Neu: Jemen und Saudi-Arabien<br>04:55 Neu: Ukraine-Krieg<br>05:27 Neu: USA<br>06:01 Neu: Weitere Meldungen und Ausblick</p>]]></content:encoded>
-   <guid isPermaLink="false">marcs-nachrichten-2026-11-26-0530</guid>
-   <pubDate>Thu, 26 Nov 2026 05:48:02 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-26-0530.m4a" length="3277771" type="audio/x-m4a"/>
-   <itunes:duration>410</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-26-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
