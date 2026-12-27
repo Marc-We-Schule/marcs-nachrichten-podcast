@@ -11,5 +11,17 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
+  <item>
+   <title>Willkommen bei Marcs Geopolitik der Woche</title>
+   <description>Worum es in diesem Podcast geht: Krieg und Frieden, Außen- und Sicherheitspolitik, Bündnisse, Sanktionen und Handelskonflikte. Jeden Sonntag die drei bis fünf wichtigsten Entwicklungen der Woche aus der Sicht mehrerer Länder, mit kurzem Ausblick. Die erste reguläre Folge erscheint am Sonntag, 3. Januar 2027. Stimme und Texte entstehen mit Künstlicher Intelligenz.
+
+Kapitel:
+00:00 Willkommen</description>
+   <guid isPermaLink="false">geopolitik-2026-12-27-willkommen</guid>
+   <pubDate>Sun, 27 Dec 2026 02:32:54 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-geopolitik/2026-12-27-willkommen.m4a" length="516623" type="audio/x-m4a"/>
+   <itunes:duration>58</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen-geopolitik/2026-12-27-willkommen.chapters.json" type="application/json+chapters"/>
+  </item>
  </channel>
 </rss>
