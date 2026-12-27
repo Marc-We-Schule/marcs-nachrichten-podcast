@@ -359,8 +359,9 @@ class Studio:
     def __init__(self, kap, segs, ticker, folge_id, dauer, fps, audio, cache, woerter=None):
         self.kap, self.segs, self.fps, self.dauer = kap, segs, fps, dauer
         self.bg = hintergrund(); self.sprites = {(m, z): sprecher(m, z) for m in range(7) for z in (0, 1)}
-        y, mo, da, hh, mi = (int(v) for v in re.match(r"(\d{4})-(\d{2})-(\d{2})-(\d{2})(\d{2})", folge_id).groups())
-        self.uhr = f"{da:02d}.{mo:02d}.{y} · {hh}:{mi:02d} Uhr"; self.mund = mundkurve(audio, fps, dauer)
+        # Folgen-ID mit Uhrzeit (JJJJ-MM-TT-HHMM) oder ohne (z. B. Geopolitik: JJJJ-MM-TT, -willkommen, -sonder): dann nur das Datum zeigen
+        y, mo, da, hh, mi = (int(v) if v else None for v in re.match(r"(\d{4})-(\d{2})-(\d{2})(?:-(\d{2})(\d{2}))?", folge_id).groups())
+        self.uhr = f"{da:02d}.{mo:02d}.{y}" + (f" · {hh}:{mi:02d} Uhr" if hh is not None else ""); self.mund = mundkurve(audio, fps, dauer)
         tmp = ImageDraw.Draw(Image.new("RGB", (4, 4))); ft = F(B, 23); txt = "   " + "   +++   ".join(ticker) + "   +++   "
         self.tw = int(tmp.textlength(txt, font=ft)); self.tk = Image.new("RGB", (self.tw, 56), C["accent"]); ImageDraw.Draw(self.tk).text((0, 28), txt, font=ft, fill=(255, 255, 255), anchor="lm")
         self.credits = []; self.bilder = {}

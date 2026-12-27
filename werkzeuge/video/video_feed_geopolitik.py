@@ -41,6 +41,10 @@ if git(wd, "--version").returncode == 0 and subprocess.run(["git", "clone", "-q"
     shutil.rmtree(wd + "/k/.git"); os.makedirs(wd + "/neu/videos", exist_ok=True)
     for fn in os.listdir(wd + "/k/videos") if os.path.isdir(wd + "/k/videos") else []: shutil.move(f"{wd}/k/videos/{fn}", f"{wd}/neu/videos/{fn}")
 else:
+    # Schutz: Nur neu anlegen, wenn es den Zweig wirklich noch nicht gibt. Bei einem Netzfehler abbrechen,
+    # sonst würde der Force-Push die vorhandenen Videos löschen.
+    r = subprocess.run(["git", "ls-remote", "--heads", URL, "video-geopolitik"], capture_output=True, text=True)
+    if r.returncode != 0 or r.stdout.strip(): sys.exit("Zweig 'video-geopolitik' ließ sich nicht laden, Abbruch (nichts verändert): " + r.stderr[-200:])
     os.makedirs(wd + "/neu/videos", exist_ok=True)                 # Zweig gibt es noch nicht
 subprocess.run(["git", "init", "-q", wd + "/neu"], check=True)
 for fn in os.listdir(wd + "/neu/videos"):
@@ -53,7 +57,7 @@ for versuch in range(4):
     r = git(n, "-c", "push.negotiate=true", "push", "-q", "--force", "origin", "video-geopolitik:video-geopolitik", check=False)
     if r.returncode == 0: break
     import time; time.sleep(2 ** (versuch + 1))
-else: sys.exit("Push des Zweigs 'video' fehlgeschlagen: " + r.stderr[-300:])
+else: sys.exit("Push des Zweigs 'video-geopolitik' fehlgeschlagen: " + r.stderr[-300:])
 shutil.rmtree(wd, ignore_errors=True)
 
 # --- Feed und Liste auf main ---
