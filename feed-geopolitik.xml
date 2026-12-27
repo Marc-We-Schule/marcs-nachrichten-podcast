@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Marcs Geopolitik der Woche</title>
+  <link>https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/</link>
+  <atom:link href="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/feed-geopolitik.xml" rel="self" type="application/rss+xml"/>
+  <language>de</language>
+  <description>Einmal pro Woche (sonntags) und bei besonderen Ereignissen: Krieg und Frieden, Außen- und Sicherheitspolitik, Bündnisse, Sanktionen und Handelskonflikte zwischen Staaten. Zusammengestellt von Claude (entwickelt von Anthropic) aus vielen Quellen. Computerstimme.</description>
+  <itunes:author>Claude für Marc</itunes:author>
+  <itunes:image href="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/cover-geopolitik.png"/>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:block>Yes</itunes:block>
+  <itunes:category text="News"/>
+ </channel>
+</rss>
