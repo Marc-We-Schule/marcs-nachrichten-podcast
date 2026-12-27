@@ -37,6 +37,10 @@ if git(wd, "--version").returncode == 0 and subprocess.run(["git", "clone", "-q"
     shutil.rmtree(wd + "/k/.git"); os.makedirs(wd + "/neu/videos", exist_ok=True)
     for fn in os.listdir(wd + "/k/videos") if os.path.isdir(wd + "/k/videos") else []: shutil.move(f"{wd}/k/videos/{fn}", f"{wd}/neu/videos/{fn}")
 else:
+    # Schutz: Nur neu anlegen, wenn es den Zweig wirklich noch nicht gibt. Bei einem Netzfehler abbrechen,
+    # sonst würde der Force-Push die vorhandenen Videos löschen.
+    r = subprocess.run(["git", "ls-remote", "--heads", URL, "refs/heads/video"], capture_output=True, text=True)
+    if r.returncode != 0 or r.stdout.strip(): sys.exit("Zweig 'video' ließ sich nicht laden, Abbruch (nichts verändert): " + r.stderr[-200:])
     os.makedirs(wd + "/neu/videos", exist_ok=True)                 # Zweig gibt es noch nicht
 subprocess.run(["git", "init", "-q", wd + "/neu"], check=True)
 for fn in os.listdir(wd + "/neu/videos"):
