@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-27-wochenrueckblick",
+  "titel": "Wochenrückblick 21. bis 27. Dezember",
+  "beschreibung": "Die Weihnachtswoche im Überblick: Waffenruhe in der Ukraine, Hisbollah, Israel, Kuba, Chips, AfD-Prüfung und mehr. Was wichtig war, was nur laut, Korrekturen und Ausblick.",
+  "dauer": 1190,
+  "groesse": 30636201,
+  "datum": "2026-12-27T16:14:55+01:00"
+ },
+ {
   "id": "2026-12-27-0530",
   "titel": "Morgenausgabe 27. Dezember",
   "beschreibung": "Israel greift den Militärchef der Hisbollah an, Tote im Gedränge in Kamerun, Gewalt in Tel Aviv, Kuba, Drohne in Polen, Wahl in Serbien und mehr. Mit Korrektur zum Flughafen Beirut.",
@@ -302,29 +310,5 @@
   "dauer": 709,
   "groesse": 17598047,
   "datum": "2026-12-13T20:06:56+01:00"
- },
- {
-  "id": "2026-12-13-wochenrueckblick",
-  "titel": "Wochenrückblick 13.12.2026",
-  "beschreibung": "Wochenrückblick 7. bis 13. Dezember: erste AfD-Regierung in Sachsen-Anhalt und die Folgen, SPD-Führungswechsel, Machtwechsel in Israel, Feuerpausen-Angebot für die Ukraine, US-Haushalt und Zinsen, Explosionen in Serbien, KI, Organspende und Pflege. Dazu: wichtig oder laut, Korrekturen, Quellenbilanz, Ausblick. KI-Stimme.",
-  "dauer": 1180,
-  "groesse": 30499329,
-  "datum": "2026-12-13T16:17:09+01:00"
- },
- {
-  "id": "2026-12-13-1100",
-  "titel": "Nachrichten 13.12.2026, 11:00",
-  "beschreibung": "Zwischenstand: Flixbus-Unglück auf der A24, tödliche Schüsse in Berlin-Charlottenburg, Siegmund will Konferenz Mitteldeutschland, Sarmat-Rakete und Stromausfälle in der Ukraine, Opfer in Serbien, Stichwahlen und Golfplatz in den USA. KI-Stimme.",
-  "dauer": 399,
-  "groesse": 10105293,
-  "datum": "2026-12-13T11:07:56+01:00"
- },
- {
-  "id": "2026-12-13-0530",
-  "titel": "Nachrichten 13.12.2026, 5:30",
-  "beschreibung": "Morgenausgabe: Zusammenstöße in Tel Aviv, Staatstrauer in Serbien, Burkhard Jung für die SPD-Spitze?, Trump unterschreibt Haushalt, Putin nur virtuell beim G20, Freihandel Kanada-Indien, Ortega im Krankenhaus. KI-Stimme.",
-  "dauer": 295,
-  "groesse": 7548561,
-  "datum": "2026-12-13T05:38:04+01:00"
  }
 ]

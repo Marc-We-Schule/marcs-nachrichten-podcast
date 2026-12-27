@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Wochenrückblick 21. bis 27. Dezember (Video)</title>
+   <description>Die Weihnachtswoche im Überblick: Waffenruhe in der Ukraine, Hisbollah, Israel, Kuba, Chips, AfD-Prüfung und mehr. Was wichtig war, was nur laut, Korrekturen und Ausblick.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-27-wochenrueckblick</guid>
+   <pubDate>Sun, 27 Dec 2026 16:14:55 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-27-wochenrueckblick.mp4" length="30636201" type="video/mp4"/>
+   <itunes:duration>1190</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-27-wochenrueckblick.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 27. Dezember (Video)</title>
    <description>Israel greift den Militärchef der Hisbollah an, Tote im Gedränge in Kamerun, Gewalt in Tel Aviv, Kuba, Drohne in Polen, Wahl in Serbien und mehr. Mit Korrektur zum Flughafen Beirut.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-27-0530</guid>
@@ -352,33 +361,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-13-2000.mp4" length="17598047" type="video/mp4"/>
    <itunes:duration>709</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-13-2000.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Wochenrückblick 13.12.2026 (Video)</title>
-   <description>Wochenrückblick 7. bis 13. Dezember: erste AfD-Regierung in Sachsen-Anhalt und die Folgen, SPD-Führungswechsel, Machtwechsel in Israel, Feuerpausen-Angebot für die Ukraine, US-Haushalt und Zinsen, Explosionen in Serbien, KI, Organspende und Pflege. Dazu: wichtig oder laut, Korrekturen, Quellenbilanz, Ausblick. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-13-wochenrueckblick</guid>
-   <pubDate>Sun, 13 Dec 2026 16:17:09 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-13-wochenrueckblick.mp4" length="30499329" type="video/mp4"/>
-   <itunes:duration>1180</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-13-wochenrueckblick.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 13.12.2026, 11:00 (Video)</title>
-   <description>Zwischenstand: Flixbus-Unglück auf der A24, tödliche Schüsse in Berlin-Charlottenburg, Siegmund will Konferenz Mitteldeutschland, Sarmat-Rakete und Stromausfälle in der Ukraine, Opfer in Serbien, Stichwahlen und Golfplatz in den USA. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-13-1100</guid>
-   <pubDate>Sun, 13 Dec 2026 11:07:56 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-13-1100.mp4" length="10105293" type="video/mp4"/>
-   <itunes:duration>399</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-13-1100.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 13.12.2026, 5:30 (Video)</title>
-   <description>Morgenausgabe: Zusammenstöße in Tel Aviv, Staatstrauer in Serbien, Burkhard Jung für die SPD-Spitze?, Trump unterschreibt Haushalt, Putin nur virtuell beim G20, Freihandel Kanada-Indien, Ortega im Krankenhaus. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-13-0530</guid>
-   <pubDate>Sun, 13 Dec 2026 05:38:04 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-13-0530.mp4" length="7548561" type="video/mp4"/>
-   <itunes:duration>295</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-13-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
