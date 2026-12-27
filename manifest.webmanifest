@@ -1,0 +1,15 @@
+{
+ "name": "Marcs Nachrichten",
+ "short_name": "Nachrichten",
+ "description": "Tägliche Nachrichten als Hörfassung und Video",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0a1940",
+ "theme_color": "#0a1940",
+ "lang": "de",
+ "icons": [
+  {"src": "icon-180.png", "sizes": "180x180", "type": "image/png"},
+  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}
+ ]
+}
