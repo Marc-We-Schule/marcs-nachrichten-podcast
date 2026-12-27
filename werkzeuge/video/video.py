@@ -409,7 +409,7 @@ class Studio:
         d.rectangle([0, 480, 640, 560], fill=C["desk"]); d.rectangle([0, 474, 640, 488], fill=C["desk_top"])
         lv = min(6, int(self.mund[min(n, len(self.mund) - 1)] * 6.99)); zu = 1 if ((t % 3.7) < 0.14 or ((t + 1.3) % 5.3) < 0.12) else 0
         sp = self.sprites[(lv, zu)]; im.paste(sp, (110 + int(2 * math.sin(t * 0.9)), 80 + int(2.5 * math.sin(t * 1.7))), sp); d.rectangle([0, 500, 640, 560], fill=C["desk"])
-        d.rectangle([30, 22, 390, 66], fill=C["accent"]); d.text((210, 44), "MARCS NACHRICHTEN", font=F(B, 24), fill=C["white"], anchor="mm")
+        d.rectangle([30, 22, 390, 66], fill=C["accent"]); d.text((210, 44), SENDUNG, font=F(B, 24), fill=C["white"], anchor="mm")
         d.text((W - 30, 44), self.uhr, font=F(R, 24), fill=C["white"], anchor="rm")
         d.rounded_rectangle([40, 440, 290, 470], radius=8, fill=C["lt_bg"]); d.text((165, 455), "KI-Sprecher (gezeichnet)", font=F(R, 20), fill=C["lt_fg"], anchor="mm")
         si = self.seg_bei(t); s = self.segs[si]; art, pan = self.visual(s, t)
@@ -452,12 +452,15 @@ def abspann(credits, sek_pro_seite=6, pro_seite=6):
         out.append(im)
     return out, sek_pro_seite
 
+SENDUNG = "MARCS NACHRICHTEN"          # Name oben links im Bild; mit --sendung änderbar (z. B. für Marcs Geopolitik)
+
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("folge"); ap.add_argument("--repo", required=True); ap.add_argument("--inhalt", required=True); ap.add_argument("--out", default="video.mp4")
+    ap = argparse.ArgumentParser(); ap.add_argument("folge"); ap.add_argument("--repo", required=True); ap.add_argument("--folgen-ordner", default="folgen", help="Ordner im Repo mit ID.m4a und ID.chapters.json (z. B. folgen-geopolitik)"); ap.add_argument("--sendung", default="MARCS NACHRICHTEN", help="Name oben links im Bild"); ap.add_argument("--inhalt", required=True); ap.add_argument("--out", default="video.mp4")
     ap.add_argument("--woerter"); ap.add_argument("--cache", default="bild-cache"); ap.add_argument("--fps", type=int, default=20); ap.add_argument("--crf", type=int, default=26); ap.add_argument("--max", type=float, default=0); ap.add_argument("--von", type=float, default=0, help="Ausschnitt: Start in Sekunden (für Entwürfe)"); ap.add_argument("--bis", type=float, default=0, help="Ausschnitt: Ende in Sekunden")
     a = ap.parse_args()
+    global SENDUNG; SENDUNG = a.sendung
     if 30 % a.fps: a.fps = 15           # nur Teiler von 30 (10, 15, 30)
-    audio = os.path.join(a.repo, "folgen", a.folge + ".m4a"); chap = os.path.join(a.repo, "folgen", a.folge + ".chapters.json"); inhalt = json.load(open(a.inhalt, encoding="utf-8"))
+    audio = os.path.join(a.repo, a.folgen_ordner, a.folge + ".m4a"); chap = os.path.join(a.repo, a.folgen_ordner, a.folge + ".chapters.json"); inhalt = json.load(open(a.inhalt, encoding="utf-8"))
     dauer = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", audio], capture_output=True, text=True).stdout)
     if a.max: dauer = min(dauer, a.max)
     for kn, ml in inhalt.get("kapitel", {}).items():          # Zitate: Auslassungen nur als [...] (Marc, 30.11.2026)
