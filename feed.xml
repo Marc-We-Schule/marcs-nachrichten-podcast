@@ -12,6 +12,49 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Wochenrückblick 21. bis 27. Dezember</title>
+   <description>Die Weihnachtswoche im Überblick: Waffenruhe in der Ukraine, Hisbollah, Israel, Kuba, Chips, AfD-Prüfung und mehr. Was wichtig war, was nur laut, Korrekturen und Ausblick.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:35 Ukraine: Zwei ruhigere Tage zwischen schweren Angriffen
+03:12 Russland und die NATO: Drei Länder, mehrere Vorfälle
+04:10 Serbien und Sabotage: Eine Explosion und viele Fragen
+05:20 Libanon: Israel tötet den Militärchef der Hisbollah
+06:20 Israel: Protest, Gewalt und Angst vor einem Bürgerkrieg
+07:24 Golf und Irak: Tanker, Drohnen und eine Drohung
+08:29 Kuba: Aus Worten werden Bewegungen
+09:35 USA und China: Chipgesetz und Zollpause
+10:20 Deutschland: Merz, die AfD und die Koalition
+11:30 Deutschland: Schwere Fälle über Weihnachten
+12:45 Künstliche Intelligenz: Wer kontrolliert die Programme?
+13:48 Vereinte Nationen und OSZE: Einigung vor dem Jahreswechsel
+14:28 Katastrophen: El Niño, Ebola und tödliches Gedränge
+15:37 Abschiede und gute Nachrichten
+16:23 Einschätzung: Was war wichtig, was nur laut?
+17:27 Korrekturen und Quellenbilanz
+18:26 Ausblick auf die kommende Woche
+
+Quellen dieser Ausgabe:
+Deutschland: Tagesschau, FAZ, Tagesspiegel, Spiegel, Deutschlandfunk
+Österreich: ORF, Der Standard
+Schweiz: NZZ, SRF
+Großbritannien: BBC
+Irland: RTÉ
+EU: Euronews
+Frankreich: Le Figaro
+Ukraine: Kyiv Independent
+Singapur: Straits Times
+Katar: Al Jazeera
+Vereinigte Arabische Emirate: The National (staatsnah)</description>
+   <content:encoded><![CDATA[<p>Die Weihnachtswoche im Überblick: Waffenruhe in der Ukraine, Hisbollah, Israel, Kuba, Chips, AfD-Prüfung und mehr. Was wichtig war, was nur laut, Korrekturen und Ausblick.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:35 Ukraine: Zwei ruhigere Tage zwischen schweren Angriffen<br>03:12 Russland und die NATO: Drei Länder, mehrere Vorfälle<br>04:10 Serbien und Sabotage: Eine Explosion und viele Fragen<br>05:20 Libanon: Israel tötet den Militärchef der Hisbollah<br>06:20 Israel: Protest, Gewalt und Angst vor einem Bürgerkrieg<br>07:24 Golf und Irak: Tanker, Drohnen und eine Drohung<br>08:29 Kuba: Aus Worten werden Bewegungen<br>09:35 USA und China: Chipgesetz und Zollpause<br>10:20 Deutschland: Merz, die AfD und die Koalition<br>11:30 Deutschland: Schwere Fälle über Weihnachten<br>12:45 Künstliche Intelligenz: Wer kontrolliert die Programme?<br>13:48 Vereinte Nationen und OSZE: Einigung vor dem Jahreswechsel<br>14:28 Katastrophen: El Niño, Ebola und tödliches Gedränge<br>15:37 Abschiede und gute Nachrichten<br>16:23 Einschätzung: Was war wichtig, was nur laut?<br>17:27 Korrekturen und Quellenbilanz<br>18:26 Ausblick auf die kommende Woche</p><p>Quellen dieser Ausgabe:<br>Deutschland: Tagesschau, FAZ, Tagesspiegel, Spiegel, Deutschlandfunk<br>Österreich: ORF, Der Standard<br>Schweiz: NZZ, SRF<br>Großbritannien: BBC<br>Irland: RTÉ<br>EU: Euronews<br>Frankreich: Le Figaro<br>Ukraine: Kyiv Independent<br>Singapur: Straits Times<br>Katar: Al Jazeera<br>Vereinigte Arabische Emirate: The National (staatsnah)</p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2026-12-27-wochenrueckblick</guid>
+   <pubDate>Sun, 27 Dec 2026 16:14:55 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-27-wochenrueckblick.m4a" length="10322469" type="audio/x-m4a"/>
+   <itunes:duration>1184</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-27-wochenrueckblick.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe 27. Dezember</title>
    <description>Israel greift den Militärchef der Hisbollah an, Tote im Gedränge in Kamerun, Gewalt in Tel Aviv, Kuba, Drohne in Polen, Wahl in Serbien und mehr. Mit Korrektur zum Flughafen Beirut.
 
@@ -2951,32 +2994,6 @@ Kapitel:
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-28-0530.m4a" length="2510844" type="audio/x-m4a"/>
    <itunes:duration>316</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-28-0530.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Freitag, 27. November, 5:30 Uhr</title>
-   <description>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Metall-Tarif, Terrorverdacht Köln, EU-Gipfel, Kuwait, Ukraine, Neuseeland, Klima. Kapitel je Thema.
-
-Kapitel:
-00:00 Begrüßung
-00:15 Mitternacht: Tarifeinigung Metall und Elektro
-00:47 Mitternacht: Terrorverdacht in Köln
-01:12 Mitternacht: Weitere Meldungen aus Deutschland
-01:37 Mitternacht: EU-Gipfel und Europäische Zentralbank
-02:14 Mitternacht: Ukraine-Krieg
-02:56 Mitternacht: Europa
-03:25 Mitternacht: Iran-Krieg und Nahost
-03:57 Mitternacht: USA, Afrika, Südamerika
-04:29 Neu: Neuseeland
-04:49 Neu: Klima
-05:08 Neu: Ukraine-Krieg und Diplomatie
-05:49 Neu: Amerika und Afrika
-06:14 Neu: Ausblick</description>
-   <content:encoded><![CDATA[<p>Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Metall-Tarif, Terrorverdacht Köln, EU-Gipfel, Kuwait, Ukraine, Neuseeland, Klima. Kapitel je Thema.</p><p>Kapitel:<br>00:00 Begrüßung<br>00:15 Mitternacht: Tarifeinigung Metall und Elektro<br>00:47 Mitternacht: Terrorverdacht in Köln<br>01:12 Mitternacht: Weitere Meldungen aus Deutschland<br>01:37 Mitternacht: EU-Gipfel und Europäische Zentralbank<br>02:14 Mitternacht: Ukraine-Krieg<br>02:56 Mitternacht: Europa<br>03:25 Mitternacht: Iran-Krieg und Nahost<br>03:57 Mitternacht: USA, Afrika, Südamerika<br>04:29 Neu: Neuseeland<br>04:49 Neu: Klima<br>05:08 Neu: Ukraine-Krieg und Diplomatie<br>05:49 Neu: Amerika und Afrika<br>06:14 Neu: Ausblick</p>]]></content:encoded>
-   <guid isPermaLink="false">marcs-nachrichten-2026-11-27-0530</guid>
-   <pubDate>Fri, 27 Nov 2026 05:48:56 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-27-0530.m4a" length="3180914" type="audio/x-m4a"/>
-   <itunes:duration>401</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-11-27-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
