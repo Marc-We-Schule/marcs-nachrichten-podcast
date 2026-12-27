@@ -27,12 +27,18 @@ audio,video{width:100%;margin-top:6px;border-radius:10px;background:#000}
 .kap span{color:var(--mut);margin-right:8px;font-variant-numeric:tabular-nums}
 details summary{cursor:pointer;font-weight:600}
 .fehler{color:var(--acc)}
+.tempo{display:flex;gap:6px;align-items:center;margin:8px 0 0;font-size:14px}.tempo button{min-height:36px;padding:4px 10px}.stand{font-size:13px;color:var(--mut);margin:4px 0 0}
 .suche input{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
 .treffer{list-style:none;margin:8px 0 0;padding:0;font-size:14px}
 .treffer li{padding:9px 4px;border-top:1px solid var(--line);cursor:pointer}.treffer li:hover{background:var(--bg)}
 .treffer small{display:block;color:var(--mut)}
 .quellen{margin-top:8px;font-size:14px}.quellen div{padding:2px 0}
 </style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Nachrichten">
+<meta name="theme-color" content="#0a1940">
 </head>
 <body>
 <header><h1>Marcs Nachrichten</h1><p>Täglich Nachrichten aus Deutschland, Europa und der Welt, zusammengestellt von Claude (Anthropic). Computerstimme, gezeichneter KI-Sprecher.</p></header>
@@ -52,6 +58,11 @@ details summary{cursor:pointer;font-weight:600}
  <p class="mut" id="suchstatus"></p>
  <ul class="treffer" id="treffer"></ul>
 </div>
+<div class="card">
+ <h2>Feedback und Fragen</h2>
+ <p class="mut">Zu lang, zu schwer, falsch oder eine Frage zu einer Meldung? Die Seite ist privat und öffnet sich nur mit Marcs Anmeldung bei Claude.</p>
+ <a href="https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF" target="_blank" rel="noopener"><button type="button">Feedback geben</button></a>
+</div>
 <div id="liste"><p class="mut">Folgen werden geladen …</p></div>
 <noscript><p>Ohne JavaScript: Die Audiodateien liegen im Ordner <a href="folgen/">folgen</a>.</p></noscript>
 </main>
@@ -60,6 +71,13 @@ const RAW="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-po
 const $=(s,e=document)=>e.querySelector(s);
 const wahl=(()=>{try{return localStorage.getItem("modus")||"audio"}catch(e){return "audio"}})();
 function merke(m){try{localStorage.setItem("modus",m)}catch(e){}}
+// Abspielstand je Folge ("stand-ID" = Sekunden) und Tempo ("tempo"); liegt nur im Browser dieses Geräts
+function holeStand(id){try{return parseFloat(localStorage.getItem("stand-"+id))||0}catch(e){return 0}}
+function speichereStand(id,t){try{localStorage.setItem("stand-"+id,String(Math.round(t)))}catch(e){}}
+function loescheStand(id){try{localStorage.removeItem("stand-"+id)}catch(e){}}
+function holeTempo(){try{return parseFloat(localStorage.getItem("tempo"))||1}catch(e){return 1}}
+function speichereTempo(v){try{localStorage.setItem("tempo",String(v))}catch(e){}}
+const TEMPI=[1,1.25,1.5,2];
 function zeit(s){s=Math.round(s);const m=Math.floor(s/60),r=s%60;return m+":"+String(r).padStart(2,"0")}
 function datum(iso){try{return new Date(iso).toLocaleString("de-DE",{weekday:"long",day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})+" Uhr"}catch(e){return iso}}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-copy]");if(!b)return;const t=$("#"+b.dataset.copy).textContent;
@@ -69,8 +87,15 @@ function pauseAlle(ausser){document.querySelectorAll("audio,video").forEach(p=>{
 function baue(f,hatVideo){
  const c=document.createElement("div");c.className="card";
  const brenn=/brennpunkt/.test(f.id);
- c.innerHTML=`<h2></h2><div class="mut"></div><p></p><div class="seg"><button data-m="audio">🎧 Audio</button><button data-m="video">🎬 Video</button></div><div class="player"></div><ul class="kap"></ul><details class="quellen" hidden><summary>Quellen dieser Ausgabe</summary></details>`;
+ c.innerHTML=`<h2></h2><div class="mut"></div><p></p><div class="seg"><button data-m="audio">🎧 Audio</button><button data-m="video">🎬 Video</button></div><div class="player"></div><div class="tempo">Tempo: </div><p class="stand" hidden></p><ul class="kap"></ul><details class="quellen" hidden><summary>Quellen dieser Ausgabe</summary></details>`;
  c.dataset.id=f.id;
+ // Tempo-Knöpfe: gelten für alle Folgen und werden gemerkt
+ const tz=$(".tempo",c);
+ function zeigeTempo(){tz.querySelectorAll("button").forEach(b=>b.classList.toggle("on",parseFloat(b.dataset.v)===holeTempo()))}
+ TEMPI.forEach(v=>{const b=document.createElement("button");b.textContent=v+"×";b.dataset.v=v;b.type="button";
+  b.onclick=()=>{speichereTempo(v);document.querySelectorAll(".card .tempo").forEach(z=>z.querySelectorAll("button").forEach(x=>x.classList.toggle("on",parseFloat(x.dataset.v)===v)));
+   document.querySelectorAll("audio,video").forEach(p=>{p.playbackRate=v})};tz.appendChild(b)});
+ zeigeTempo();
  $("h2",c).textContent=f.titel;if(brenn){const b=document.createElement("span");b.className="badge";b.textContent="Brennpunkt";$("h2",c).appendChild(b)}
  $(".mut",c).textContent=datum(f.datum)+" · "+zeit(f.dauer);$("p",c).textContent=f.beschreibung;
  // Quellen (Medien, aus denen die Ausgabe berichtet) als Aufklappfeld; fehlt das Feld, bleibt es versteckt
@@ -86,7 +111,18 @@ function baue(f,hatVideo){
   player=document.createElement(m==="video"?"video":"audio");player.controls=true;player.preload="metadata";if(m==="video")player.playsInline=true;
   player.src=m==="video"?RAW+"video/videos/"+f.id+".mp4":"folgen/"+f.id+".m4a";
   player.addEventListener("play",()=>pauseAlle(player));
-  player.addEventListener("loadedmetadata",()=>{if(zeitpunkt)try{player.currentTime=Math.min(zeitpunkt,player.duration||zeitpunkt)}catch(e){}if(spielen)player.play()},{once:true});
+  player.playbackRate=holeTempo();player.addEventListener("loadedmetadata",()=>{player.playbackRate=holeTempo()});
+  // Stand merken: höchstens alle 5 Sekunden; die ersten 10 Sekunden und das Ende zählen nicht
+  let letzte=0;const pp=player;
+  pp.addEventListener("timeupdate",()=>{const jetzt=pp.currentTime;if(Math.abs(jetzt-letzte)<5)return;letzte=jetzt;
+   if(jetzt>10&&pp.duration&&jetzt<pp.duration-15)speichereStand(f.id,jetzt)});
+  pp.addEventListener("ended",()=>loescheStand(f.id));
+  player.addEventListener("loadedmetadata",()=>{
+   // Beim Wechsel Audio/Video bleibt die Stelle; sonst geht es an der gemerkten Stelle weiter
+   const ziel=zeitpunkt||holeStand(f.id);
+   if(ziel)try{player.currentTime=Math.min(ziel,player.duration||ziel)}catch(e){}
+   const h=$(".stand",c);if(!zeitpunkt&&ziel){h.hidden=false;h.textContent="Weiter bei "+zeit(ziel)+" (zuletzt gehört)"}
+   if(spielen)player.play()},{once:true});
   t.appendChild(player);zeigeKap()}
  c.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>setze(b.dataset.m,!!player&&!player.paused));
  c.setze=setze;
