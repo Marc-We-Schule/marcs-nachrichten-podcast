@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>XXL-Rückblick 17. bis 26. Dezember (Video)</title>
+   <description>Alles Wichtige vom 17. bis 26. Dezember in einer Folge, nach Themen geordnet: Ukraine, Russland und die NATO, Nahost, Kuba, USA und China, KI, AfD, neue Gesetze, Europa, Ebola, El Niño und mehr. Mit Einschätzung, Korrekturen und Ausblick.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-26-xxl</guid>
+   <pubDate>Sun, 27 Dec 2026 00:26:48 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-26-xxl.mp4" length="88991346" type="video/mp4"/>
+   <itunes:duration>3677</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-26-xxl.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe 26. Dezember (Video)</title>
    <description>Ukraine nach der Waffenruhe, Polen fängt russisches Flugzeug ab, Kuba, Israel, Irak, Ebola, Rückführung nach Syrien und mehr. Dazu der Rückblick auf 24 Stunden.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-26-2000</guid>
