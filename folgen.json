@@ -1,5 +1,38 @@
 [
  {
+  "id": "2026-12-28-1333-brennpunkt",
+  "titel": "Brennpunkt: US-Angriff auf Kuba",
+  "beschreibung": "Die USA haben den Hafen von Havanna bombardiert. Was ist passiert, wie kam es dazu, was ist über die Drohnen bekannt, wer sagt was, und wie könnte es weitergehen? Stand: 28. Dezember 2026, 13:33 Uhr.",
+  "dauer": 1153,
+  "groesse": 10186611,
+  "datum": "2026-12-28T13:38:00+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, FAZ (Anfang), Bundesregierung (Primärquelle)",
+   "USA: NBC News, US-Verfassung (Primärquelle)",
+   "Vereinte Nationen: UN-Charta (Primärquelle)",
+   "Großbritannien: BBC",
+   "Irland: RTÉ, Irish Times",
+   "Schweiz: NZZ, SRF",
+   "Österreich: ORF, Der Standard (Anfang)",
+   "Frankreich: Le Figaro",
+   "Spanien: El País, El Mundo",
+   "Europa: Euronews",
+   "Israel: Jerusalem Post",
+   "Katar: Al Jazeera",
+   "VAE, staatsnah: The National",
+   "Indien: The Hindu",
+   "Singapur: Straits Times",
+   "Kuba, unabhängig: 14ymedio",
+   "Mexiko: El Universal",
+   "Argentinien: Infobae, Clarín",
+   "Brasilien: Folha",
+   "Chile: La Tercera",
+   "Peru: El Comercio",
+   "Uruguay: MercoPress",
+   "Jamaika: Jamaica Gleaner"
+  ]
+ },
+ {
   "id": "2026-12-28-0530",
   "titel": "Morgenausgabe, 28. Dezember 2026",
   "beschreibung": "Serbien: Kandidat der Studentenbewegung wird Präsident. Beirut: Explosionen in Hochburg der Hisbollah. Trump spricht von der Befreiung Kubas, das Chipgesetz tritt ohne seine Unterschrift in Kraft.",
@@ -1532,13 +1565,5 @@
   "dauer": 305,
   "groesse": 2415720,
   "datum": "2026-11-29T05:47:48+01:00"
- },
- {
-  "id": "2026-11-28-0530",
-  "titel": "Samstag, 28. November, 5:30 Uhr",
-  "beschreibung": "Die Ausgabe von Mitternacht und alles Neue bis 5:46 Uhr: Haushalt, Rente, Schwarzes Meer, Spanien, Gaza, Kanaren, Taiwan. Kapitel je Thema.",
-  "dauer": 316,
-  "groesse": 2510844,
-  "datum": "2026-11-28T05:47:57+01:00"
  }
 ]
