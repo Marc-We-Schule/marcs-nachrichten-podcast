@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-28-0530",
+  "titel": "Morgenausgabe, 28. Dezember 2026",
+  "beschreibung": "Serbien: Kandidat der Studentenbewegung wird Präsident. Beirut: Explosionen in Hochburg der Hisbollah. Trump spricht von der Befreiung Kubas, das Chipgesetz tritt ohne seine Unterschrift in Kraft.",
+  "dauer": 1366,
+  "groesse": 34674069,
+  "datum": "2026-12-28T04:24:54+01:00"
+ },
+ {
   "id": "2026-12-27-2000",
   "titel": "Abendausgabe, 27. Dezember 2026",
   "beschreibung": "Ukraine: mindestens zwölf Tote und erster Angriff nur mit eigenen Raketen. Libanon: Hisbollah bestätigt Tod ihres Militärchefs. Karibische Staaten wollen zwischen den USA und Kuba vermitteln. Dazu Rückblick auf 24 Stunden.",
@@ -310,13 +318,5 @@
   "dauer": 478,
   "groesse": 11654540,
   "datum": "2026-12-14T05:39:01+01:00"
- },
- {
-  "id": "2026-12-13-2000",
-  "titel": "Nachrichten 13.12.2026, 20:00",
-  "beschreibung": "Abendausgabe: Zweiter Toter beim Busunglück auf der A24, 14 Tote in Serbien, Israel plant Untersuchung zum 7. Oktober, Tanker auf Minen in Hormus, Selenskyj gegen Russland beim G20, AfD-Streit, Mélenchon, neue Kardinäle. Dazu Rückblick auf 24 Stunden. KI-Stimme.",
-  "dauer": 709,
-  "groesse": 17598047,
-  "datum": "2026-12-13T20:06:56+01:00"
  }
 ]

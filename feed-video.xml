@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe, 28. Dezember 2026 (Video)</title>
+   <description>Serbien: Kandidat der Studentenbewegung wird Präsident. Beirut: Explosionen in Hochburg der Hisbollah. Trump spricht von der Befreiung Kubas, das Chipgesetz tritt ohne seine Unterschrift in Kraft.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-28-0530</guid>
+   <pubDate>Mon, 28 Dec 2026 04:24:54 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-28-0530.mp4" length="34674069" type="video/mp4"/>
+   <itunes:duration>1366</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-28-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe, 27. Dezember 2026 (Video)</title>
    <description>Ukraine: mindestens zwölf Tote und erster Angriff nur mit eigenen Raketen. Libanon: Hisbollah bestätigt Tod ihres Militärchefs. Karibische Staaten wollen zwischen den USA und Kuba vermitteln. Dazu Rückblick auf 24 Stunden.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-27-2000</guid>
@@ -361,15 +370,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-14-0530.mp4" length="11654540" type="video/mp4"/>
    <itunes:duration>478</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-14-0530.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 13.12.2026, 20:00 (Video)</title>
-   <description>Abendausgabe: Zweiter Toter beim Busunglück auf der A24, 14 Tote in Serbien, Israel plant Untersuchung zum 7. Oktober, Tanker auf Minen in Hormus, Selenskyj gegen Russland beim G20, AfD-Streit, Mélenchon, neue Kardinäle. Dazu Rückblick auf 24 Stunden. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-13-2000</guid>
-   <pubDate>Sun, 13 Dec 2026 20:06:56 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-13-2000.mp4" length="17598047" type="video/mp4"/>
-   <itunes:duration>709</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-13-2000.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
