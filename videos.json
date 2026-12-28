@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-28-1333-brennpunkt",
+  "titel": "Brennpunkt: US-Angriff auf Kuba",
+  "beschreibung": "Die USA haben den Hafen von Havanna bombardiert. Was ist passiert, wie kam es dazu, was ist über die Drohnen bekannt, wer sagt was, und wie könnte es weitergehen? Stand: 28. Dezember 2026, 13:33 Uhr.",
+  "dauer": 1159,
+  "groesse": 29261227,
+  "datum": "2026-12-28T13:38:00+01:00"
+ },
+ {
   "id": "2026-12-28-0530",
   "titel": "Morgenausgabe, 28. Dezember 2026",
   "beschreibung": "Serbien: Kandidat der Studentenbewegung wird Präsident. Beirut: Explosionen in Hochburg der Hisbollah. Trump spricht von der Befreiung Kubas, das Chipgesetz tritt ohne seine Unterschrift in Kraft.",
@@ -302,21 +310,5 @@
   "dauer": 602,
   "groesse": 15181399,
   "datum": "2026-12-14T20:06:21+01:00"
- },
- {
-  "id": "2026-12-14-1100",
-  "titel": "Nachrichten 14.12.2026, 11:00",
-  "beschreibung": "Zwischenstand: 61 Tote nach Erdbeben in China, Israel beschließt Untersuchung zum 7. Oktober, EU-Sanktionspaket mit Sportverbot, Burnham wirft Russland Cyberangriff vor, Kuwait, Meta- und Microsoft-Störungen, Heil, Ifo, Mietrecht. KI-Stimme.",
-  "dauer": 470,
-  "groesse": 11333089,
-  "datum": "2026-12-14T11:04:17+01:00"
- },
- {
-  "id": "2026-12-14-0530",
-  "titel": "Nachrichten 14.12.2026, 5:30",
-  "beschreibung": "Morgenausgabe: Erdbeben in China, G20-Gipfel in Miami mit Putin per Video, Eisenkot bei Trump, Iran und Kuwait, Ermittlungen nach Busunglück, SPD-Arbeitnehmer für Heil, Bondi-Gedenken. KI-Stimme.",
-  "dauer": 478,
-  "groesse": 11654540,
-  "datum": "2026-12-14T05:39:01+01:00"
  }
 ]

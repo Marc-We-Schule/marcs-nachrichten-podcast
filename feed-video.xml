@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Brennpunkt: US-Angriff auf Kuba (Video)</title>
+   <description>Die USA haben den Hafen von Havanna bombardiert. Was ist passiert, wie kam es dazu, was ist über die Drohnen bekannt, wer sagt was, und wie könnte es weitergehen? Stand: 28. Dezember 2026, 13:33 Uhr.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-28-1333-brennpunkt</guid>
+   <pubDate>Mon, 28 Dec 2026 13:38:00 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-28-1333-brennpunkt.mp4" length="29261227" type="video/mp4"/>
+   <itunes:duration>1159</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-28-1333-brennpunkt.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe, 28. Dezember 2026 (Video)</title>
    <description>Serbien: Kandidat der Studentenbewegung wird Präsident. Beirut: Explosionen in Hochburg der Hisbollah. Trump spricht von der Befreiung Kubas, das Chipgesetz tritt ohne seine Unterschrift in Kraft.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-28-0530</guid>
@@ -352,24 +361,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-14-2000.mp4" length="15181399" type="video/mp4"/>
    <itunes:duration>602</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-14-2000.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 14.12.2026, 11:00 (Video)</title>
-   <description>Zwischenstand: 61 Tote nach Erdbeben in China, Israel beschließt Untersuchung zum 7. Oktober, EU-Sanktionspaket mit Sportverbot, Burnham wirft Russland Cyberangriff vor, Kuwait, Meta- und Microsoft-Störungen, Heil, Ifo, Mietrecht. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-14-1100</guid>
-   <pubDate>Mon, 14 Dec 2026 11:04:17 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-14-1100.mp4" length="11333089" type="video/mp4"/>
-   <itunes:duration>470</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-14-1100.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 14.12.2026, 5:30 (Video)</title>
-   <description>Morgenausgabe: Erdbeben in China, G20-Gipfel in Miami mit Putin per Video, Eisenkot bei Trump, Iran und Kuwait, Ermittlungen nach Busunglück, SPD-Arbeitnehmer für Heil, Bondi-Gedenken. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-14-0530</guid>
-   <pubDate>Mon, 14 Dec 2026 05:39:01 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-14-0530.mp4" length="11654540" type="video/mp4"/>
-   <itunes:duration>478</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-14-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
