@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-29-0530",
+  "titel": "Morgenausgabe, 29. Dezember 2026",
+  "beschreibung": "Kuba lehnt Gespräche unter Druck ab, und die Slowakei blockiert die EU. Dazu: die Suche in Leverkusen, Tote in der Ukraine, getroffene Tanker in der Straße von Hormus, ein getöteter General im Jemen und die teuersten Wetterkatastrophen des Jahres.",
+  "dauer": 1136,
+  "groesse": 28257412,
+  "datum": "2026-12-29T04:25:00+01:00"
+ },
+ {
   "id": "2026-12-28-2000",
   "titel": "Abendausgabe, 28. Dezember 2026",
   "beschreibung": "Die USA greifen Kuba an, Havanna bricht die Beziehungen ab. Dazu: Hauseinsturz in Leverkusen, Putin räumt den Raketenflug über Finnland ein, Hasina scheitert an der Grenze, Iran lehnt Gespräche ab, die Lufthansa-Flugbegleiter sagen Nein. Im zweiten Teil der Rückblick auf 24 Stunden.",
@@ -310,13 +318,5 @@
   "dauer": 430,
   "groesse": 10467251,
   "datum": "2026-12-15T05:39:41+01:00"
- },
- {
-  "id": "2026-12-14-2000",
-  "titel": "Nachrichten 14.12.2026, 20:00",
-  "beschreibung": "Abendausgabe: Putin beim G20 per Video, Feuerpausen bestätigt, EU-Sanktionen und Schröder, BSW stützt AfD-Antrag, Eisenkot, Kolumbien, neue Euro-Scheine, Musterungszentrum, Mietrecht. Dazu Rückblick auf 24 Stunden. KI-Stimme.",
-  "dauer": 602,
-  "groesse": 15181399,
-  "datum": "2026-12-14T20:06:21+01:00"
  }
 ]
