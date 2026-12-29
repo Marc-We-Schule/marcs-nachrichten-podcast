@@ -1,5 +1,34 @@
 [
  {
+  "id": "2026-12-29-2000",
+  "titel": "Abendausgabe, 29. Dezember 2026",
+  "beschreibung": "Leverkusen: vier Tote und ein Verdacht. Streit über Kuba im UN-Sicherheitsrat. Russland und die Ukraine wollen 1.400 Gefangene austauschen. Dazu der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.",
+  "dauer": 1693,
+  "groesse": 14733548,
+  "datum": "2026-12-29T18:45:59+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, FAZ, Spiegel, Tagesspiegel, taz, DW, Deutschlandfunk (Kurztext)",
+   "Österreich: ORF, Der Standard (Anfang)",
+   "Schweiz: SRF",
+   "Großbritannien: BBC",
+   "Irland: Irish Times, RTÉ",
+   "Frankreich: Le Figaro (Anfang)",
+   "Spanien: El País",
+   "Europa: Euronews",
+   "Polen: Notes from Poland",
+   "Ukraine: Kyiv Independent",
+   "Israel: Haaretz (Anfang), Jerusalem Post",
+   "Katar: Al Jazeera",
+   "VAE, staatsnah: The National",
+   "Indien: The Hindu",
+   "Singapur: Straits Times, CNA",
+   "Hongkong: SCMP (Überschrift)",
+   "Republik Kongo: Africanews",
+   "Kuba, unabhängig: 14ymedio",
+   "Vereinte Nationen: UN News (Primärquelle, Anfang)"
+  ]
+ },
+ {
   "id": "2026-12-29-0530",
   "titel": "Morgenausgabe, 29. Dezember 2026",
   "beschreibung": "Kuba lehnt Gespräche unter Druck ab, und die Slowakei blockiert die EU. Dazu: die Suche in Leverkusen, Tote in der Ukraine, getroffene Tanker in der Straße von Hormus, ein getöteter General im Jemen und die teuersten Wetterkatastrophen des Jahres.",
@@ -1629,13 +1658,5 @@
   "dauer": 609,
   "groesse": 4921780,
   "datum": "2026-11-30T05:51:20+01:00"
- },
- {
-  "id": "2026-11-29-0530",
-  "titel": "Sonntag, 29. November, 5:30 Uhr",
-  "beschreibung": "Die Ausgabe von Mitternacht und alles Neue bis 5:45 Uhr: BSW, Ukraine, Taiwan, Myanmar, Victoria-Wahl, Starlink im Iran-Krieg, Spanien wählt. Kapitel je Thema.",
-  "dauer": 305,
-  "groesse": 2415720,
-  "datum": "2026-11-29T05:47:48+01:00"
  }
 ]
