@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-29-2000",
+  "titel": "Abendausgabe, 29. Dezember 2026",
+  "beschreibung": "Leverkusen: vier Tote und ein Verdacht. Streit über Kuba im UN-Sicherheitsrat. Russland und die Ukraine wollen 1.400 Gefangene austauschen. Dazu der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.",
+  "dauer": 1699,
+  "groesse": 41929270,
+  "datum": "2026-12-29T18:45:59+01:00"
+ },
+ {
   "id": "2026-12-29-0530",
   "titel": "Morgenausgabe, 29. Dezember 2026",
   "beschreibung": "Kuba lehnt Gespräche unter Druck ab, und die Slowakei blockiert die EU. Dazu: die Suche in Leverkusen, Tote in der Ukraine, getroffene Tanker in der Straße von Hormus, ein getöteter General im Jemen und die teuersten Wetterkatastrophen des Jahres.",
@@ -302,21 +310,5 @@
   "dauer": 630,
   "groesse": 16156338,
   "datum": "2026-12-15T20:09:08+01:00"
- },
- {
-  "id": "2026-12-15-1100",
-  "titel": "Nachrichten 15.12.2026, 11:00",
-  "beschreibung": "Zwischenstand: Siegmunds erste Regierungserklärung, Räumung Rigaer Straße, größter Gefangenenaustausch, Busfahrer in U-Haft, Trump beim G20-Dinner, Iran gegen Blockade, Venezuela, Nvidia, JFK. KI-Stimme.",
-  "dauer": 370,
-  "groesse": 9416169,
-  "datum": "2026-12-15T11:03:48+01:00"
- },
- {
-  "id": "2026-12-15-0530",
-  "titel": "Nachrichten 15.12.2026, 5:30",
-  "beschreibung": "Morgenausgabe: G20 – Europäer gegen Putin, Trump relativiert; Handelsabkommen mit Indien und Vietnam; Israel greift im Libanon an, Marokko schickt Botschafterin; Iran droht; Comey; Siegmunds Regierungserklärung, Rigaer Straße, Saturn. KI-Stimme.",
-  "dauer": 430,
-  "groesse": 10467251,
-  "datum": "2026-12-15T05:39:41+01:00"
  }
 ]

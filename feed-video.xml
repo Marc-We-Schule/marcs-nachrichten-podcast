@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe, 29. Dezember 2026 (Video)</title>
+   <description>Leverkusen: vier Tote und ein Verdacht. Streit über Kuba im UN-Sicherheitsrat. Russland und die Ukraine wollen 1.400 Gefangene austauschen. Dazu der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-29-2000</guid>
+   <pubDate>Tue, 29 Dec 2026 18:45:59 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-29-2000.mp4" length="41929270" type="video/mp4"/>
+   <itunes:duration>1699</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-29-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe, 29. Dezember 2026 (Video)</title>
    <description>Kuba lehnt Gespräche unter Druck ab, und die Slowakei blockiert die EU. Dazu: die Suche in Leverkusen, Tote in der Ukraine, getroffene Tanker in der Straße von Hormus, ein getöteter General im Jemen und die teuersten Wetterkatastrophen des Jahres.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-29-0530</guid>
@@ -352,24 +361,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-15-2000.mp4" length="16156338" type="video/mp4"/>
    <itunes:duration>630</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-15-2000.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 15.12.2026, 11:00 (Video)</title>
-   <description>Zwischenstand: Siegmunds erste Regierungserklärung, Räumung Rigaer Straße, größter Gefangenenaustausch, Busfahrer in U-Haft, Trump beim G20-Dinner, Iran gegen Blockade, Venezuela, Nvidia, JFK. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-15-1100</guid>
-   <pubDate>Tue, 15 Dec 2026 11:03:48 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-15-1100.mp4" length="9416169" type="video/mp4"/>
-   <itunes:duration>370</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-15-1100.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 15.12.2026, 5:30 (Video)</title>
-   <description>Morgenausgabe: G20 – Europäer gegen Putin, Trump relativiert; Handelsabkommen mit Indien und Vietnam; Israel greift im Libanon an, Marokko schickt Botschafterin; Iran droht; Comey; Siegmunds Regierungserklärung, Rigaer Straße, Saturn. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-15-0530</guid>
-   <pubDate>Tue, 15 Dec 2026 05:39:41 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-15-0530.mp4" length="10467251" type="video/mp4"/>
-   <itunes:duration>430</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-15-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
