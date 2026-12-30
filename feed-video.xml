@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe, 30. Dezember 2026 (Video)</title>
+   <description>Leverkusen: Haftbefehl wegen achtfachen Mordes. Ukraine: schwere Angriffe vor der Waffenruhe und ein großer Gefangenenaustausch. Berlin rückt beim Angriff auf Kuba von den USA ab. Dazu der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-30-2000</guid>
+   <pubDate>Wed, 30 Dec 2026 18:44:28 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-30-2000.mp4" length="42386292" type="video/mp4"/>
+   <itunes:duration>1697</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-30-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe, 30. Dezember 2026 (Video)</title>
    <description>Kuba: Trump lobt die Gespräche. Leverkusen: fünfter Toter gefunden. Raketen auf Kiew kurz vor der Waffenruhe. Dazu weitere Nachrichten seit gestern Abend. Stand: 4:15 Uhr.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-30-0530</guid>
@@ -343,24 +352,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-16-2000.mp4" length="15449918" type="video/mp4"/>
    <itunes:duration>606</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-16-2000.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 16.12.2026, 11:00 (Video)</title>
-   <description>Zwischenstand: mehr Tote nach Angriffen auf die Ukraine, Austausch geht weiter, USA und China bei Chips, Nvidia-Ermittlungen, Abkommen EU–Indien, Rundfunkverträge in Magdeburg, SPD, Breuer, Nordkorea, Kurzmeldungen. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-16-1100</guid>
-   <pubDate>Wed, 16 Dec 2026 11:06:56 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-16-1100.mp4" length="10399162" type="video/mp4"/>
-   <itunes:duration>410</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-16-1100.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 16.12.2026, 5:30 (Video)</title>
-   <description>Morgenausgabe: G20-Erklärung ohne Klima und Ukraine, Selenskyj bietet Rücktritt an, Angriff auf Kiew, Anklage im Fall Pretti, Nvidia und Comey, Rigaer Straße, Energieverbrauch, Handball-Halbfinale, Kurzmeldungen. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-16-0530</guid>
-   <pubDate>Wed, 16 Dec 2026 05:39:36 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-16-0530.mp4" length="12008594" type="video/mp4"/>
-   <itunes:duration>472</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-16-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
