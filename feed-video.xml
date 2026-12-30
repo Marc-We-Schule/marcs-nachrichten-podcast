@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe, 30. Dezember 2026 (Video)</title>
+   <description>Kuba: Trump lobt die Gespräche. Leverkusen: fünfter Toter gefunden. Raketen auf Kiew kurz vor der Waffenruhe. Dazu weitere Nachrichten seit gestern Abend. Stand: 4:15 Uhr.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-30-0530</guid>
+   <pubDate>Wed, 30 Dec 2026 04:26:28 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-30-0530.mp4" length="34799986" type="video/mp4"/>
+   <itunes:duration>1394</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-30-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe, 29. Dezember 2026 (Video)</title>
    <description>Leverkusen: vier Tote und ein Verdacht. Streit über Kuba im UN-Sicherheitsrat. Russland und die Ukraine wollen 1.400 Gefangene austauschen. Dazu der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-29-2000</guid>
@@ -352,15 +361,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-16-0530.mp4" length="12008594" type="video/mp4"/>
    <itunes:duration>472</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-16-0530.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 15.12.2026, 20:00 (Video)</title>
-   <description>Abendausgabe: Siegmunds Remigrationsstelle, größter Gefangenenaustausch, G20-Streit um KI, EU-Parlament zu Verbrenner und EZB, Gesundheitsreform-Vorschläge, BGH zu Corona-Masken, Rigaer 94, Rückblick auf 24 Stunden. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-15-2000</guid>
-   <pubDate>Tue, 15 Dec 2026 20:09:08 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-15-2000.mp4" length="16156338" type="video/mp4"/>
-   <itunes:duration>630</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-15-2000.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
