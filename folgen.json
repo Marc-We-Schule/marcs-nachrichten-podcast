@@ -1,5 +1,39 @@
 [
  {
+  "id": "2026-12-31-0530",
+  "titel": "Morgenausgabe, 31. Dezember 2026",
+  "beschreibung": "Trump prüft neue Angriffe auf den Iran, in Riad gibt es eine Explosion, und in der Ukraine hat die Waffenruhe begonnen. Dazu: Merz' Neujahrsansprache, Cyberangriffe und was sich 2027 ändert. Stand: 04:15 Uhr.",
+  "dauer": 1521,
+  "groesse": 13301156,
+  "datum": "2026-12-31T04:24:54+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, FAZ, Spiegel, Tagesspiegel, taz, Deutschlandfunk (Kurztext)",
+   "Österreich: ORF, Der Standard (Anfang)",
+   "Schweiz: SRF",
+   "Großbritannien: BBC",
+   "Irland: Irish Times, RTÉ (Kurztext)",
+   "Frankreich: Le Figaro",
+   "Spanien: El País",
+   "Europa: Euronews",
+   "Dänemark: DR (Kurztext)",
+   "Ukraine: Kyiv Independent",
+   "Russland, Exilmedium: Meduza",
+   "USA: New York Times (Kurztext)",
+   "Iran, Exilmedium: Iran International",
+   "Israel: Jerusalem Post",
+   "Katar: Al Jazeera",
+   "VAE, staatsnah: The National",
+   "Indien: The Hindu",
+   "Singapur: Straits Times, CNA",
+   "Japan: Japan Times",
+   "Südkorea: Yonhap",
+   "Kuba, unabhängig: 14ymedio",
+   "Brasilien: Folha",
+   "Argentinien: Infobae",
+   "Vereinte Nationen: UN Press (Kurztext)"
+  ]
+ },
+ {
   "id": "2026-12-30-2000",
   "titel": "Abendausgabe, 30. Dezember 2026",
   "beschreibung": "Leverkusen: Haftbefehl wegen achtfachen Mordes. Ukraine: schwere Angriffe vor der Waffenruhe und ein großer Gefangenenaustausch. Berlin rückt beim Angriff auf Kuba von den USA ab. Dazu der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.",
@@ -1676,31 +1710,6 @@
    "Argentinien: Buenos Aires Times",
    "Uruguay: MercoPress",
    "Neuseeland: RNZ Pacific"
-  ]
- },
- {
-  "id": "2026-11-30-2000",
-  "titel": "Nachrichten 30.11.2026, 20:00 (Abendausgabe)",
-  "beschreibung": "Sarkozy: fünf Jahre Haft bestätigt. Sánchez tritt als Parteichef zurück. Gaza: erste Truppensteller. Estland schließt Grenze zu Russland. Polen: Veto gegen Lockerung des Abtreibungsrechts. Dazu der Rückblick auf 24 Stunden.",
-  "dauer": 567,
-  "groesse": 4578779,
-  "datum": "2026-11-30T20:07:16+01:00",
-  "quellen": [
-   "Deutschland: Tagesschau, Spiegel",
-   "Frankreich: France 24, Africanews",
-   "Österreich: ORF",
-   "Großbritannien: BBC",
-   "Ukraine: Kyiv Independent",
-   "Lettland (Exil): Meduza",
-   "Estland: ERR News",
-   "Katar: Al Jazeera",
-   "Kanada: Globe and Mail",
-   "USA: PBS NewsHour",
-   "Indien: The Hindu",
-   "Pakistan: Dawn",
-   "Nigeria: Premium Times",
-   "Neuseeland: RNZ",
-   "Brasilien: Folha (nur Überschrift)"
   ]
  }
 ]
