@@ -1,5 +1,38 @@
 [
  {
+  "id": "2026-12-31-2000",
+  "titel": "Abendausgabe, 31. Dezember 2026",
+  "beschreibung": "Iran droht nach Berichten über neue US-Angriffe, eine Lawine begräbt ein Dorf in Kaschmir, und in der Ukraine stirbt trotz Waffenruhe ein Kind. Dazu: das Verbot chinesischer Autos in den USA, Cyberangriffe, Silvester und der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.",
+  "dauer": 1994,
+  "groesse": 17380733,
+  "datum": "2026-12-31T18:43:32+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, FAZ, Spiegel, Tagesspiegel, DW, Deutschlandfunk (Kurztext)",
+   "Österreich: ORF, Der Standard (Anfang)",
+   "Schweiz: SRF, NZZ",
+   "Großbritannien: BBC, Middle East Eye",
+   "Irland: Irish Times",
+   "Frankreich: Le Figaro (Anfang), Le Monde, France 24 (Kurztext)",
+   "Spanien: El País",
+   "Norwegen: Aftenposten (Anfang)",
+   "Finnland: Helsingin Sanomat",
+   "Estland: ERR News",
+   "Europa: Euronews (Kurztext)",
+   "Ukraine: Kyiv Independent",
+   "Russland, Exilmedien: Meduza, Novaya Gazeta Europe",
+   "Israel: Jerusalem Post, Haaretz (Anfang)",
+   "VAE, staatsnah: The National",
+   "Iran, Exilmedium: Iran International",
+   "Australien: SMH",
+   "Tansania: The Citizen (Anfang)",
+   "Singapur: Straits Times, CNA",
+   "Kuba, unabhängig: 14ymedio",
+   "Kolumbien: El Tiempo",
+   "Peru: El Comercio (Anfang)",
+   "Argentinien: Infobae"
+  ]
+ },
+ {
   "id": "2026-12-31-0530",
   "titel": "Morgenausgabe, 31. Dezember 2026",
   "beschreibung": "Trump prüft neue Angriffe auf den Iran, in Riad gibt es eine Explosion, und in der Ukraine hat die Waffenruhe begonnen. Dazu: Merz' Neujahrsansprache, Cyberangriffe und was sich 2027 ändert. Stand: 04:15 Uhr.",
@@ -1662,54 +1695,6 @@
    "Lettland (Exil): Meduza",
    "USA: PBS NewsHour",
    "Katar: Al Jazeera"
-  ]
- },
- {
-  "id": "2026-12-01-1100",
-  "titel": "Nachrichten 01.12.2026, 11:00 (Zwischenstand)",
-  "beschreibung": "Großangriff auf Kiew. Ford beendet Autoproduktion in Köln. Kim Jong Un in Peking. UN-Bericht zu Israel im Libanon. Sieben Länder wollen Kinder aus Gaza holen.",
-  "dauer": 215,
-  "groesse": 1723000,
-  "datum": "2026-12-01T11:05:21+01:00",
-  "quellen": [
-   "Deutschland: Deutschlandfunk (Kurztext)",
-   "Schweiz: NZZ",
-   "Ukraine: Kyiv Independent",
-   "Katar: Al Jazeera",
-   "Singapur: Straits Times",
-   "Japan: Japan Times",
-   "Argentinien: Buenos Aires Times",
-   "Kanada: Globe and Mail (Kurztext)"
-  ]
- },
- {
-  "id": "2026-12-01-0530",
-  "titel": "Nachrichten 01.12.2026, 5:30",
-  "beschreibung": "Selenskyj warnt vor neuen Großangriffen. Kanada meldet KI-gestützte Cyberangriffe. Israel beginnt Rücknahme der Justizreform. Kim Jong Un auf dem Weg nach China. Russland schlägt Waffenruhe am AKW Saporischschja vor.",
-  "dauer": 349,
-  "groesse": 2828998,
-  "datum": "2026-12-01T05:47:59+01:00",
-  "quellen": [
-   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel, Deutschlandfunk (Kurztext)",
-   "Österreich: Der Standard",
-   "Schweiz: SRF (Kurztext)",
-   "Frankreich: Le Figaro, France 24 (Kurztext), RFI (Kurztext), franceinfo (Kurztext)",
-   "Schweden: Dagens Nyheter (Kurztext)",
-   "Großbritannien: BBC",
-   "Ukraine: Kyiv Independent",
-   "Lettland (Exil): Meduza",
-   "USA: PBS NewsHour",
-   "Katar: Al Jazeera",
-   "Indien: The Hindu",
-   "Singapur: Straits Times",
-   "Japan: Japan Times",
-   "Hongkong: SCMP (Kurztext)",
-   "Pakistan: Dawn (Kurztext)",
-   "Südafrika: Daily Maverick",
-   "Brasilien: Folha",
-   "Argentinien: Buenos Aires Times",
-   "Uruguay: MercoPress",
-   "Neuseeland: RNZ Pacific"
   ]
  }
 ]
