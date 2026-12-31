@@ -1,5 +1,13 @@
 [
  {
+  "id": "2026-12-31-2000",
+  "titel": "Abendausgabe, 31. Dezember 2026",
+  "beschreibung": "Iran droht nach Berichten über neue US-Angriffe, eine Lawine begräbt ein Dorf in Kaschmir, und in der Ukraine stirbt trotz Waffenruhe ein Kind. Dazu: das Verbot chinesischer Autos in den USA, Cyberangriffe, Silvester und der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.",
+  "dauer": 2000,
+  "groesse": 49870946,
+  "datum": "2026-12-31T18:43:32+01:00"
+ },
+ {
   "id": "2026-12-31-0530",
   "titel": "Morgenausgabe, 31. Dezember 2026",
   "beschreibung": "Trump prüft neue Angriffe auf den Iran, in Riad gibt es eine Explosion, und in der Ukraine hat die Waffenruhe begonnen. Dazu: Merz' Neujahrsansprache, Cyberangriffe und was sich 2027 ändert. Stand: 04:15 Uhr.",
@@ -286,21 +294,5 @@
   "dauer": 546,
   "groesse": 13788052,
   "datum": "2026-12-17T20:05:39+01:00"
- },
- {
-  "id": "2026-12-17-1100",
-  "titel": "Nachrichten 17.12.2026, 11:00",
-  "beschreibung": "Zwischenstand: Trumps Veto gegen Epstein-Gesetz, Bewährung für Scheuer, Schwesig hinter der Koalition, Mietrecht, Angriffe auf Saporischschja, Ölpreis, Pflege, KI-Training vor dem EuGH, Kurzmeldungen. KI-Stimme.",
-  "dauer": 350,
-  "groesse": 8606464,
-  "datum": "2026-12-17T11:08:01+01:00"
- },
- {
-  "id": "2026-12-17-0530",
-  "titel": "Nachrichten 17.12.2026, 5:30",
-  "beschreibung": "Morgenausgabe: Heil als SPD-Co-Chef nominiert, EU-Gipfel ernennt neuen EZB-Chef, Selenskyj nennt Trump-Aussage Unsinn, vier UN-Soldaten tot, Google zahlt eine Milliarde, Kanada beschuldigt Iran, Le Pen scheitert, Guterres-Nachfolge offen, BAMF und Syrer, Kurzmeldungen. KI-Stimme.",
-  "dauer": 417,
-  "groesse": 10387166,
-  "datum": "2026-12-17T05:38:18+01:00"
  }
 ]
