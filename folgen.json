@@ -30,6 +30,28 @@
   ]
  },
  {
+  "id": "2026-12-31-rueckblick",
+  "titel": "Rückblick seit dem Start (18.11. bis 31.12.2026)",
+  "beschreibung": "Der große Jahresrückblick von Marcs Nachrichten in 16 Kapiteln, etwa 39 Minuten: Ukraine, NATO, Iran-Krieg, Israel, USA, Deutschland, Wirtschaft, KI, Katastrophen, Abschiede, Korrekturen und die letzten Tage des Jahres mit dem US-Angriff auf Kuba. Stand 31.12.2026, Abend. Computerstimme, Meldungen nicht unabhängig geprüft.",
+  "dauer": 2351,
+  "groesse": 20672359,
+  "datum": "2026-12-31T20:55:46+01:00",
+  "quellen": [
+   "Ukraine und Russland: Kyiv Independent, BBC, Tagesschau, ORF, Spiegel, Euronews",
+   "Russland und die NATO, Sabotage: Tagesschau, BBC, Spiegel, Kyiv Independent, SRF, Tagesspiegel, Straits Times",
+   "Iran-Krieg, Golf und Jemen: Straits Times, Al Jazeera, Tagesschau, BBC, ORF, Spiegel",
+   "Israel, Gaza und Libanon: BBC, Al Jazeera, Tagesschau, Spiegel, Straits Times, Deutschlandfunk",
+   "USA und Trump: Tagesschau, BBC, Spiegel, Straits Times, Al Jazeera, PBS",
+   "Deutschland, Politik: Tagesschau, Spiegel, FAZ, Tagesspiegel, Deutschlandfunk, taz, ORF, MDR",
+   "Wirtschaft und neue Regeln: Tagesschau, FAZ, Spiegel, Tagesspiegel, ORF",
+   "Europa und die Welt der Institutionen: Tagesschau, Spiegel, ORF, Euronews, BBC, SRF, RTVE",
+   "Künstliche Intelligenz und Technik: Tagesschau, Straits Times, PBS, FAZ, ORF, Spiegel, Al Jazeera, BBC",
+   "Welt, Klima und Katastrophen: Tagesschau, BBC, ORF, Straits Times, Al Jazeera, Euronews, PBS",
+   "Abschiede: Tagesschau, BBC, NZZ, Tagesspiegel",
+   "Die letzten Tage, 28. bis 31. Dezember: Tagesschau, BBC, Spiegel, FAZ, Tagesspiegel, Al Jazeera, Kyiv Independent, Straits Times"
+  ]
+ },
+ {
   "id": "2026-12-31-2000",
   "titel": "Abendausgabe, 31. Dezember 2026",
   "beschreibung": "Iran droht nach Berichten über neue US-Angriffe, eine Lawine begräbt ein Dorf in Kaschmir, und in der Ukraine stirbt trotz Waffenruhe ein Kind. Dazu: das Verbot chinesischer Autos in den USA, Cyberangriffe, Silvester und der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.",
@@ -1657,58 +1679,6 @@
    "USA: PBS NewsHour",
    "Kanada: Globe and Mail",
    "Katar: Al Jazeera"
-  ]
- },
- {
-  "id": "2026-12-02-1100",
-  "titel": "Zwischenstand 2. Dezember 2026, 11:00",
-  "beschreibung": "Charkiw: Tote am Busbahnhof; Nvidia: neue Vorwürfe; Spritpreisdeckel jetzt mit Autobahn; Mauretanien: mindestens 224 Tote; NATO-Treffen; Sachsen-Anhalt vor möglicher AfD-Regierung; Westjordanland, Iran, Jemen, Sudan; Asien, KI, Wirtschaft. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md",
-  "dauer": 747,
-  "groesse": 6076006,
-  "datum": "2026-12-02T11:05:57+01:00",
-  "quellen": [
-   "Deutschland: Tagesschau, FAZ, Spiegel, Deutschlandfunk (Kurztext)",
-   "Österreich: Der Standard",
-   "Schweiz: SRF",
-   "Frankreich: Le Figaro, France 24 (Kurztext)",
-   "Spanien: El País",
-   "Großbritannien: BBC",
-   "EU: Euronews",
-   "Estland: ERR News",
-   "Ukraine: Kyiv Independent",
-   "USA: New York Times (Kurztext)",
-   "Katar: Al Jazeera",
-   "Indien: The Hindu"
-  ]
- },
- {
-  "id": "2026-12-02-0530",
-  "titel": "Morgenausgabe 2. Dezember 2026, 5:30",
-  "beschreibung": "Warren Buffett ist tot; Bootsunglück vor Mauretanien; Nvidia-Chef Huang zwölf Stunden vor dem Kongress; Rente auf der Zielgeraden; Spritpreisdeckel im Kabinett; NATO-Treffen; Libanon, Israel, Iran; Epstein-Gesetz und Sturm in Kalifornien; Welt kompakt und Wissenschaft. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md",
-  "dauer": 1167,
-  "groesse": 9440454,
-  "datum": "2026-12-02T05:53:40+01:00",
-  "quellen": [
-   "Deutschland: Tagesschau, Spiegel, FAZ, Tagesspiegel, Deutschlandfunk (Kurztext)",
-   "Österreich: Der Standard",
-   "Schweiz: SRF (Kurztext)",
-   "Frankreich: Le Figaro, France 24 (Kurztext), RFI (Kurztext), franceinfo (Kurztext)",
-   "Schweden: Dagens Nyheter (Kurztext)",
-   "Großbritannien: BBC",
-   "Ukraine: Kyiv Independent",
-   "Lettland (Exil): Meduza",
-   "USA: PBS NewsHour",
-   "Katar: Al Jazeera",
-   "Indien: The Hindu",
-   "Singapur: Straits Times",
-   "Japan: Japan Times",
-   "Hongkong: SCMP (Kurztext)",
-   "Pakistan: Dawn (Kurztext)",
-   "Südafrika: Daily Maverick",
-   "Brasilien: Folha",
-   "Argentinien: Buenos Aires Times",
-   "Uruguay: MercoPress",
-   "Neuseeland: RNZ Pacific"
   ]
  }
 ]
