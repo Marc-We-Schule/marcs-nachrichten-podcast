@@ -89,8 +89,13 @@ def sprecher(mund, augen_zu):
 def mundkurve(audio, fps, sek):
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], capture_output=True).stdout
     x = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
-    n = int(math.ceil(sek * fps)); win = 8000 // fps
-    rms = np.array([np.sqrt(np.mean(x[i * win:(i + 1) * win] ** 2)) if x[i * win:(i + 1) * win].size else 0 for i in range(n)])
+    n = int(math.ceil(sek * fps))
+    # Fenstergrenzen aus der echten Zeit berechnen (i / fps Sekunden = i * 8000 / fps Samples).
+    # Früher stand hier eine feste, ganzzahlig abgerundete Fensterlänge (8000 // fps). Bei 15 Bildern pro Sekunde
+    # ist das 533 statt 533,33 Samples: Der Mund lief dadurch pro Sekunde ein Stück hinter dem Ton her
+    # (nach 20 Minuten etwa 0,75 s, nach 33 Minuten etwa 1,2 s). Gemeldet von Marc am 01.01.2027 (Abendausgabe 31.12.).
+    g = [int(round(i * 8000 / fps)) for i in range(n + 1)]
+    rms = np.array([np.sqrt(np.mean(x[g[i]:g[i + 1]] ** 2)) if x[g[i]:g[i + 1]].size else 0 for i in range(n)])
     p = max(np.percentile(rms, 92), 1e-4); e = np.clip(rms / p, 0, 1) ** 0.8; e[rms < 0.004] = 0
     out, m = [], 0.0
     for v in e: m = max(v, m * 0.55); out.append(m)
