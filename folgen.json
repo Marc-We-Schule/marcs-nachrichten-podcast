@@ -1,5 +1,35 @@
 [
  {
+  "id": "2027-01-01-0530",
+  "titel": "Morgenausgabe, 1. Januar 2027",
+  "beschreibung": "Trump sagt, ein Angriff auf den Iran stehe nicht unmittelbar bevor, die USA erhöhen die Zölle auf Autos aus Kanada, und Kuba zeigt sich offen für Gespräche. Dazu: die Silvesternacht, höhere Spritpreise und Cyberangriffe. Stand: 04:15 Uhr.",
+  "dauer": 1332,
+  "groesse": 11586683,
+  "datum": "2027-01-01T04:24:18+01:00",
+  "quellen": [
+   "Deutschland: Tagesschau, FAZ, Spiegel, Tagesspiegel",
+   "Österreich: ORF, Der Standard (Anfang)",
+   "Großbritannien: BBC, Middle East Eye",
+   "Irland: RTÉ",
+   "Frankreich: Le Figaro (Anfang), RFI, franceinfo, Le Monde (Kurztext)",
+   "Spanien: El País (Anfang), El Mundo",
+   "Finnland: Helsingin Sanomat",
+   "Ukraine: Kyiv Independent",
+   "Israel: Jerusalem Post, Haaretz (Anfang)",
+   "Katar: Al Jazeera",
+   "VAE, staatsnah: The National",
+   "Indien: The Hindu",
+   "Singapur: Straits Times, CNA",
+   "Hongkong: SCMP (Kurztext)",
+   "Südkorea: Yonhap",
+   "Australien: SMH",
+   "Brasilien: Folha",
+   "Mexiko: El Universal",
+   "Argentinien: Infobae",
+   "USA: PBS NewsHour (Überschrift)"
+  ]
+ },
+ {
   "id": "2026-12-31-2000",
   "titel": "Abendausgabe, 31. Dezember 2026",
   "beschreibung": "Iran droht nach Berichten über neue US-Angriffe, eine Lawine begräbt ein Dorf in Kaschmir, und in der Ukraine stirbt trotz Waffenruhe ein Kind. Dazu: das Verbot chinesischer Autos in den USA, Cyberangriffe, Silvester und der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.",
@@ -1679,22 +1709,6 @@
    "Argentinien: Buenos Aires Times",
    "Uruguay: MercoPress",
    "Neuseeland: RNZ Pacific"
-  ]
- },
- {
-  "id": "2026-12-01-2000",
-  "titel": "Nachrichten 01.12.2026, 20:00 (Abendausgabe)",
-  "beschreibung": "Rentenkompromiss bei der Frührente. Fünf Tote in Kiew. Eisenkot vor Regierungsbildung in Israel. Bootsunglück vor Mauretanien. Michael Caine gestorben. Dazu der Rückblick auf 24 Stunden.",
-  "dauer": 318,
-  "groesse": 2565135,
-  "datum": "2026-12-01T20:05:45+01:00",
-  "quellen": [
-   "Deutschland: Tagesschau, Spiegel, FAZ",
-   "Österreich: ORF, Der Standard",
-   "Großbritannien: BBC",
-   "Lettland (Exil): Meduza",
-   "USA: PBS NewsHour",
-   "Katar: Al Jazeera"
   ]
  }
 ]
