@@ -86,8 +86,12 @@ def sprecher(mund, augen_zu):
         if mund >= 4: d.ellipse(s(210 - ow * .5, cy + oh * .45, 210 + ow * .5, cy + oh - 2), fill=(190, 80, 90))
     return im.resize((w, h), Image.LANCZOS)
 
+# An den Kapitelgrenzen hat die Tondatei winzige Zeitlücken (je etwa 0,06 s, bei 36 Kapiteln zusammen 2,2 s).
+# Ohne diesen Filter lässt ffmpeg sie beim Umwandeln weg, und Mund und Ton laufen auseinander. Er füllt sie mit Stille.
+LUECKEN = "aresample=async=1:min_hard_comp=0.01:first_pts=0"
+
 def mundkurve(audio, fps, sek):
-    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], capture_output=True).stdout
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-af", LUECKEN, "-ac", "1", "-ar", "8000", "-f", "s16le", "-"], capture_output=True).stdout
     x = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
     n = int(math.ceil(sek * fps))
     # Fenstergrenzen aus der echten Zeit berechnen (i / fps Sekunden = i * 8000 / fps Samples).
@@ -497,7 +501,7 @@ def main():
         cmd = basis + ["-ss", str(von), "-t", str(bis - von), "-i", audio, "-filter_complex", fg, "-map", "[v]", "-map", "3:a"] + kodek + ["-shortest", "-movflags", "+faststart", a.out]
     else:
         cmd = basis + ["-i", audio, "-i", mp, "-filter_complex", fg, "-map", "[v]", "-map", "3:a", "-map_metadata", "4"] + kodek + [
-               "-af", f"apad=pad_dur={len(seiten) * sps}", "-t", str(dauer + len(seiten) * sps), "-movflags", "+faststart", a.out]
+               "-af", f"{LUECKEN},apad=pad_dur={len(seiten) * sps}", "-t", str(dauer + len(seiten) * sps), "-movflags", "+faststart", a.out]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     dup = 30 // a.fps          # jedes Studiobild wird so oft geschrieben, dass der Strom 30 Bilder pro Sekunde hat (das Laufband bewegt sich mit 30)
     for n in range(n0, n_audio):

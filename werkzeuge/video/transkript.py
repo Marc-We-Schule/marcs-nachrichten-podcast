@@ -5,7 +5,8 @@ import numpy as np
 from faster_whisper import WhisperModel
 audio, out = sys.argv[1], sys.argv[2]
 m = WhisperModel(sys.argv[3] if len(sys.argv) > 3 else "small", device="cpu", compute_type="int8")
-raw = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
+# Der Filter füllt winzige Zeitlücken an den Kapitelgrenzen mit Stille (siehe LUECKEN in video.py)
+raw = subprocess.run(["ffmpeg", "-v", "error", "-i", audio, "-af", "aresample=async=1:min_hard_comp=0.01:first_pts=0", "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True).stdout
 x = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
 seg, info = m.transcribe(x, language="de", word_timestamps=True, beam_size=1, condition_on_previous_text=False)
 w = []
