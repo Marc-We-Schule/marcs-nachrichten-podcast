@@ -1,5 +1,13 @@
 [
  {
+  "id": "2027-01-01-0530",
+  "titel": "Morgenausgabe, 1. Januar 2027",
+  "beschreibung": "Trump sagt, ein Angriff auf den Iran stehe nicht unmittelbar bevor, die USA erhöhen die Zölle auf Autos aus Kanada, und Kuba zeigt sich offen für Gespräche. Dazu: die Silvesternacht, höhere Spritpreise und Cyberangriffe. Stand: 04:15 Uhr.",
+  "dauer": 1338,
+  "groesse": 32774866,
+  "datum": "2027-01-01T04:24:18+01:00"
+ },
+ {
   "id": "2026-12-31-2000",
   "titel": "Abendausgabe, 31. Dezember 2026",
   "beschreibung": "Iran droht nach Berichten über neue US-Angriffe, eine Lawine begräbt ein Dorf in Kaschmir, und in der Ukraine stirbt trotz Waffenruhe ein Kind. Dazu: das Verbot chinesischer Autos in den USA, Cyberangriffe, Silvester und der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.",
@@ -286,13 +294,5 @@
   "dauer": 385,
   "groesse": 9763290,
   "datum": "2026-12-18T05:37:47+01:00"
- },
- {
-  "id": "2026-12-17-2000",
-  "titel": "Nachrichten 17.12.2026, 20:00",
-  "beschreibung": "Abendausgabe: Kongress überstimmt Trumps Epstein-Veto, EZB erhöht Zinsen, Rekordstrafe für TikTok, Burnham will Oberhaus abschaffen, Ukraine und Sanktionen, Tanker im Golf, Lutnick zu Nvidia, Raketen aus Israel, Grippewelle, Rückblick auf 24 Stunden. KI-Stimme.",
-  "dauer": 546,
-  "groesse": 13788052,
-  "datum": "2026-12-17T20:05:39+01:00"
  }
 ]

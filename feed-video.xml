@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe, 1. Januar 2027 (Video)</title>
+   <description>Trump sagt, ein Angriff auf den Iran stehe nicht unmittelbar bevor, die USA erhöhen die Zölle auf Autos aus Kanada, und Kuba zeigt sich offen für Gespräche. Dazu: die Silvesternacht, höhere Spritpreise und Cyberangriffe. Stand: 04:15 Uhr.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2027-01-01-0530</guid>
+   <pubDate>Fri, 01 Jan 2027 04:24:18 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2027-01-01-0530.mp4" length="32774866" type="video/mp4"/>
+   <itunes:duration>1338</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2027-01-01-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe, 31. Dezember 2026 (Video)</title>
    <description>Iran droht nach Berichten über neue US-Angriffe, eine Lawine begräbt ein Dorf in Kaschmir, und in der Ukraine stirbt trotz Waffenruhe ein Kind. Dazu: das Verbot chinesischer Autos in den USA, Cyberangriffe, Silvester und der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2026-12-31-2000</guid>
@@ -334,15 +343,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-18-0530.mp4" length="9763290" type="video/mp4"/>
    <itunes:duration>385</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-18-0530.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 17.12.2026, 20:00 (Video)</title>
-   <description>Abendausgabe: Kongress überstimmt Trumps Epstein-Veto, EZB erhöht Zinsen, Rekordstrafe für TikTok, Burnham will Oberhaus abschaffen, Ukraine und Sanktionen, Tanker im Golf, Lutnick zu Nvidia, Raketen aus Israel, Grippewelle, Rückblick auf 24 Stunden. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-17-2000</guid>
-   <pubDate>Thu, 17 Dec 2026 20:05:39 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-17-2000.mp4" length="13788052" type="video/mp4"/>
-   <itunes:duration>546</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-17-2000.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
