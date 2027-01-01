@@ -1,5 +1,13 @@
 [
  {
+  "id": "2027-01-01-2000",
+  "titel": "Abendausgabe, 1. Januar 2027",
+  "beschreibung": "Achtzehn Tote in Gaza am Neujahrstag, Ende der Waffenruhe in der Ukraine, Bilanz der Silvesternacht, Sturm Eric, Kuba zeigt die zerbombte Drohnenfabrik. Dazu der Rückblick auf 24 Stunden.",
+  "dauer": 2171,
+  "groesse": 53209732,
+  "datum": "2027-01-01T18:48:02+01:00"
+ },
+ {
   "id": "2027-01-01-0530",
   "titel": "Morgenausgabe, 1. Januar 2027",
   "beschreibung": "Trump sagt, ein Angriff auf den Iran stehe nicht unmittelbar bevor, die USA erhöhen die Zölle auf Autos aus Kanada, und Kuba zeigt sich offen für Gespräche. Dazu: die Silvesternacht, höhere Spritpreise und Cyberangriffe. Stand: 04:15 Uhr.",
@@ -278,21 +286,5 @@
   "dauer": 744,
   "groesse": 18682530,
   "datum": "2026-12-18T20:08:32+01:00"
- },
- {
-  "id": "2026-12-18-1100",
-  "titel": "Nachrichten 18.12.2026, 11:00",
-  "beschreibung": "Zwischenstand: Bundesrat zur AfD-Prüfung, Spritpreisdeckel, Linke-Kandidatin fürs Präsidentenamt, Krim-Brücke, nach dem Epstein-Gesetz, Japans Zinsen, Proteste in Israel, Kurzmeldungen. KI-Stimme.",
-  "dauer": 329,
-  "groesse": 8241835,
-  "datum": "2026-12-18T11:08:19+01:00"
- },
- {
-  "id": "2026-12-18-0530",
-  "titel": "Nachrichten 18.12.2026, 5:30",
-  "beschreibung": "Morgenausgabe: Epstein-Gesetz in Kraft, Streit um Nvidia in Trumps Regierung, USA mit Abwanderung, Proteste in Israel, Krim-Brücke, Bundesrat zur AfD-Prüfung, Reserve, Rente, Verbrenner vertagt, Kurzmeldungen. KI-Stimme.",
-  "dauer": 385,
-  "groesse": 9763290,
-  "datum": "2026-12-18T05:37:47+01:00"
  }
 ]

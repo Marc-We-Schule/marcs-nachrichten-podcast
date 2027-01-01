@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe, 1. Januar 2027 (Video)</title>
+   <description>Achtzehn Tote in Gaza am Neujahrstag, Ende der Waffenruhe in der Ukraine, Bilanz der Silvesternacht, Sturm Eric, Kuba zeigt die zerbombte Drohnenfabrik. Dazu der Rückblick auf 24 Stunden.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2027-01-01-2000</guid>
+   <pubDate>Fri, 01 Jan 2027 18:48:02 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2027-01-01-2000.mp4" length="53209732" type="video/mp4"/>
+   <itunes:duration>2171</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2027-01-01-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe, 1. Januar 2027 (Video)</title>
    <description>Trump sagt, ein Angriff auf den Iran stehe nicht unmittelbar bevor, die USA erhöhen die Zölle auf Autos aus Kanada, und Kuba zeigt sich offen für Gespräche. Dazu: die Silvesternacht, höhere Spritpreise und Cyberangriffe. Stand: 04:15 Uhr.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2027-01-01-0530</guid>
@@ -325,24 +334,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-18-2000.mp4" length="18682530" type="video/mp4"/>
    <itunes:duration>744</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-18-2000.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 18.12.2026, 11:00 (Video)</title>
-   <description>Zwischenstand: Bundesrat zur AfD-Prüfung, Spritpreisdeckel, Linke-Kandidatin fürs Präsidentenamt, Krim-Brücke, nach dem Epstein-Gesetz, Japans Zinsen, Proteste in Israel, Kurzmeldungen. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-18-1100</guid>
-   <pubDate>Fri, 18 Dec 2026 11:08:19 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-18-1100.mp4" length="8241835" type="video/mp4"/>
-   <itunes:duration>329</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-18-1100.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Nachrichten 18.12.2026, 5:30 (Video)</title>
-   <description>Morgenausgabe: Epstein-Gesetz in Kraft, Streit um Nvidia in Trumps Regierung, USA mit Abwanderung, Proteste in Israel, Krim-Brücke, Bundesrat zur AfD-Prüfung, Reserve, Rente, Verbrenner vertagt, Kurzmeldungen. KI-Stimme.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-18-0530</guid>
-   <pubDate>Fri, 18 Dec 2026 05:37:47 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-18-0530.mp4" length="9763290" type="video/mp4"/>
-   <itunes:duration>385</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-18-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
