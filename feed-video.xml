@@ -12,6 +12,15 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Morgenausgabe, 2. Januar 2027 (Video)</title>
+   <description>Die USA und Israel greifen den Iran wieder massiv an, der oberste Führer war Ziel. Der Iran schießt Raketen auf Israel und die Golfstaaten. Dazu Kuba, die Ukraine, Kaschmir, Sturm Eric und Rückmeldungen auf Fragen.</description>
+   <guid isPermaLink="false">marcs-nachrichten-video-2027-01-02-0530</guid>
+   <pubDate>Sat, 02 Jan 2027 04:36:55 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2027-01-02-0530.mp4" length="28204197" type="video/mp4"/>
+   <itunes:duration>1152</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2027-01-02-0530.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Abendausgabe, 1. Januar 2027 (Video)</title>
    <description>Achtzehn Tote in Gaza am Neujahrstag, Ende der Waffenruhe in der Ukraine, Bilanz der Silvesternacht, Sturm Eric, Kuba zeigt die zerbombte Drohnenfabrik. Dazu der Rückblick auf 24 Stunden.</description>
    <guid isPermaLink="false">marcs-nachrichten-video-2027-01-01-2000</guid>
@@ -325,15 +334,6 @@
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-19-0530.mp4" length="14713093" type="video/mp4"/>
    <itunes:duration>586</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-19-0530.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Abendausgabe 18.12.2026, 20:00 (Video)</title>
-   <description>Teil 1: neu seit 11 Uhr – Bundesrat beschließt Prüfung eines AfD-Verbots, Aigner nominiert, Iran-Diplomatie in Berlin, Erdbeben vor Japan, Saluschnyj tritt zurück, Handballerinnen im EM-Finale. Teil 2: Rückblick auf 24 Stunden. Ausblick auf Samstag.</description>
-   <guid isPermaLink="false">marcs-nachrichten-video-2026-12-18-2000</guid>
-   <pubDate>Fri, 18 Dec 2026 20:08:32 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/video/videos/2026-12-18-2000.mp4" length="18682530" type="video/mp4"/>
-   <itunes:duration>744</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-18-2000.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
