@@ -12,6 +12,46 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Brennpunkt: Neuer Krieg gegen den Iran</title>
+   <description>Die USA und Israel haben in der Nacht einen neuen Großangriff auf den Iran begonnen, der Iran schlägt zurück. Was ist passiert, wie kam es dazu, stimmt Trumps Begründung, wer sagt was, und was wissen wir nicht? Stand: 2. Januar 2027, 16:02 Uhr.
+
+Kapitel:
+00:00 Worum es geht
+00:59 Was ist passiert
+03:14 Der Gegenschlag
+05:06 Wie es den Menschen geht
+06:28 Wie es dazu kam
+08:22 Ein alter Konflikt
+09:46 Trumps Begründung im Faktencheck
+12:55 Stimmen aus den USA, Israel und dem Iran
+15:20 Reaktionen aus Deutschland und Europa
+17:18 Reaktionen aus der Welt
+18:40 Was sagt das Völkerrecht
+20:06 Öl, Gas und Benzin
+21:48 Gesichert, behauptet, unbekannt
+23:13 Wie geht es weiter
+
+Quellen dieser Ausgabe:
+Deutschland: Tagesschau, Tagesspiegel, FAZ, taz, Bundesregierung (Primärquelle)
+USA: CNN, NPR, Fox News, The Center Square, Council on Foreign Relations, US-Verfassung (Primärquelle)
+Großbritannien und Irland: BBC, RTÉ, Irish Times
+Israel: Jerusalem Post, Haaretz
+Iran (Exil, oppositionsnah): Iran International
+Golfstaaten (staatlich oder staatsnah): Al Jazeera (Katar), The National (VAE)
+Europa: SRF, NZZ (Anfang), Euronews, Aftenposten, franceinfo
+Asien: Straits Times (mit Reuters), The Hindu (Anfang), Channel NewsAsia, Kathmandu Post, Scroll.in, The Wire
+Lateinamerika: Infobae, La Tercera
+Vereinte Nationen: UN-Charta (Primärquelle)
+
+Feedback und Fragen: https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF</description>
+   <content:encoded><![CDATA[<p>Die USA und Israel haben in der Nacht einen neuen Großangriff auf den Iran begonnen, der Iran schlägt zurück. Was ist passiert, wie kam es dazu, stimmt Trumps Begründung, wer sagt was, und was wissen wir nicht? Stand: 2. Januar 2027, 16:02 Uhr.</p><p>Kapitel:<br>00:00 Worum es geht<br>00:59 Was ist passiert<br>03:14 Der Gegenschlag<br>05:06 Wie es den Menschen geht<br>06:28 Wie es dazu kam<br>08:22 Ein alter Konflikt<br>09:46 Trumps Begründung im Faktencheck<br>12:55 Stimmen aus den USA, Israel und dem Iran<br>15:20 Reaktionen aus Deutschland und Europa<br>17:18 Reaktionen aus der Welt<br>18:40 Was sagt das Völkerrecht<br>20:06 Öl, Gas und Benzin<br>21:48 Gesichert, behauptet, unbekannt<br>23:13 Wie geht es weiter</p><p>Quellen dieser Ausgabe:<br>Deutschland: Tagesschau, Tagesspiegel, FAZ, taz, Bundesregierung (Primärquelle)<br>USA: CNN, NPR, Fox News, The Center Square, Council on Foreign Relations, US-Verfassung (Primärquelle)<br>Großbritannien und Irland: BBC, RTÉ, Irish Times<br>Israel: Jerusalem Post, Haaretz<br>Iran (Exil, oppositionsnah): Iran International<br>Golfstaaten (staatlich oder staatsnah): Al Jazeera (Katar), The National (VAE)<br>Europa: SRF, NZZ (Anfang), Euronews, Aftenposten, franceinfo<br>Asien: Straits Times (mit Reuters), The Hindu (Anfang), Channel NewsAsia, Kathmandu Post, Scroll.in, The Wire<br>Lateinamerika: Infobae, La Tercera<br>Vereinte Nationen: UN-Charta (Primärquelle)</p><p>Feedback und Fragen: <a href="https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF">https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF</a></p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2027-01-02-1602-brennpunkt</guid>
+   <pubDate>Sat, 02 Jan 2027 16:24:36 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2027-01-02-1602-brennpunkt.m4a" length="12492059" type="audio/x-m4a"/>
+   <itunes:duration>1442</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2027-01-02-1602-brennpunkt.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Morgenausgabe, 2. Januar 2027</title>
    <description>Die USA und Israel greifen den Iran wieder massiv an, der oberste Führer war Ziel. Der Iran schießt Raketen auf Israel und die Golfstaaten. Dazu Kuba, die Ukraine, Kaschmir, Sturm Eric und Rückmeldungen auf Fragen.
 
@@ -3675,100 +3715,6 @@ Feedback und Fragen: https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF</descript
    <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-03-2000.m4a" length="6878931" type="audio/x-m4a"/>
    <itunes:duration>802</itunes:duration>
    <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-03-2000.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Zwischenstand 3. Dezember 2026, 11:00</title>
-   <description>Kiew: Einkaufszentrum getroffen, Botschafter einbestellt; NSA und Tech-Firmen warnen zur Verschlüsselung; Israel: Bennetts Abgeordnete laufen über; stärkster El Niño; Epstein-Gesetz; Bundespolizeichef in Moskau; Deutschland, Europa, Welt, Kultur. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md
-
-Kapitel:
-00:00 Begrüßung und Überblick
-01:42 Kiew: Einkaufszentrum getroffen
-02:30 Berlin bestellt den russischen Botschafter ein
-03:06 Bundespolizeichef heimlich in Moskau
-03:46 NATO uneins, Brief gegen Witkoff, Urteil zu Krim-Kindern
-04:35 Warnung zur Verschlüsselung im Internet
-05:52 Israel: Bennetts Abgeordnete laufen über
-06:27 Gaza, Westjordanland und Iran
-07:04 Klima: El Niño so stark wie nie
-07:46 USA: Epstein-Gesetz und Hinrichtungstermin
-08:29 Deutschland: Mafia, AfD-Wähler, rechtsextreme Jugend
-09:15 Syrien bremst Abschiebungen
-09:39 Wirtschaft und Alltag
-10:24 Europa: Atomschirm, Nobelkomitee, Computerausfall
-11:11 Welt: Nordkorea, Bangladesch, Venezuela, Botswana
-11:51 Kultur
-12:12 Ausblick auf den Rest des Tages
-
-Quellen dieser Ausgabe:
-Deutschland: Tagesschau, Tagesspiegel, FAZ, Spiegel, taz
-Österreich: ORF
-Schweiz: NZZ
-Großbritannien: BBC
-Frankreich: Le Figaro
-Italien: Repubblica
-EU: Euronews
-Ukraine: Kyiv Independent
-Lettland (Exil): Meduza
-Katar: Al Jazeera
-Indien: The Hindu
-Singapur: Straits Times
-Japan: Japan Times
-Südkorea: Yonhap
-Australien: SMH
-
-Archiv-Eintrag dieser Ausgabe (nur für Marc): https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md#1101-uhr-zwischenstand-1100
-Feedback und Fragen: https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF</description>
-   <content:encoded><![CDATA[<p>Kiew: Einkaufszentrum getroffen, Botschafter einbestellt; NSA und Tech-Firmen warnen zur Verschlüsselung; Israel: Bennetts Abgeordnete laufen über; stärkster El Niño; Epstein-Gesetz; Bundespolizeichef in Moskau; Deutschland, Europa, Welt, Kultur. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:42 Kiew: Einkaufszentrum getroffen<br>02:30 Berlin bestellt den russischen Botschafter ein<br>03:06 Bundespolizeichef heimlich in Moskau<br>03:46 NATO uneins, Brief gegen Witkoff, Urteil zu Krim-Kindern<br>04:35 Warnung zur Verschlüsselung im Internet<br>05:52 Israel: Bennetts Abgeordnete laufen über<br>06:27 Gaza, Westjordanland und Iran<br>07:04 Klima: El Niño so stark wie nie<br>07:46 USA: Epstein-Gesetz und Hinrichtungstermin<br>08:29 Deutschland: Mafia, AfD-Wähler, rechtsextreme Jugend<br>09:15 Syrien bremst Abschiebungen<br>09:39 Wirtschaft und Alltag<br>10:24 Europa: Atomschirm, Nobelkomitee, Computerausfall<br>11:11 Welt: Nordkorea, Bangladesch, Venezuela, Botswana<br>11:51 Kultur<br>12:12 Ausblick auf den Rest des Tages</p><p>Quellen dieser Ausgabe:<br>Deutschland: Tagesschau, Tagesspiegel, FAZ, Spiegel, taz<br>Österreich: ORF<br>Schweiz: NZZ<br>Großbritannien: BBC<br>Frankreich: Le Figaro<br>Italien: Repubblica<br>EU: Euronews<br>Ukraine: Kyiv Independent<br>Lettland (Exil): Meduza<br>Katar: Al Jazeera<br>Indien: The Hindu<br>Singapur: Straits Times<br>Japan: Japan Times<br>Südkorea: Yonhap<br>Australien: SMH</p><p>Archiv-Eintrag dieser Ausgabe (nur für Marc): <a href="https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md#1101-uhr-zwischenstand-1100">https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md#1101-uhr-zwischenstand-1100</a><br>Feedback und Fragen: <a href="https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF">https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF</a></p>]]></content:encoded>
-   <guid isPermaLink="false">marcs-nachrichten-2026-12-03-1100</guid>
-   <pubDate>Thu, 03 Dec 2026 11:11:51 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-03-1100.m4a" length="6712217" type="audio/x-m4a"/>
-   <itunes:duration>777</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-03-1100.chapters.json" type="application/json+chapters"/>
-  </item>
-  <item>
-   <title>Morgenausgabe 3. Dezember 2026, 5:30</title>
-   <description>Ukraine: mindestens 25 Tote am Mittwoch; Nvidia: Chefjurist widerspricht Huang; Israel: Bennett zieht rote Linie; Merkel warnt vor AfD-Ministerpräsident; November über zwei Grad wärmer; Sánchez, Fort Hood, Mauretanien, Riad, Welt, KI-Studie, Nachruf. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md
-
-Kapitel:
-00:00 Begrüßung und Überblick
-01:25 Ukraine: Mindestens 25 Tote an einem Tag
-02:34 Nvidia: Chefjurist widerspricht dem Konzernchef
-03:29 Israel: Bennett lehnt Unterstützung arabischer Parteien ab
-04:04 Sachsen-Anhalt: Merkel warnt vor AfD-Ministerpräsident
-04:50 Deutschland: Angriffe auf Supermärkte, Klinikbrand
-05:26 Klima: November mehr als zwei Grad wärmer
-05:59 Spanien: Polizei erhebt Vorwürfe gegen den abgewählten Regierungschef
-06:26 USA: Hinrichtung erlaubt, Vergleich für Epstein-Opfer
-07:12 Mauretanien: UN befürchtet Hunderte Tote
-07:34 Nahost: Rakete trifft Bürohaus in Riad
-08:06 Welt: Hunger, Armut, Urteile
-09:00 Künstliche Intelligenz: Studie und Warnung
-09:43 Nachruf: Moshe Zimmermann
-10:01 Ausblick auf heute
-
-Quellen dieser Ausgabe:
-Deutschland: Tagesschau, Spiegel, FAZ, BR
-Österreich: ORF
-Großbritannien: BBC
-Frankreich: Le Figaro, Le Monde
-Ukraine: Kyiv Independent
-Lettland (Exil): Meduza
-USA: PBS NewsHour
-Katar: Al Jazeera
-Indien: The Hindu
-Singapur: Straits Times
-Japan: Japan Times
-Argentinien: Buenos Aires Times
-Neuseeland: RNZ Pacific
-
-Archiv-Eintrag dieser Ausgabe (nur für Marc): https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md#0545-uhr-morgenausgabe-530
-Feedback und Fragen: https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF</description>
-   <content:encoded><![CDATA[<p>Ukraine: mindestens 25 Tote am Mittwoch; Nvidia: Chefjurist widerspricht Huang; Israel: Bennett zieht rote Linie; Merkel warnt vor AfD-Ministerpräsident; November über zwei Grad wärmer; Sánchez, Fort Hood, Mauretanien, Riad, Welt, KI-Studie, Nachruf. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:25 Ukraine: Mindestens 25 Tote an einem Tag<br>02:34 Nvidia: Chefjurist widerspricht dem Konzernchef<br>03:29 Israel: Bennett lehnt Unterstützung arabischer Parteien ab<br>04:04 Sachsen-Anhalt: Merkel warnt vor AfD-Ministerpräsident<br>04:50 Deutschland: Angriffe auf Supermärkte, Klinikbrand<br>05:26 Klima: November mehr als zwei Grad wärmer<br>05:59 Spanien: Polizei erhebt Vorwürfe gegen den abgewählten Regierungschef<br>06:26 USA: Hinrichtung erlaubt, Vergleich für Epstein-Opfer<br>07:12 Mauretanien: UN befürchtet Hunderte Tote<br>07:34 Nahost: Rakete trifft Bürohaus in Riad<br>08:06 Welt: Hunger, Armut, Urteile<br>09:00 Künstliche Intelligenz: Studie und Warnung<br>09:43 Nachruf: Moshe Zimmermann<br>10:01 Ausblick auf heute</p><p>Quellen dieser Ausgabe:<br>Deutschland: Tagesschau, Spiegel, FAZ, BR<br>Österreich: ORF<br>Großbritannien: BBC<br>Frankreich: Le Figaro, Le Monde<br>Ukraine: Kyiv Independent<br>Lettland (Exil): Meduza<br>USA: PBS NewsHour<br>Katar: Al Jazeera<br>Indien: The Hindu<br>Singapur: Straits Times<br>Japan: Japan Times<br>Argentinien: Buenos Aires Times<br>Neuseeland: RNZ Pacific</p><p>Archiv-Eintrag dieser Ausgabe (nur für Marc): <a href="https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md#0545-uhr-morgenausgabe-530">https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md#0545-uhr-morgenausgabe-530</a><br>Feedback und Fragen: <a href="https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF">https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF</a></p>]]></content:encoded>
-   <guid isPermaLink="false">marcs-nachrichten-2026-12-03-0530</guid>
-   <pubDate>Thu, 03 Dec 2026 05:49:48 +0100</pubDate>
-   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-03-0530.m4a" length="5460870" type="audio/x-m4a"/>
-   <itunes:duration>632</itunes:duration>
-   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2026-12-03-0530.chapters.json" type="application/json+chapters"/>
   </item>
  </channel>
 </rss>
