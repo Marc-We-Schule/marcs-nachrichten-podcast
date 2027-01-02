@@ -236,9 +236,20 @@
     "Claude": "Klohd",
     "Sokhiev": "Sochijew",
     "Magyar": "Madjar",
-    "Kompany": "Kompani"
+    "Kompany": "Kompani",
+    "OpenAI": "Open A I",
+    "Anthropic": "Antropic",
+    "Eisenkot": "Eisenkott",
+    "Mykolajiw": "Mikolajiw",
+    "Deschwanden": "Desch-Wanden",
+    "Mélenchon": "Melanschon"
    },
    "pruefung": "02.01.2027: erster Test mit 51 Namen."
+  },
+  "en-US-AndrewNeural": {
+   "basis": false,
+   "hinweis": "Rein englische Stimme fuer englische Originalzitate ([[Z]]). Absichtlich leer, damit die deutsche Liste englische Saetze nicht verfaelscht.",
+   "woerter": {}
   }
  }
 }

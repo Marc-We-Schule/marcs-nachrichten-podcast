@@ -45,7 +45,8 @@ def synth_pocket(text, stimme, out):
     with wave.open(wav, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(modell.sample_rate); w.writeframes(pcm.tobytes())
     # MP3 wie bei den anderen Stimmen (24 kHz mono, Qualität 4); Datei danach wieder löschen
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-c:a", "libmp3lame", "-q:a", "4", out], check=True)
+    # Lautstärke angleichen: Pocket TTS ist etwa 10 dB leiser als die edge-tts-Stimmen, englische Zitate würden sonst herausplatzen
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", wav, "-af", "loudnorm=I=-20:TP=-2:LRA=11", "-ar", "24000", "-c:a", "libmp3lame", "-q:a", "4", out], check=True)
     os.remove(wav)
 
 def teile(text):

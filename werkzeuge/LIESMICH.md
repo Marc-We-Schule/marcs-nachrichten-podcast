@@ -24,4 +24,6 @@ Marc hat nach Hörproben die deutsche Stimme **juergen** gewählt (Pocket TTS vo
 - **Aufruf:** `python3 sprich.py pocket:juergen kapitel.txt kapitel.mp3` (statt `en-US-BrianMultilingualNeural`). Zitatstimme (4. Argument) bleibt aus.
 - **Aussprache:** Für `pocket:juergen` gilt die deutsche Grundliste in `aussprache.json` („Schi Dschinping“ usw.), weil die Stimme deutsch ist. Die Brian-Sonderlisten (z. B. „Die“ → „Dieh“) gehören nur zu Brian. Die Einträge sind für juergen **noch nicht angehört**: erste Folgen prüfen, Namen mit falscher Aussprache melden.
 - **Tempo:** 42 Sekunden Sprache in etwa 13 Sekunden Rechenzeit (4 Kerne, Cloud-Umgebung). Eine 10-Minuten-Folge braucht daher etwa 3 bis 4 Minuten.
+- **Englische Originalzitate (Marc, 02.01.2027):** im Text mit `[[Z]]…[[/Z]]` markieren und `en-US-AndrewNeural` als 4. Argument angeben. Deutsche Zitate ohne Marker. Andrew hat in `aussprache.json` eine eigene leere Liste, damit die deutsche Liste das Englische nicht verfälscht.
+- **Lautstärke:** `sprich.py` hebt juergen auf etwa -20 LUFS an (so laut wie die edge-tts-Stimmen).
 - Auf Marcs Hetzner-Server nicht laufen lassen (2 Kerne, 4 GB RAM, dort laufen schon andere Apps).
