@@ -1,5 +1,13 @@
 [
  {
+  "id": "2027-01-02-1602-brennpunkt",
+  "titel": "Brennpunkt: Neuer Krieg gegen den Iran",
+  "beschreibung": "Die USA und Israel haben in der Nacht einen neuen Großangriff auf den Iran begonnen, der Iran schlägt zurück. Was ist passiert, wie kam es dazu, stimmt Trumps Begründung, wer sagt was, und was wissen wir nicht? Stand: 2. Januar 2027, 16:02 Uhr.",
+  "dauer": 1448,
+  "groesse": 35703960,
+  "datum": "2027-01-02T16:24:36+01:00"
+ },
+ {
   "id": "2027-01-02-0530",
   "titel": "Morgenausgabe, 2. Januar 2027",
   "beschreibung": "Die USA und Israel greifen den Iran wieder massiv an, der oberste Führer war Ziel. Der Iran schießt Raketen auf Israel und die Golfstaaten. Dazu Kuba, die Ukraine, Kaschmir, Sturm Eric und Rückmeldungen auf Fragen.",
@@ -270,21 +278,5 @@
   "dauer": 626,
   "groesse": 15607087,
   "datum": "2026-12-19T20:06:23+01:00"
- },
- {
-  "id": "2026-12-19-1100",
-  "titel": "Zwischenstand 19.12.2026, 11:00",
-  "beschreibung": "Neu seit 5:30: Großer israelischer Militäreinsatz im Westjordanland, Rumänien beschuldigt Russland, Oklahoma klagt wegen Epstein-Akten, Merz zum Breitscheidplatz-Jahrestag, Siegmund will an AfD-Arbeitsgruppe teilnehmen. Ausblick auf den Rest des Tages.",
-  "dauer": 326,
-  "groesse": 8231532,
-  "datum": "2026-12-19T11:08:12+01:00"
- },
- {
-  "id": "2026-12-19-0530",
-  "titel": "Morgenausgabe 19.12.2026, 5:30",
-  "beschreibung": "Neu seit gestern 20 Uhr: 35 Jahre Haft für Mangione, Dobrindt bremst AfD-Arbeitsgruppe, ICE-Unfall in Brandenburg, zehn Jahre Breitscheidplatz, Trump droht Südkorea, Drohnen treffen Schiffe vor Rumänien, Frankreichs Haushalt. Ausblick auf Samstag.",
-  "dauer": 586,
-  "groesse": 14713093,
-  "datum": "2026-12-19T05:40:18+01:00"
  }
 ]
