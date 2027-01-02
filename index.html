@@ -25,6 +25,7 @@ audio,video{width:100%;margin-top:6px;border-radius:10px;background:#000}
 .kap{margin:8px 0 0;padding:0;list-style:none;font-size:14px}
 .kap li{padding:7px 4px;border-top:1px solid var(--line);cursor:pointer}.kap li:hover{background:var(--bg)}
 .kap span{color:var(--mut);margin-right:8px;font-variant-numeric:tabular-nums}
+.kapknopf{margin:8px 0 0;min-height:36px;padding:4px 10px}.kap[hidden]{display:none}.archiv{font-size:14px;margin:6px 0 0}
 details summary{cursor:pointer;font-weight:600}
 .fehler{color:var(--acc)}
 .tempo{display:flex;gap:6px;align-items:center;margin:8px 0 0;font-size:14px}.tempo button{min-height:36px;padding:4px 10px}.stand{font-size:13px;color:var(--mut);margin:4px 0 0}
@@ -98,12 +99,18 @@ function baue(f,hatVideo){
  zeigeTempo();
  $("h2",c).textContent=f.titel;if(brenn){const b=document.createElement("span");b.className="badge";b.textContent="Brennpunkt";$("h2",c).appendChild(b)}
  $(".mut",c).textContent=datum(f.datum)+" · "+zeit(f.dauer);$("p",c).textContent=f.beschreibung;
+ // Archiv-Eintrag der Ausgabe (Wunsch von Marc, 02.01.2027): Link auf das private Archiv, öffnet nur für Marc (GitHub-Anmeldung nötig)
+ if(f.archiv){const pa=document.createElement("p");pa.className="archiv";const la=document.createElement("a");la.href=f.archiv;la.target="_blank";la.rel="noopener";la.textContent="Archiv-Eintrag dieser Ausgabe (nur für Marc)";pa.appendChild(la);$("p",c).after(pa)}
  // Quellen (Medien, aus denen die Ausgabe berichtet) als Aufklappfeld; fehlt das Feld, bleibt es versteckt
  if(f.quellen&&f.quellen.length){const q=$(".quellen",c);q.hidden=false;f.quellen.forEach(z=>{const d=document.createElement("div");d.textContent=z;q.appendChild(d)})}
  const vb=$('[data-m="video"]',c);if(!hatVideo){vb.disabled=true;vb.title="Zu dieser Folge gibt es kein Video"}
  let kapitel=null,player=null;
  async function zeigeKap(){if(kapitel===null){try{kapitel=(await lade("folgen/"+f.id+".chapters.json")).chapters||[]}catch(e){kapitel=[]}}
-  const ul=$(".kap",c);ul.innerHTML="";kapitel.forEach(k=>{const li=document.createElement("li");li.innerHTML="<span>"+zeit(k.startTime)+"</span>";li.append(k.title.replace(/^\d+\.\s*/,""));
+  const ul=$(".kap",c);
+  // Knopf einmalig anlegen: klappt die Kapitelliste zu und wieder auf
+  if(!c.querySelector(".kapknopf")){const kb=document.createElement("button");kb.type="button";kb.className="kapknopf";kb.textContent="Kapitel ausblenden";
+   kb.onclick=()=>{ul.hidden=!ul.hidden;kb.textContent=ul.hidden?"Kapitel einblenden":"Kapitel ausblenden"};ul.before(kb)}
+  ul.innerHTML="";kapitel.forEach(k=>{const li=document.createElement("li");li.innerHTML="<span>"+zeit(k.startTime)+"</span>";li.append(k.title.replace(/^\d+\.\s*/,""));
    li.onclick=()=>{if(player){player.currentTime=k.startTime;player.play()}};ul.appendChild(li)})}
  function setze(m,spielen){
   merke(m);c.querySelectorAll("[data-m]").forEach(b=>b.classList.toggle("on",b.dataset.m===m));

@@ -26,6 +26,17 @@ def abschnitt(text, suchwort):
             return t
     return None
 
+# Adresse des (privaten) Archivs auf GitHub. Der Link öffnet nur für Marc, wenn er bei GitHub angemeldet ist;
+# für alle anderen zeigt GitHub "nicht gefunden". Im öffentlichen Repo steht nur diese Adresse, kein Archivtext.
+ARCHIV_URL = "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/"
+
+def anker(sektion):
+    """Baut den Sprunganker wie GitHub ihn für die Überschrift '## ...' der Ausgabe erzeugt:
+    klein schreiben, alles außer Buchstaben, Ziffern, Leerzeichen und Bindestrichen weglassen, Leerzeichen zu '-'."""
+    kopf = sektion.split("\n", 1)[0].strip().lower()
+    kopf = "".join(ch for ch in kopf if ch.isalnum() or ch in " -_")
+    return kopf.replace(" ", "-")
+
 def quellen_von(sektion):
     """Liest die Zeilen '- **Region:** Medium, Medium' unter '### Quellenübersicht'."""
     # Die Aufzählung endet an der ersten Leerzeile (danach folgen Erreichbarkeitstest usw.).
@@ -43,21 +54,25 @@ def main():
     repo, archiv = sys.argv[1], sys.argv[2]
     pfad = os.path.join(repo, "folgen.json")
     folgen = json.load(open(pfad, encoding="utf-8"))
-    neu, offen = 0, []
+    neu, neu_links, offen = 0, 0, []
     for f in folgen:
-        if f.get("quellen"):
-            continue                                    # schon eingetragen
         datum, art = f["id"][:10], f["id"][11:]
         wort = ART.get(art)
-        text = None
+        text, tagesdatei = None, None
         # Tagesdatei suchen; Sammelfolgen (xxl) liegen im Archiv am Folgetag
         for tag in (datum, "%s-%02d" % (datum[:7], int(datum[8:]) + 1)):
             datei = os.path.join(archiv, tag + ".md")
             if os.path.exists(datei):
                 sek = abschnitt(open(datei, encoding="utf-8").read(), wort) if wort else None
                 if sek:
-                    text = sek
+                    text, tagesdatei = sek, tag
                     break
+        # Archiv-Link (Wunsch von Marc, 02.01.2027): Tagesdatei plus Anker der Ausgabe; nur eintragen, wenn noch keiner da ist
+        if text and not f.get("archiv"):
+            f["archiv"] = ARCHIV_URL + tagesdatei + ".md#" + anker(text)
+            neu_links += 1
+        if f.get("quellen"):
+            continue                                    # Quellen sind schon eingetragen
         q = quellen_von(text) if text else []
         if q:
             f["quellen"] = q
@@ -65,7 +80,7 @@ def main():
         else:
             offen.append(f["id"])
     json.dump(folgen, open(pfad, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"{neu} Folgen mit Quellen ergänzt, {len(offen)} ohne Fund: {', '.join(offen) or '-'}")
+    print(f"{neu} Folgen mit Quellen ergänzt, {neu_links} Archiv-Links ergänzt, {len(offen)} ohne Fund: {', '.join(offen) or '-'}")
     # Feed neu schreiben (podcast.py ohne Folge: liest folgen.json, schreibt feed.xml)
     hier = os.path.dirname(os.path.abspath(__file__))
     subprocess.check_call([sys.executable, "-I", os.path.join(hier, "podcast.py"), repo])

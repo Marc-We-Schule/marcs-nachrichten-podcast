@@ -36,12 +36,20 @@ def kapitel(x):
 def quellenblock(x):
     # Quellen der Ausgabe (Medien, aus denen berichtet wurde); fehlt das Feld, bleibt die Beschreibung wie bisher
     return x.get('quellen') or []
+# Feedback-Seite (privates Artefakt von Marc, Wunsch 02.01.2027: Link in jeder Beschreibung). Fremde können sie nicht öffnen.
+FEEDBACK_URL='https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF'
+def linkblock(x):
+    # Zeilen am Ende der Beschreibung: Archiv-Eintrag der Ausgabe (nur für Marc lesbar, Feld "archiv", falls vorhanden) und Feedback-Seite
+    z=[]
+    if x.get('archiv'): z.append('Archiv-Eintrag dieser Ausgabe (nur für Marc): '+x['archiv'])
+    z.append('Feedback und Fragen: '+FEEDBACK_URL)
+    return z
 def text(x):
     k=kapitel(x); q=quellenblock(x)
-    return x['beschreibung']+('\n\nKapitel:\n'+'\n'.join(f"{t} {n}" for t,n in k) if k else '')+('\n\nQuellen dieser Ausgabe:\n'+'\n'.join(q) if q else '')
+    return x['beschreibung']+('\n\nKapitel:\n'+'\n'.join(f"{t} {n}" for t,n in k) if k else '')+('\n\nQuellen dieser Ausgabe:\n'+'\n'.join(q) if q else '')+'\n\n'+'\n'.join(linkblock(x))
 def html_text(x):
     k=kapitel(x); q=quellenblock(x)
-    return '<p>'+e(x['beschreibung'])+'</p>'+('<p>Kapitel:<br>'+'<br>'.join(f"{t} {e(n)}" for t,n in k)+'</p>' if k else '')+('<p>Quellen dieser Ausgabe:<br>'+'<br>'.join(e(z) for z in q)+'</p>' if q else '')
+    return '<p>'+e(x['beschreibung'])+'</p>'+('<p>Kapitel:<br>'+'<br>'.join(f"{t} {e(n)}" for t,n in k)+'</p>' if k else '')+('<p>Quellen dieser Ausgabe:<br>'+'<br>'.join(e(z) for z in q)+'</p>' if q else '')+'<p>'+'<br>'.join(e(z.split(': ',1)[0])+': <a href="'+e(z.split(': ',1)[1])+'">'+e(z.split(': ',1)[1])+'</a>' for z in linkblock(x))+'</p>'
 items=''.join(f"""
   <item>
    <title>{e(x['titel'])}</title>
