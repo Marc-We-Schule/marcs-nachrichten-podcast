@@ -1,5 +1,38 @@
 [
  {
+  "id": "2027-01-02-0530",
+  "titel": "Morgenausgabe, 2. Januar 2027",
+  "beschreibung": "Die USA und Israel greifen den Iran wieder massiv an, der oberste Führer war Ziel. Der Iran schießt Raketen auf Israel und die Golfstaaten. Dazu Kuba, die Ukraine, Kaschmir, Sturm Eric und Rückmeldungen auf Fragen.",
+  "dauer": 1146,
+  "groesse": 9862418,
+  "datum": "2027-01-02T04:36:55+01:00",
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2027-01-02.md#0415-uhr-morgenausgabe-530",
+  "quellen": [
+   "Deutschland: Tagesschau, Tagesspiegel, Spiegel, taz, SWR, Deutschlandfunk (Kurztext)",
+   "Österreich: ORF, Der Standard (Anfang)",
+   "Schweiz: SRF",
+   "Großbritannien: BBC",
+   "Irland: RTÉ, Irish Times",
+   "Frankreich: Le Figaro (Anfang), RFI (Kurztext)",
+   "Spanien: El País",
+   "Italien: La Repubblica (Anfang)",
+   "Niederlande: NRC",
+   "Polen: Notes from Poland",
+   "Finnland: Helsingin Sanomat",
+   "Ukraine: Kyiv Independent",
+   "Israel: Jerusalem Post",
+   "Katar: Al Jazeera",
+   "VAE, staatsnah: The National",
+   "Iran, Exilmedium: Iran International",
+   "Indien: The Hindu",
+   "Singapur: Straits Times, CNA",
+   "Australien: SMH",
+   "Brasilien: Folha",
+   "Argentinien: Infobae",
+   "Chile: La Tercera"
+  ]
+ },
+ {
   "id": "2027-01-01-2000",
   "titel": "Abendausgabe, 1. Januar 2027",
   "beschreibung": "Achtzehn Tote in Gaza am Neujahrstag, Ende der Waffenruhe in der Ukraine, Bilanz der Silvesternacht, Sturm Eric, Kuba zeigt die zerbombte Drohnenfabrik. Dazu der Rückblick auf 24 Stunden.",
@@ -34,7 +67,8 @@
    "Kuba, unabhängig: 14ymedio",
    "Mexiko: El Universal",
    "Argentinien: Infobae"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2027-01-01.md#1832-uhr-abendausgabe-2000"
  },
  {
   "id": "2027-01-01-0530",
@@ -64,7 +98,8 @@
    "Mexiko: El Universal",
    "Argentinien: Infobae",
    "USA: PBS NewsHour (Überschrift)"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2027-01-01.md#0415-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-31-rueckblick",
@@ -119,7 +154,8 @@
    "Kolumbien: El Tiempo",
    "Peru: El Comercio (Anfang)",
    "Argentinien: Infobae"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-31.md#1832-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-31-0530",
@@ -153,7 +189,8 @@
    "Brasilien: Folha",
    "Argentinien: Infobae",
    "Vereinte Nationen: UN Press (Kurztext)"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-31.md#0415-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-30-2000",
@@ -183,7 +220,8 @@
    "Mexiko: El Universal",
    "USA: SiliconANGLE",
    "Vereinte Nationen: UN News (Primärquelle)"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-30.md#1832-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-30-0530",
@@ -213,7 +251,8 @@
    "Kuba, unabhängig: 14ymedio",
    "Brasilien: Folha, Agência Brasil (staatlich)",
    "Argentinien: Clarín"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-30.md#0415-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-29-2000",
@@ -242,7 +281,8 @@
    "Republik Kongo: Africanews",
    "Kuba, unabhängig: 14ymedio",
    "Vereinte Nationen: UN News (Primärquelle, Anfang)"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-29.md#1832-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-29-0530",
@@ -276,7 +316,8 @@
    "Argentinien: Buenos Aires Times",
    "Mexiko: El Universal",
    "Hongkong: SCMP (Überschrift)"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-29.md#0415-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-28-2000",
@@ -314,7 +355,8 @@
    "Uruguay: MercoPress",
    "USA: NBC News",
    "Vereinte Nationen: UN-Charta (Primärquelle)"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-28.md#1832-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-28-1333-brennpunkt",
@@ -380,7 +422,8 @@
    "Argentinien: Infobae",
    "Brasilien, öffentlich: Agencia Brasil",
    "USA: NASA (Primärquelle)"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-28.md#0415-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-27-2000",
@@ -416,7 +459,8 @@
    "Mexiko: El Universal",
    "Argentinien: Infobae",
    "USA: NASA (Primärquelle), PBS NewsHour (Kurztext)"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-27.md#1832-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-27-wochenrueckblick",
@@ -437,7 +481,8 @@
    "Singapur: Straits Times",
    "Katar: Al Jazeera",
    "Vereinigte Arabische Emirate: The National (staatsnah)"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-27.md#1609-uhr-wochenrückblick"
  },
  {
   "id": "2026-12-27-0530",
@@ -462,7 +507,8 @@
    "Südkorea: Yonhap",
    "Kamerun: Cameroon Concord, 237online",
    "Lateinamerika: Infobae, La Tercera, El Universal, Clarín, 14ymedio"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-27.md#0415-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-26-xxl",
@@ -482,7 +528,8 @@
    "Singapur: Straits Times",
    "Katar: Al Jazeera",
    "Südkorea: Yonhap"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-27.md#0020-uhr-xxl-rückblick"
  },
  {
   "id": "2026-12-26-2000",
@@ -502,7 +549,8 @@
    "Singapur: Straits Times",
    "Katar: Al Jazeera",
    "USA: PBS NewsHour"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-26.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-26-0530",
@@ -525,7 +573,8 @@
    "Südkorea: Yonhap",
    "Japan: Japan Times",
    "Australien: ABC"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-26.md#0536-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-25-2000",
@@ -550,7 +599,8 @@
    "Indien: The Hindu",
    "Südkorea: Yonhap",
    "Japan: Japan Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-25.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-25-0530",
@@ -571,7 +621,8 @@
    "Südkorea: Yonhap",
    "Japan: Japan Times",
    "Kongo: Africanews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-25.md#0536-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-24-2000",
@@ -593,7 +644,8 @@
    "Indien: The Hindu",
    "Russland (Exil): Meduza",
    "Südkorea: Yonhap"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-24.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-24-0530",
@@ -614,7 +666,8 @@
    "EU: Euronews",
    "Ukraine: Kyiv Independent",
    "Südkorea: Yonhap"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-24.md#0536-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-23-2000",
@@ -631,7 +684,8 @@
    "EU: Euronews",
    "Ukraine: Kyiv Independent",
    "Russland (Exil): Meduza"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-23.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-23-0530",
@@ -651,7 +705,8 @@
    "Ukraine: Kyiv Independent",
    "Südkorea: Yonhap",
    "Japan: Japan Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-23.md#0536-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-22-2000",
@@ -669,7 +724,8 @@
    "EU: Euronews",
    "Ukraine: Kyiv Independent",
    "USA: New York Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-22.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-22-0530",
@@ -685,7 +741,8 @@
    "Katar: Al Jazeera",
    "EU: Euronews",
    "Ukraine: Kyiv Independent"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-22.md#0536-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-21-2000",
@@ -704,7 +761,8 @@
    "EU: Euronews",
    "Ukraine: Ukrainska Pravda",
    "Hongkong: SCMP"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-21.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-21-1100",
@@ -721,7 +779,8 @@
    "EU: Euronews",
    "Ukraine: Kyiv Independent",
    "Frankreich: France 24"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-21.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-21-0530",
@@ -737,7 +796,8 @@
    "Singapur: Straits Times",
    "Ukraine: Kyiv Independent",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-21.md#0536-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-20-2000",
@@ -753,7 +813,8 @@
    "Katar: Al Jazeera",
    "Singapur: Straits Times",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-20.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-20-wochenrueckblick",
@@ -770,7 +831,8 @@
    "Singapur: Straits Times",
    "Ukraine: Kyiv Independent",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-20.md#1614-uhr-wochenrückblick"
  },
  {
   "id": "2026-12-20-1100",
@@ -785,7 +847,8 @@
    "Großbritannien: BBC",
    "Singapur: Straits Times",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-20.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-20-0530",
@@ -801,7 +864,8 @@
    "Singapur: Straits Times",
    "Ukraine: Kyiv Independent",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-20.md#0536-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-19-2000",
@@ -817,7 +881,8 @@
    "Katar: Al Jazeera",
    "Singapur: Straits Times",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-19.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-19-1100",
@@ -833,7 +898,8 @@
    "Katar: Al Jazeera",
    "Singapur: Straits Times",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-19.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-19-0530",
@@ -848,7 +914,8 @@
    "Katar: Al Jazeera",
    "Singapur: Straits Times",
    "Ukraine: Kyiv Independent"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-19.md#0536-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-18-2000",
@@ -864,7 +931,8 @@
    "Katar: Al Jazeera",
    "Singapur: Straits Times",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-18.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-18-1100",
@@ -879,7 +947,8 @@
    "Singapur: Straits Times",
    "Katar: Al Jazeera",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-18.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-18-0530",
@@ -894,7 +963,8 @@
    "Ukraine: Kyiv Independent",
    "Singapur: Straits Times",
    "Katar: Al Jazeera"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-18.md#0536-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-17-2000",
@@ -909,7 +979,8 @@
    "Singapur: Straits Times",
    "Katar: Al Jazeera",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-17.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-17-1100",
@@ -925,7 +996,8 @@
    "Singapur: Straits Times",
    "Katar: Al Jazeera",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-17.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-17-0530",
@@ -940,7 +1012,8 @@
    "Singapur: Straits Times",
    "Katar: Al Jazeera",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-17.md#0536-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-16-2000",
@@ -956,7 +1029,8 @@
    "Singapur: Straits Times",
    "Katar: Al Jazeera",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-16.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-16-1100",
@@ -971,7 +1045,8 @@
    "Katar: Al Jazeera",
    "Singapur: Straits Times",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-16.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-16-0530",
@@ -986,7 +1061,8 @@
    "Ukraine: Kyiv Independent",
    "Singapur: Straits Times",
    "Katar: Al Jazeera"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-16.md#0536-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-15-2000",
@@ -1004,7 +1080,8 @@
    "Österreich: ORF",
    "Katar: Al Jazeera",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-15.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-15-1100",
@@ -1019,7 +1096,8 @@
    "Katar: Al Jazeera",
    "Singapur: Straits Times",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-15.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-15-0530",
@@ -1035,7 +1113,8 @@
    "Katar: Al Jazeera",
    "Singapur: Straits Times",
    "Japan: Japan Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-15.md#0536-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-14-2000",
@@ -1052,7 +1131,8 @@
    "Katar: Al Jazeera",
    "Singapur: Straits Times",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-14.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-14-1100",
@@ -1070,7 +1150,8 @@
    "Singapur: Straits Times",
    "Indien: The Hindu",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-14.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-14-0530",
@@ -1090,7 +1171,8 @@
    "Japan: Japan Times",
    "Ukraine: Kyiv Independent",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-14.md#0545-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-13-2000",
@@ -1108,7 +1190,8 @@
    "Katar: Al Jazeera",
    "Ukraine: Kyiv Independent",
    "EU: Euronews"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-13.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-13-wochenrueckblick",
@@ -1119,7 +1202,8 @@
   "datum": "2026-12-13T16:17:09+01:00",
   "quellen": [
    "Grundlage: 20 Archiv-Einträge der Woche, Brennpunkt vom 8.12."
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-13.md#1610-uhr-wochenrückblick"
  },
  {
   "id": "2026-12-13-1100",
@@ -1132,7 +1216,8 @@
    "Deutschland: Tagesspiegel, Tagesschau, Spiegel, FAZ, Deutschlandfunk",
    "Österreich: ORF",
    "Ukraine: Kyiv Independent"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-13.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-13-0530",
@@ -1146,7 +1231,8 @@
    "Österreich: ORF",
    "Katar: Al Jazeera",
    "Ukraine: Kyiv Independent"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-13.md#0545-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-12-2000",
@@ -1161,7 +1247,8 @@
    "EU: Euronews",
    "Katar: Al Jazeera",
    "Ukraine: Kyiv Independent"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-12.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-12-1100",
@@ -1175,7 +1262,8 @@
    "Österreich: ORF",
    "Katar: Al Jazeera",
    "Ukraine: Kyiv Independent"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-12.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-12-0530",
@@ -1191,7 +1279,8 @@
    "Katar: Al Jazeera",
    "USA: PBS NewsHour",
    "Ukraine: Kyiv Independent"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-12.md#0545-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-11-2000",
@@ -1208,7 +1297,8 @@
    "Katar: Al Jazeera",
    "Ukraine: Kyiv Independent",
    "Singapur: Straits Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-11.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-11-1100",
@@ -1224,7 +1314,8 @@
    "EU: Euronews",
    "Katar: Al Jazeera",
    "Ukraine: Kyiv Independent"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-11.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-11-0530",
@@ -1239,7 +1330,8 @@
    "Großbritannien: BBC",
    "Katar: Al Jazeera",
    "Ukraine: Kyiv Independent"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-11.md#0545-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-10-2000",
@@ -1257,7 +1349,8 @@
    "USA: PBS NewsHour, New York Times",
    "Indien: The Hindu",
    "Kanada: Globe and Mail"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-10.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-10-1100",
@@ -1272,7 +1365,8 @@
    "Großbritannien: BBC",
    "EU: Euronews",
    "Katar: Al Jazeera"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-10.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-10-0530",
@@ -1288,7 +1382,8 @@
    "EU: Euronews",
    "Katar: Al Jazeera",
    "Ukraine: Kyiv Independent"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-10.md#0545-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-09-2000",
@@ -1305,7 +1400,8 @@
    "Katar: Al Jazeera",
    "Singapur: Straits Times",
    "Ukraine: Kyiv Independent"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-09.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-09-1100",
@@ -1322,7 +1418,8 @@
    "EU: Euronews",
    "Katar: Al Jazeera",
    "Singapur: Straits Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-09.md#1100-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-09-0530",
@@ -1339,7 +1436,8 @@
    "Indien: The Hindu",
    "Ukraine: Kyiv Independent",
    "Argentinien: Infobae"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-09.md#0545-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-08-2000",
@@ -1359,7 +1457,8 @@
    "Ukraine: Kyiv Independent",
    "Argentinien: Infobae",
    "USA: New York Times (nur Kurztext)"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-08.md#2002-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-08-1340-brennpunkt",
@@ -1383,7 +1482,8 @@
    "Großbritannien: BBC",
    "EU: Euronews",
    "Katar: Al Jazeera"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-08.md#1101-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-08-0530",
@@ -1400,7 +1500,8 @@
    "USA: PBS",
    "Katar: Al Jazeera",
    "Japan: Japan Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-08.md#0545-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-07-2000",
@@ -1415,7 +1516,8 @@
    "Großbritannien: BBC",
    "EU: Euronews",
    "Katar: Al Jazeera"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-07.md#2003-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-07-1100",
@@ -1435,7 +1537,8 @@
    "Pakistan: Dawn",
    "Singapur: Straits Times",
    "Japan: Japan Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-07.md#1101-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-07-0530",
@@ -1453,7 +1556,8 @@
    "Katar: Al Jazeera",
    "Pakistan: Dawn",
    "Japan: Japan Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-07.md#0545-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-06-2000",
@@ -1471,7 +1575,8 @@
    "USA: PBS",
    "Singapur: Straits Times",
    "Katar: Al Jazeera"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-06.md#2003-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-06-wochenrueckblick",
@@ -1482,7 +1587,8 @@
   "datum": "2026-12-06T16:10:27+01:00",
   "quellen": [
    "Grundlage: 23 Archiv-Einträge der Woche"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-06.md#1610-uhr-wochenrückblick"
  },
  {
   "id": "2026-12-06-1100",
@@ -1501,7 +1607,8 @@
    "Katar: Al Jazeera",
    "Singapur: Straits Times",
    "Japan: Japan Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-06.md#1101-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-06-0530",
@@ -1521,7 +1628,8 @@
    "Indien: The Hindu",
    "Singapur: Straits Times",
    "Japan: Japan Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-06.md#0545-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-05-2000",
@@ -1537,7 +1645,8 @@
    "USA: PBS NewsHour",
    "Katar: Al Jazeera",
    "Singapur: Straits Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md#2003-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-05-1100",
@@ -1554,7 +1663,8 @@
    "Indien: The Hindu",
    "Singapur: Straits Times",
    "Südkorea: Yonhap"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md#1101-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-05-0530",
@@ -1572,7 +1682,8 @@
    "Indien: The Hindu",
    "Singapur: Straits Times",
    "Japan: Japan Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-05.md#0545-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-04-2000",
@@ -1590,7 +1701,8 @@
    "USA: PBS NewsHour",
    "Katar: Al Jazeera",
    "Singapur: Straits Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md#2003-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-04-1100",
@@ -1608,7 +1720,8 @@
    "Katar: Al Jazeera",
    "Singapur: Straits Times",
    "Südkorea: Yonhap"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md#1101-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-04-0530",
@@ -1631,7 +1744,8 @@
    "Brasilien: Folha",
    "Argentinien: Buenos Aires Times",
    "Neuseeland: RNZ Pacific"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-04.md#0545-uhr-morgenausgabe-530"
  },
  {
   "id": "2026-12-03-2000",
@@ -1649,7 +1763,8 @@
    "Katar: Al Jazeera",
    "USA: PBS NewsHour",
    "Singapur: Straits Times"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md#2003-uhr-abendausgabe-2000"
  },
  {
   "id": "2026-12-03-1100",
@@ -1674,7 +1789,8 @@
    "Japan: Japan Times",
    "Südkorea: Yonhap",
    "Australien: SMH"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md#1101-uhr-zwischenstand-1100"
  },
  {
   "id": "2026-12-03-0530",
@@ -1697,25 +1813,7 @@
    "Japan: Japan Times",
    "Argentinien: Buenos Aires Times",
    "Neuseeland: RNZ Pacific"
-  ]
- },
- {
-  "id": "2026-12-02-2000",
-  "titel": "Abendausgabe 2. Dezember 2026, 20:00",
-  "beschreibung": "Teil 1: Kiew – deutsche Botschaft beschädigt; NATO-Streit; Spritpreisdeckel beschlossen; Epstein-Gesetz im Senat; Weltraumwaffen; Papst und Gaza; Sachsen-Anhalt; Nvidia; Welt und Europa kurz. Teil 2: Rückblick auf 24 Stunden. Neue Stimme: Brian. Archiv: https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-02.md",
-  "dauer": 826,
-  "groesse": 7161854,
-  "datum": "2026-12-02T20:09:37+01:00",
-  "quellen": [
-   "Deutschland: Tagesschau, Spiegel, DW, Deutschlandfunk (Kurztext)",
-   "Österreich: ORF",
-   "Großbritannien: BBC",
-   "EU: Euronews",
-   "Ukraine: Kyiv Independent",
-   "Lettland (Exil): Meduza",
-   "USA: PBS NewsHour",
-   "Kanada: Globe and Mail",
-   "Katar: Al Jazeera"
-  ]
+  ],
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2026-12-03.md#0545-uhr-morgenausgabe-530"
  }
 ]

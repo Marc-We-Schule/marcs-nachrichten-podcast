@@ -242,9 +242,20 @@
     "Eisenkot": "Eisenkott",
     "Mykolajiw": "Mikolajiw",
     "Deschwanden": "Desch-Wanden",
-    "Mélenchon": "Melanschon"
+    "Mélenchon": "Melanschon",
+    "El País": "El Pa-is",
+    "CIA": "Zeh-Ih-Ah",
+    "Chuck": "Tschack",
+    "Hegseth": "Hexett",
+    "East Village": "Ihst Willidsch",
+    "El Niño": "El Ninjo",
+    "Nigel Farage": "Näidschel Faradsch",
+    "Financial Times": "Fainänschel Taims",
+    "Said Dschalili": "Sa-id Dschalili",
+    "The Who": "Se Hu",
+    "ACLED": "Äckled"
    },
-   "pruefung": "02.01.2027: erster Test mit 51 Namen."
+   "pruefung": "02.01.2027: erster Test mit 51 Namen. 02.01.2027 morgens: 40 Namen, 11 ergaenzt."
   },
   "en-US-AndrewNeural": {
    "basis": false,
