@@ -12,6 +12,72 @@
   <itunes:block>Yes</itunes:block>
   <itunes:category text="News"/>
   <item>
+   <title>Abendausgabe, 2. Januar 2027</title>
+   <description>Trump will den Iran bis zum vollständigen Sieg bekämpfen, Europa schickt Kriegsschiffe nach Zypern, Russland greift das Stromnetz der Ukraine an. Dazu der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.
+
+Kapitel:
+00:00 Begrüßung und Überblick
+01:32 Iran: Trump will bis zum vollständigen Sieg kämpfen
+03:01 Iran: Lebt Chamenei noch?
+03:53 Iran: Mehr als 160 Tote
+04:58 Golfstaaten: Iran trifft Botschaften und eine Schule
+05:46 Öl: Angriffe auf Tanker und Raffinerien
+06:40 Zypern: Europa schickt Kriegsschiffe
+07:22 Europa: Merz, Macron und Burnham sind sich einig
+08:23 USA: Machtkampf um den Krieg
+09:19 Irak und Libanon: Sorge vor einem größeren Krieg
+10:00 Reisen: Zehntausende sitzen fest
+10:35 Ukraine: Russland greift das Stromnetz an
+11:25 Gaza: Zwei Tote bei Angriff auf ein Auto
+11:42 Kaschmir: Frau nach sechs Tagen gerettet
+11:59 Mittelmeer: Mindestens 25 Tote befürchtet
+12:24 Bangladesch: Neun Tote bei Zusammenstößen
+12:55 Sturm Eric: Tote in Frankreich und Österreich
+13:36 New York: Farbe auf van Goghs Sternennacht
+13:59 Nürnberg: Festnahmen nach tödlichem Streit
+14:21 Kurz gemeldet: Deutschland
+14:57 Kurz gemeldet: Wirtschaft
+15:19 Kurz gemeldet: Welt
+15:47 Sport
+16:41 Rückblick: Kuba
+17:12 Rückblick: Kolumbien
+17:44 Rückblick: Cyberangriffe
+18:07 Rückblick: Pause für starke KI?
+18:28 Rückblick: Weitere Meldungen
+19:19 Ausblick auf morgen
+
+Quellen dieser Ausgabe:
+Deutschland: Tagesschau, FAZ, Spiegel, Tagesspiegel, taz, SWR, DW, Deutschlandfunk (Kurztext), Bundesregierung (Primärquelle)
+Österreich: ORF, Der Standard (Anfang)
+Schweiz: NZZ (Anfang)
+Frankreich: Le Figaro, RFI (Kurztext), Le Monde (Kurztext)
+Italien: La Repubblica (Kurztext)
+Norwegen: Aftenposten (Kurztext)
+Europa: Euronews
+Ukraine: Kyiv Independent
+Russland, Exilmedium: Novaya Gazeta Europe
+Israel: Jerusalem Post, Haaretz
+Katar: Al Jazeera
+VAE, staatsnah: The National
+Iran, Exilmedium: Iran International
+Indien: The Hindu
+Nepal: Kathmandu Post
+Singapur: Straits Times, CNA
+Australien: Sydney Morning Herald
+USA: CNN, NPR
+Argentinien: Infobae
+Brasilien: Agencia Brasil (Kurztext)
+
+Archiv-Eintrag dieser Ausgabe (nur für Marc): https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2027-01-02.md#1832-uhr-abendausgabe-2000
+Feedback und Fragen: https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF</description>
+   <content:encoded><![CDATA[<p>Trump will den Iran bis zum vollständigen Sieg bekämpfen, Europa schickt Kriegsschiffe nach Zypern, Russland greift das Stromnetz der Ukraine an. Dazu der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.</p><p>Kapitel:<br>00:00 Begrüßung und Überblick<br>01:32 Iran: Trump will bis zum vollständigen Sieg kämpfen<br>03:01 Iran: Lebt Chamenei noch?<br>03:53 Iran: Mehr als 160 Tote<br>04:58 Golfstaaten: Iran trifft Botschaften und eine Schule<br>05:46 Öl: Angriffe auf Tanker und Raffinerien<br>06:40 Zypern: Europa schickt Kriegsschiffe<br>07:22 Europa: Merz, Macron und Burnham sind sich einig<br>08:23 USA: Machtkampf um den Krieg<br>09:19 Irak und Libanon: Sorge vor einem größeren Krieg<br>10:00 Reisen: Zehntausende sitzen fest<br>10:35 Ukraine: Russland greift das Stromnetz an<br>11:25 Gaza: Zwei Tote bei Angriff auf ein Auto<br>11:42 Kaschmir: Frau nach sechs Tagen gerettet<br>11:59 Mittelmeer: Mindestens 25 Tote befürchtet<br>12:24 Bangladesch: Neun Tote bei Zusammenstößen<br>12:55 Sturm Eric: Tote in Frankreich und Österreich<br>13:36 New York: Farbe auf van Goghs Sternennacht<br>13:59 Nürnberg: Festnahmen nach tödlichem Streit<br>14:21 Kurz gemeldet: Deutschland<br>14:57 Kurz gemeldet: Wirtschaft<br>15:19 Kurz gemeldet: Welt<br>15:47 Sport<br>16:41 Rückblick: Kuba<br>17:12 Rückblick: Kolumbien<br>17:44 Rückblick: Cyberangriffe<br>18:07 Rückblick: Pause für starke KI?<br>18:28 Rückblick: Weitere Meldungen<br>19:19 Ausblick auf morgen</p><p>Quellen dieser Ausgabe:<br>Deutschland: Tagesschau, FAZ, Spiegel, Tagesspiegel, taz, SWR, DW, Deutschlandfunk (Kurztext), Bundesregierung (Primärquelle)<br>Österreich: ORF, Der Standard (Anfang)<br>Schweiz: NZZ (Anfang)<br>Frankreich: Le Figaro, RFI (Kurztext), Le Monde (Kurztext)<br>Italien: La Repubblica (Kurztext)<br>Norwegen: Aftenposten (Kurztext)<br>Europa: Euronews<br>Ukraine: Kyiv Independent<br>Russland, Exilmedium: Novaya Gazeta Europe<br>Israel: Jerusalem Post, Haaretz<br>Katar: Al Jazeera<br>VAE, staatsnah: The National<br>Iran, Exilmedium: Iran International<br>Indien: The Hindu<br>Nepal: Kathmandu Post<br>Singapur: Straits Times, CNA<br>Australien: Sydney Morning Herald<br>USA: CNN, NPR<br>Argentinien: Infobae<br>Brasilien: Agencia Brasil (Kurztext)</p><p>Archiv-Eintrag dieser Ausgabe (nur für Marc): <a href="https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2027-01-02.md#1832-uhr-abendausgabe-2000">https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2027-01-02.md#1832-uhr-abendausgabe-2000</a><br>Feedback und Fragen: <a href="https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF">https://claude.ai/artifact/KqWjzxD1whRv1jTb5rPmcF</a></p>]]></content:encoded>
+   <guid isPermaLink="false">marcs-nachrichten-2027-01-02-2000</guid>
+   <pubDate>Sat, 02 Jan 2027 18:54:56 +0100</pubDate>
+   <enclosure url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2027-01-02-2000.m4a" length="10403450" type="audio/x-m4a"/>
+   <itunes:duration>1211</itunes:duration>
+   <podcast:chapters url="https://raw.githubusercontent.com/Marc-We-Schule/marcs-nachrichten-podcast/main/folgen/2027-01-02-2000.chapters.json" type="application/json+chapters"/>
+  </item>
+  <item>
    <title>Brennpunkt: Neuer Krieg gegen den Iran</title>
    <description>Die USA und Israel haben in der Nacht einen neuen Großangriff auf den Iran begonnen, der Iran schlägt zurück. Was ist passiert, wie kam es dazu, stimmt Trumps Begründung, wer sagt was, und was wissen wir nicht? Stand: 2. Januar 2027, 16:02 Uhr.
 

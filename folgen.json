@@ -1,5 +1,36 @@
 [
  {
+  "id": "2027-01-02-2000",
+  "titel": "Abendausgabe, 2. Januar 2027",
+  "beschreibung": "Trump will den Iran bis zum vollständigen Sieg bekämpfen, Europa schickt Kriegsschiffe nach Zypern, Russland greift das Stromnetz der Ukraine an. Dazu der Rückblick auf 24 Stunden. Stand: 18:32 Uhr.",
+  "dauer": 1211,
+  "groesse": 10403450,
+  "datum": "2027-01-02T18:54:56+01:00",
+  "archiv": "https://github.com/Marc-We-Schule/Claude-skills/blob/nachrichten-archiv/nachrichten/archiv/2027-01-02.md#1832-uhr-abendausgabe-2000",
+  "quellen": [
+   "Deutschland: Tagesschau, FAZ, Spiegel, Tagesspiegel, taz, SWR, DW, Deutschlandfunk (Kurztext), Bundesregierung (Primärquelle)",
+   "Österreich: ORF, Der Standard (Anfang)",
+   "Schweiz: NZZ (Anfang)",
+   "Frankreich: Le Figaro, RFI (Kurztext), Le Monde (Kurztext)",
+   "Italien: La Repubblica (Kurztext)",
+   "Norwegen: Aftenposten (Kurztext)",
+   "Europa: Euronews",
+   "Ukraine: Kyiv Independent",
+   "Russland, Exilmedium: Novaya Gazeta Europe",
+   "Israel: Jerusalem Post, Haaretz",
+   "Katar: Al Jazeera",
+   "VAE, staatsnah: The National",
+   "Iran, Exilmedium: Iran International",
+   "Indien: The Hindu",
+   "Nepal: Kathmandu Post",
+   "Singapur: Straits Times, CNA",
+   "Australien: Sydney Morning Herald",
+   "USA: CNN, NPR",
+   "Argentinien: Infobae",
+   "Brasilien: Agencia Brasil (Kurztext)"
+  ]
+ },
+ {
   "id": "2027-01-02-1602-brennpunkt",
   "titel": "Brennpunkt: Neuer Krieg gegen den Iran",
   "beschreibung": "Die USA und Israel haben in der Nacht einen neuen Großangriff auf den Iran begonnen, der Iran schlägt zurück. Was ist passiert, wie kam es dazu, stimmt Trumps Begründung, wer sagt was, und was wissen wir nicht? Stand: 2. Januar 2027, 16:02 Uhr.",
