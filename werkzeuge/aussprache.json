@@ -226,6 +226,19 @@
     "Mykolajiw": "Mikolajiw",
     "Dahlqvist": "Dalkwist"
    }
+  },
+  "pocket:juergen": {
+   "hinweis": "Zusatz zur deutschen Grundliste (basis bleibt an). Mit Whisper zurueckgeschrieben, nicht angehoert.",
+   "woerter": {
+    "Díaz-Canel": "Dias Kanell",
+    "Raúl": "Ra-ul",
+    "Unifil": "Junifil",
+    "Claude": "Klohd",
+    "Sokhiev": "Sochijew",
+    "Magyar": "Madjar",
+    "Kompany": "Kompani"
+   },
+   "pruefung": "02.01.2027: erster Test mit 51 Namen."
   }
  }
 }
